@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-11-28T07:07:14Z",
+  "updated_at": "2026-11-28T19:45:47Z",
   "releases": [
+    {
+      "id": "llama-cpp-b12835",
+      "project": "llama-cpp",
+      "version": "b12835",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+      "published_at": "2026-11-28T17:07:40Z",
+      "body_excerpt": "TP: can assign data to single device (#32983) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12833",
+      "project": "llama-cpp",
+      "version": "b12833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12833",
+      "published_at": "2026-11-28T14:04:35Z",
+      "body_excerpt": "webgpu : add CONV_TRANSPOSE_1D support (#32719) webgpu : add CONV_TRANSPOSE_1D support webgpu : remove redundant CONV_TRANSPOSE_1D checks Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12832",
+      "project": "llama-cpp",
+      "version": "b12832",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12832",
+      "published_at": "2026-11-28T13:50:25Z",
+      "body_excerpt": "ggml : add CONCAT backward pass (#32151) Each input's gradient is a view of the output gradient at its offset along dim, made contiguous. Mark a and b as params so grad mode checks the op, with grad_nmax raised to 40000 to keep the default shapes. The output is weighted by random values in [1, 2], since with a plain sum every gradient is 1 and a wrong offset would still pass. Transposed-b cases ar",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12831",
+      "project": "llama-cpp",
+      "version": "b12831",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12831",
+      "published_at": "2026-11-28T13:33:06Z",
+      "body_excerpt": "ggml-cpu: optimize s390x vector intrinsic (#32253) Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12830",
+      "project": "llama-cpp",
+      "version": "b12830",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12830",
+      "published_at": "2026-11-28T12:59:31Z",
+      "body_excerpt": "chat : Allow K2 Horizon tool call during thought (#32993) Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon. K2 Horizon models can emit tool calls without closing the thinking block. Without this fix the parser would only stop on explicit end tag, and the tool call was lost without executing. With this PR we now end reasoning before the tool call starts. ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12828",
+      "project": "llama-cpp",
+      "version": "b12828",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12828",
+      "published_at": "2026-11-28T12:02:31Z",
+      "body_excerpt": "model : expand Inkling 2 tau after embeddings (#33186) model : inkling2 expand tau after the embeddings model : build inkling2 embeddings before tau Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12827",
+      "project": "llama-cpp",
+      "version": "b12827",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12827",
+      "published_at": "2026-11-28T11:32:11Z",
+      "body_excerpt": "CUDA: consistent ncols2 selection for mma FA (#32626) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 l",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12823",
       "project": "llama-cpp",
@@ -15326,114 +15389,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10702",
       "published_at": "2026-08-30T21:20:07Z",
       "body_excerpt": "hip : optimize Q2_0 dot-product path for gfx1201 (#26753) hip/gfx1201: optimize q2_0 vec_dot_q2_0_q8_1 with native amdgcn perm Broadened HIP's Q2_0 perm optimization Remove redundant HIP perm availability guard Optimize HIP Q2_0 MMQ unpack with native perm cuda: label HIP preprocessor guard cuda: label HIP preprocessor guard Restore MMQ tile index handling Website: Attestations: macOS/iOS: macOS A",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10701",
-      "project": "llama-cpp",
-      "version": "b10701",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10701",
-      "published_at": "2026-08-30T18:56:31Z",
-      "body_excerpt": "dflash: pass missing NVFP4 scales to attention operations (#28000) DFlash2 NVFP4 draft models produced almost no accepted speculative tokens because the Q, K, V, and output projection scales were not passed to the corresponding graph operations. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Lin",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10700",
-      "project": "llama-cpp",
-      "version": "b10700",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10700",
-      "published_at": "2026-08-30T18:33:56Z",
-      "body_excerpt": "common: rename --tensor-read-lazy to --lazy-mode, add -lzm shorthand (#27969) Rename the --tensor-read-lazy CLI argument to --lazy-mode, to match the internal lazy_mode parameter, and add a -lzm shorthand. Sync the READMEs. Assisted-by: pi:llama.cpp/Qwen3.8-27B Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10699",
-      "project": "llama-cpp",
-      "version": "b10699",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10699",
-      "published_at": "2026-08-30T18:07:35Z",
-      "body_excerpt": "ggml : add ggml_backend_op_alloc_size_may_expand, use it in RPC (#27960) some backends (Metal, SYCL, WebGPU) require additional memory for fleeting data for certain ops, which is reflected in their get_alloc_size implementations. add ggml_backend_op_alloc_size_may_expand() to the backend utils, listing these ops, and assert in ggml_backend_buft_get_alloc_size that a backend expanding the alloc siz",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10698",
-      "project": "llama-cpp",
-      "version": "b10698",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10698",
-      "published_at": "2026-08-30T14:47:27Z",
-      "body_excerpt": "rpc: fix apple rdma error spew on teardown (#27908) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10697",
-      "project": "llama-cpp",
-      "version": "b10697",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10697",
-      "published_at": "2026-08-30T14:24:14Z",
-      "body_excerpt": "metal: add fa-vec tunings for M3 Ultra (#27999) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Androi",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10696",
-      "project": "llama-cpp",
-      "version": "b10696",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10696",
-      "published_at": "2026-08-30T13:59:37Z",
-      "body_excerpt": "metal : Add fa-vec tuning for M3 Pro (#27963) Related issue: #27668 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10695",
-      "project": "llama-cpp",
-      "version": "b10695",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10695",
-      "published_at": "2026-08-30T13:30:43Z",
-      "body_excerpt": "vendor : update cpp-httplib to 0.54.0 (#27919) vendor : update cpp-httplib to 0.54.0 vendor : update cpp-httplib to 0.54.0 and 0.54.1 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10694",
-      "project": "llama-cpp",
-      "version": "b10694",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10694",
-      "published_at": "2026-08-30T13:06:32Z",
-      "body_excerpt": "rpc : fix pre-rdma macOS versions (#27815) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10693",
-      "project": "llama-cpp",
-      "version": "b10693",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10693",
-      "published_at": "2026-08-30T12:43:36Z",
-      "body_excerpt": "hexagon: support for device discovery and create sessions on demand (#27785) hex-devices: add support for lazy session allocation and cleanup dev interfaces Co-authored-by: Marco Colombo hex-devices: support for runtime discovery of available NPU cores Co-authored-by: Alexander Lu Co-authored-by: Ehsan Bateni hex-devices: reject non-existing devices early during init --------- Co-authored-by: Marc",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10692",
-      "project": "llama-cpp",
-      "version": "b10692",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10692",
-      "published_at": "2026-08-30T12:22:00Z",
-      "body_excerpt": "sycl: split long rows in TOP_K instead of one work-group per row (#27847) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10691",
-      "project": "llama-cpp",
-      "version": "b10691",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10691",
-      "published_at": "2026-08-30T11:58:43Z",
-      "body_excerpt": "metal : fix null-pipeline crash for F16 src1 mul_mat/mul_mat_id (#25648) metal : fail closed on mul_mat shapes with missing F16 kernels metal : abort on nil pipeline in encoder_set_pipeline metal : address review comments metal : share mul_mat mm dispatch with supports_op Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Inte",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10690",
-      "project": "llama-cpp",
-      "version": "b10690",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10690",
-      "published_at": "2026-08-30T07:45:11Z",
-      "body_excerpt": "memory : copy Hadamard matrix to k_rot tensor only if it has buffer assigned to prevent crashes during context shift of unquantized K cache (#27967) Co-authored-by: Stanisław Szymczyk Co-authored-by: AesSedai Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CP",
       "type": "tool"
     }
   ]
