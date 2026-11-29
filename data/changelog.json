@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-11-28T19:45:47Z",
+  "updated_at": "2026-11-29T06:39:27Z",
   "releases": [
+    {
+      "id": "localai-v5.1.0",
+      "project": "localai",
+      "version": "v5.1.0",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.0",
+      "published_at": "2026-11-29T00:23:25Z",
+      "body_excerpt": "LocalAI 5.1.0 is out! Pair your phone with your LocalAI server and use its Web UI from Android. On the server, llama.cpp can keep short chats moving while another request reads a long prompt. Highlights: 📱 Android client ( experimental ) : Connect the Android client by URL or scan a one-time pairing invite. Models stay on the server. 🌐 p2p: Invite and revoke individual peers instead of sharing one",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.20-rc0",
+      "project": "ollama",
+      "version": "v0.40.20-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "published_at": "2026-11-28T23:06:39Z",
+      "body_excerpt": "What's Changed bump llama-server by @pdevine in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12843",
+      "project": "llama-cpp",
+      "version": "b12843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
+      "published_at": "2026-11-28T22:30:41Z",
+      "body_excerpt": "Honor --chunks when using llama-perplexity with --kl-divergence (#32257) Honour --chunks when using --kl-divergence Fix formatting Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12842",
+      "project": "llama-cpp",
+      "version": "b12842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
+      "published_at": "2026-11-28T21:59:18Z",
+      "body_excerpt": "unicode : speed up tokenization (#33164) unicode : speed up tokenization unicode : remove always-true asserts, pass byte_encode explicitly in test unicode : remove always-true asserts, pass byte_encode explicitly in test Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12840",
+      "project": "llama-cpp",
+      "version": "b12840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
+      "published_at": "2026-11-28T21:38:51Z",
+      "body_excerpt": "metal : keep ADD chain fusion independent of batch size (#33217) The ADD chain fusion packs the addends only when they share a layout and a backend buffer. A bias add and a residual add share a layout only for single-token batches, and live in different buffers, so the packing and the following node reorder depend on the ubatch size. The scheduler reserves one graph and aborts on an unexpected rea",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12839",
+      "project": "llama-cpp",
+      "version": "b12839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+      "published_at": "2026-11-28T20:30:14Z",
+      "body_excerpt": "HIP: implement a ddp path for sum reduction operator (#32215) HIP: implement a ddp path for sum reduction operator Support wdiths 4,8,16 Might as well support width 2 also Fix width 8 case hip: change from ddp move to dpp update hip: static assert hip: change width == 32 to ds_swizzle hip: when lane0 only is used, handle fast warp_reduce_sum hip: ds swizzle static assert hip: typo hip: extend to w",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12835",
       "project": "llama-cpp",
@@ -15281,114 +15335,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10713",
       "published_at": "2026-08-31T08:49:45Z",
       "body_excerpt": "ggml : add MUL_MAT to the list of ops that may need additional memory (for WebGPU) (#28071) Co-authored-by: Stanisław Szymczyk Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7",
-      "type": "tool"
-    },
-    {
-      "id": "hf-deepseek-ai-DeepSeek-V4-Flash-Vision-Exp",
-      "project": "deepseek-ai",
-      "version": "DeepSeek-V4-Flash-Vision-Exp",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "published_at": "2026-08-31T06:16:18Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10712",
-      "project": "llama-cpp",
-      "version": "b10712",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10712",
-      "published_at": "2026-08-31T05:39:28Z",
-      "body_excerpt": "vulkan: top_k radix select for k >= 1024 for Qwen 3.8 Flash Next (#28032) vulkan: add top-k radix sort shader for k >= 1024 add Qwen 3.8 Flash Next top-k tests add top-k qsa fusion clean up code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10711",
-      "project": "llama-cpp",
-      "version": "b10711",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10711",
-      "published_at": "2026-08-31T04:45:31Z",
-      "body_excerpt": "hexagon: fix CPY fence bug (#28033) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: Android a",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10710",
-      "project": "llama-cpp",
-      "version": "b10710",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10710",
-      "published_at": "2026-08-31T04:18:56Z",
-      "body_excerpt": "metal : add remaining Q4_1/Q5_0/Q5_1 fa-vec tunings for M2 (#28017) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10709",
-      "project": "llama-cpp",
-      "version": "b10709",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10709",
-      "published_at": "2026-08-31T03:48:13Z",
-      "body_excerpt": "rpc: avoid serializing buffers from other servers (#26500) rpc: avoid serializing buffers from other servers Only include remote buffer pointers when the buffer belongs to the RPC dispatcher receiving the graph. Add a two-server regression test for cross-server tensor serialization. Assisted-by: Codex cont : add ref --------- Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10708",
-      "project": "llama-cpp",
-      "version": "b10708",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10708",
-      "published_at": "2026-08-31T03:25:36Z",
-      "body_excerpt": "ggml : fix ggml_backend_buft_get_alloc_size() guard (#28038) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10707",
-      "project": "llama-cpp",
-      "version": "b10707",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10707",
-      "published_at": "2026-08-31T03:03:24Z",
-      "body_excerpt": "kv-cells: stop the sequence scan once all sequences are seen (#28011) for_each_token_in tested all LLAMA_MAX_SEQ sequences for every used cell, while a cell almost always belongs to one. The scan now stops once the cell's own sequences have been seen. Same visit order, same callback arguments, so behaviour is unchanged. get_prev_tokens is the only caller, so this affects the n-gram path. RTX PRO 6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10706",
-      "project": "llama-cpp",
-      "version": "b10706",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10706",
-      "published_at": "2026-08-31T02:38:21Z",
-      "body_excerpt": "ggml: add SWIGLU_CLAMP (#27930) ggml: add SWIGLU_CLAMP add vulkan shader Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10705",
-      "project": "llama-cpp",
-      "version": "b10705",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10705",
-      "published_at": "2026-08-30T23:15:03Z",
-      "body_excerpt": "llama: improve TENSOR_READ_LAZY handling (#27837) force lazy tensor on cpu if lazy is on llama: improve TENSOR_READ_LAZY handling Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROC",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10704",
-      "project": "llama-cpp",
-      "version": "b10704",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10704",
-      "published_at": "2026-08-30T22:54:26Z",
-      "body_excerpt": "CUDA: use the fast mm_ids_helper path for any n_expert_used (#27978) The optimized path grouped warp lanes by token and required warp_size % n_expert_used == 0, with a single hardcoded exception padding 6 up to 8. Every other count fell back to the generic path, which walks the tokens one at a time with a warp reduction per token, for each of the n_expert blocks. The lane group only has to divide ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10703",
-      "project": "llama-cpp",
-      "version": "b10703",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10703",
-      "published_at": "2026-08-30T22:31:49Z",
-      "body_excerpt": "hip: tune rdna 3 mmq config (#26284) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: Android ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10702",
-      "project": "llama-cpp",
-      "version": "b10702",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10702",
-      "published_at": "2026-08-30T21:20:07Z",
-      "body_excerpt": "hip : optimize Q2_0 dot-product path for gfx1201 (#26753) hip/gfx1201: optimize q2_0 vec_dot_q2_0_q8_1 with native amdgcn perm Broadened HIP's Q2_0 perm optimization Remove redundant HIP perm availability guard Optimize HIP Q2_0 MMQ unpack with native perm cuda: label HIP preprocessor guard cuda: label HIP preprocessor guard Restore MMQ tile index handling Website: Attestations: macOS/iOS: macOS A",
       "type": "tool"
     }
   ]
