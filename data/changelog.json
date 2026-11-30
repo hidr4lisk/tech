@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-11-29T20:12:08Z",
+  "updated_at": "2026-11-30T07:20:49Z",
   "releases": [
+    {
+      "id": "llama-cpp-b12855",
+      "project": "llama-cpp",
+      "version": "b12855",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12855",
+      "published_at": "2026-11-30T02:03:40Z",
+      "body_excerpt": "server : include timings in Anthropic /v1/messages responses (#30244) Add the timings object to the non-streaming response and to the final message_delta event of the stream, as the OpenAI chat and Responses paths already do. Clients such as llama-swap read prompt and generation speed from it and otherwise report -1 for /v1/messages requests. Update test_compat_anthropic.py to expect timings there",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12854",
+      "project": "llama-cpp",
+      "version": "b12854",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12854",
+      "published_at": "2026-11-30T01:01:30Z",
+      "body_excerpt": "common : share the kv arg parser with llama-bench (#32831) Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12853",
+      "project": "llama-cpp",
+      "version": "b12853",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12853",
+      "published_at": "2026-11-30T00:21:53Z",
+      "body_excerpt": "server : pass in --json-schema to chat parsing (#31862) server : apply --json-schema through the chat template server : update comment cont : move field Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12852",
+      "project": "llama-cpp",
+      "version": "b12852",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12852",
+      "published_at": "2026-11-29T23:59:58Z",
+      "body_excerpt": "ggml-cuda: Add GCN HIP sparse fattn (#30370) Assisted-by: ChatGPT Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12849",
+      "project": "llama-cpp",
+      "version": "b12849",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
+      "published_at": "2026-11-29T21:08:10Z",
+      "body_excerpt": "hip: fix CU_CHECK macro shadowing causing infinite loop with VMM (#33227) hip: fix CU_CHECK macro shadowing causing infinite loop with VMM hip: fix CU_CHECK macro to prevent infinite loop Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12847",
       "project": "llama-cpp",
@@ -988,7 +1033,7 @@
       "version": "v1.9.6",
       "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6",
       "published_at": "2026-11-23T17:51:11Z",
-      "body_excerpt": "Overview New version has been released. More info: dist : releases and versioning of ggml-org projects Changelog since v1.9.5 96ec4d98 ggml : revert 5922450fbce (#4200) 5eaee0cc ci : update CUDA 11.8.0 CUBLAS version to 11.11.3.6 (#4195) 258bb629 ci : update deploy-examples-wasm workflow plugins (#4194) 95b3b2f8 go : replace -fopenmp with -lgomp in cgo LDFLAGS (#4180) b5f9f6bb cli : fix output wts",
+      "body_excerpt": "Overview New version has been released. Nightly build: b5907 More info: dist : releases and versioning of ggml-org projects Changelog since v1.9.5 96ec4d98 ggml : revert 5922450fbce (#4200) 5eaee0cc ci : update CUDA 11.8.0 CUBLAS version to 11.11.3.6 (#4195) 258bb629 ci : update deploy-examples-wasm workflow plugins (#4194) 95b3b2f8 go : replace -fopenmp with -lgomp in cgo LDFLAGS (#4180) b5f9f6bb",
       "type": "tool"
     },
     {
@@ -15227,51 +15272,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10733",
       "published_at": "2026-09-01T10:00:12Z",
       "body_excerpt": "ci: Bump ggml-org/ccache-action to v1.2.24 (#28083) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10731",
-      "project": "llama-cpp",
-      "version": "b10731",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10731",
-      "published_at": "2026-09-01T05:34:08Z",
-      "body_excerpt": "qwen4exp: support recurrent state rollback (#28123) MTP speculative decoding needs the target state to move back by the number of rejected draft tokens. Without rollback support the context is classified as SEQ_RM_TYPE_FULL and the server serializes the whole recurrent state to host memory on every round, which costs more than the drafting saves. The recurrent cache already holds n_rs_seq + 1 snap",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10730",
-      "project": "llama-cpp",
-      "version": "b10730",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10730",
-      "published_at": "2026-09-01T05:08:54Z",
-      "body_excerpt": "qwen4exp: sum the indexer heads by slices (#28023) qwen4exp: sum the indexer heads by slices The head reduction went through a transpose and a sum_rows over ne[1], which left sum_rows with ne0 = 4, one block per row for a four element reduction, and the transpose copied the whole block by token surface twice on the way in. The heads are adjacent on ne[1], so each one is a strided view and the sum ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10729",
-      "project": "llama-cpp",
-      "version": "b10729",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10729",
-      "published_at": "2026-08-31T22:22:28Z",
-      "body_excerpt": "metal : add fa-vec tunings for M1 Ultra (#28088) metal : add fa-vec tunings for M1 Ultra metal : move M1 Ultra tunings after M1 Max section metal : remove duplicate blank line Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10728",
-      "project": "llama-cpp",
-      "version": "b10728",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10728",
-      "published_at": "2026-08-31T21:46:30Z",
-      "body_excerpt": "CUDA: XOR swizzle flash attn K,V smem fp16 tiles (#25635) CUDA: XOR swizzle flash attn K,V smem fp16 tiles Signed-off-by: ynankani Fix use 64bit generic pointer instead of 32bit shared pointer Signed-off-by: ynankani fix shared memory race in FA on DGX Spark Handle corener case Signed-off-by: ynankani Add swizzle test cases and gate sync for swizzled path only Signed-off-by: ynankani gate CUDA PTX",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10727",
-      "project": "llama-cpp",
-      "version": "b10727",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10727",
-      "published_at": "2026-08-31T20:54:49Z",
-      "body_excerpt": "metal : add concat support for quantized types (#28116) Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-0731 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenV",
       "type": "tool"
     }
   ]
