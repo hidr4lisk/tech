@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-11-30T07:20:49Z",
+  "updated_at": "2026-12-01T01:32:25Z",
   "releases": [
+    {
+      "id": "llama-cpp-b12870",
+      "project": "llama-cpp",
+      "version": "b12870",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12870",
+      "published_at": "2026-11-30T21:26:54Z",
+      "body_excerpt": "hexagon: add support for online FWHT-32 and Quant Scales (#33347) hexagon : add online FWHT-32 rotation for HMX W8A8 matmul hexagon : add quant scale tensor support and fuse weight scales into matmul hexagon : add support for F8_E4M3 hexagon : fuse rms_norm into mul_mat hexagon : split matmul-ops.c into separate HMX-F16, HMX-W8A8, and HVX files hexagon : refactor fusion, lowering, and kparams solv",
+      "type": "tool"
+    },
+    {
+      "id": "hf-microsoft-vermeer-L-esm6B-multiscale",
+      "project": "microsoft",
+      "version": "vermeer-L-esm6B-multiscale",
+      "url": "https://huggingface.co/microsoft/vermeer-L-esm6B-multiscale",
+      "published_at": "2026-11-30T20:10:35Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-vermeer-L-CA",
+      "project": "microsoft",
+      "version": "vermeer-L-CA",
+      "url": "https://huggingface.co/microsoft/vermeer-L-CA",
+      "published_at": "2026-11-30T20:09:33Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b12868",
+      "project": "llama-cpp",
+      "version": "b12868",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12868",
+      "published_at": "2026-11-30T19:39:00Z",
+      "body_excerpt": "vulkan: improve CONV_2D/3D performance (#32629) tests: add conv2d/conv3d cases from diffusion models I asked Claude to add more representative perf tests, to optimize against Assisted-by: Claude Opus 5.5 vulkan: Avoid private variables in coopmat2 callbacks There's a compiler bug where these can spill to local memory, making the coopmat2 shader slower than coopmat1. Assisted-by: Claude Opus 5.5 vu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12867",
+      "project": "llama-cpp",
+      "version": "b12867",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12867",
+      "published_at": "2026-11-30T18:52:06Z",
+      "body_excerpt": "jinja : fix negative string indexing (#33370) jinja : fix negative string indexing jinja : avoid redundant casts in negative index path Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.926-beta",
+      "project": "unsloth",
+      "version": "v0.1.926-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta",
+      "published_at": "2026-11-30T14:57:29Z",
+      "body_excerpt": "Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations. Highlights 2x better MoE perf - better LRU MoE offloading logic for Inkling-2 esp <16GB GPUs Memory controls: Toggle Memory ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12864",
+      "project": "llama-cpp",
+      "version": "b12864",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12864",
+      "published_at": "2026-11-30T13:59:16Z",
+      "body_excerpt": "common : fix Qwen3-ASR transcription context placement (#33075) (#33135) Route the transcription prompt into the system turn so the user turn stays audio only. Add regression coverage for the message layout and language handling. Assisted-by: OpenCode Hy4 flash Free Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64",
+      "type": "tool"
+    },
+    {
+      "id": "localai-v5.1.1",
+      "project": "localai",
+      "version": "v5.1.1",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.1.1",
+      "published_at": "2026-11-30T13:49:43Z",
+      "body_excerpt": "What's Changed Other Changes chore: :arrow_up: Update ggml-org/llama.cpp to by @localai-update-bot[bot] in chore: :arrow_up: Update 0xShug0/audio.cpp to by @localai-update-bot[bot] in fix(ci): separate backend builds by full ref by @mudler-agent in feat(trl): add a ROCm 10.1 build of the fine-tuning backend by @walcz-de in fix(android): publish experimental APKs on release tags by @mudler-agent in",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12859",
+      "project": "llama-cpp",
+      "version": "b12859",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12859",
+      "published_at": "2026-11-30T11:31:44Z",
+      "body_excerpt": "ggml : clean up FA bias API (#33178) ggml : validate indexed bias at op construction only The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kernel-selection check. Assisted-by: dsh:llama.c",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12858",
+      "project": "llama-cpp",
+      "version": "b12858",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12858",
+      "published_at": "2026-11-30T08:27:19Z",
+      "body_excerpt": "sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulk",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12857",
+      "project": "llama-cpp",
+      "version": "b12857",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12857",
+      "published_at": "2026-11-30T07:49:17Z",
+      "body_excerpt": "vulkan: fold verify tokens and GQA heads into one flash-attention row tile (#30190) vulkan: fold verify tokens and GQA heads into one flash-attention row tile vulkan: enable shape-gated query-token folding vulkan: port folding to CM2 fa shader Update scaling of accumulator in flash_attn.comp Enhance ggml_vk_flash_attn function with scalar shared memory support and add new VARS_TO_STR macros for ex",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12856",
+      "project": "llama-cpp",
+      "version": "b12856",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12856",
+      "published_at": "2026-11-30T07:21:39Z",
+      "body_excerpt": "metal : avoid a second pipeline cache lookup (#32977) Assisted-by: Claude Opus 5.5 Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu a",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12855",
       "project": "llama-cpp",
@@ -533,6 +641,24 @@
       "type": "tool"
     },
     {
+      "id": "hf-ibm-granite-granite-docling-v2-500m-mlx",
+      "project": "ibm-granite",
+      "version": "granite-docling-v2-500m-mlx",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-500m-mlx",
+      "published_at": "2026-11-26T13:23:52Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-ibm-granite-granite-docling-v2-2b-mlx",
+      "project": "ibm-granite",
+      "version": "granite-docling-v2-2b-mlx",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b-mlx",
+      "published_at": "2026-11-26T13:22:59Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12776",
       "project": "llama-cpp",
       "version": "b12776",
@@ -821,6 +947,15 @@
       "type": "tool"
     },
     {
+      "id": "hf-nvidia-CodonFM-Encodon-5B-CDWT-v1",
+      "project": "nvidia",
+      "version": "CodonFM-Encodon-5B-CDWT-v1",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-CDWT-v1",
+      "published_at": "2026-11-25T02:17:40Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12686",
       "project": "llama-cpp",
       "version": "b12686",
@@ -846,6 +981,15 @@
       "published_at": "2026-11-24T22:11:58Z",
       "body_excerpt": "ggml : use a range-reduced log1p for softplus (#32655) metal : use a range-reduced log1p for softplus Use the atanh series for x in [-0.5, 1] and precise::log(1 + x) otherwise. This avoids the cancellation in log(1 + exp(x)) for negative inputs and does not rely on fast-math folding of (1 + e) - 1. Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB) test",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-CodonFM-Encodon-5B-v1",
+      "project": "nvidia",
+      "version": "CodonFM-Encodon-5B-v1",
+      "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
+      "published_at": "2026-11-24T21:21:14Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12681",
@@ -1044,6 +1188,15 @@
       "published_at": "2026-11-23T15:40:51Z",
       "body_excerpt": "Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation. Highlights Inkling 2 Mini on 8 to 12 GB GPUs up to 1.9x faster decoding guide Fine-tuning for Inkling in Unsloth is now available Multi-GPU diffusion LoRA training",
       "type": "tool"
+    },
+    {
+      "id": "hf-ibm-granite-granite-docling-v2-2b",
+      "project": "ibm-granite",
+      "version": "granite-docling-v2-2b",
+      "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+      "published_at": "2026-11-23T14:03:57Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12651",
@@ -1955,6 +2108,15 @@
       "type": "tool"
     },
     {
+      "id": "hf-mistralai-Mistral-Multimodal-Embed-1B",
+      "project": "mistralai",
+      "version": "Mistral-Multimodal-Embed-1B",
+      "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+      "published_at": "2026-11-18T10:39:58Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12503",
       "project": "llama-cpp",
       "version": "b12503",
@@ -2529,6 +2691,51 @@
       "published_at": "2026-11-15T23:23:36Z",
       "body_excerpt": "server : skip MCP discovery for router children (#32359) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-olmicro-2.7b-base",
+      "project": "allenai",
+      "version": "olmicro-2.7b-base",
+      "url": "https://huggingface.co/allenai/olmicro-2.7b-base",
+      "published_at": "2026-11-15T23:18:57Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-olmicro-1.4b-base",
+      "project": "allenai",
+      "version": "olmicro-1.4b-base",
+      "url": "https://huggingface.co/allenai/olmicro-1.4b-base",
+      "published_at": "2026-11-15T23:17:17Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-olmicro-810m-base",
+      "project": "allenai",
+      "version": "olmicro-810m-base",
+      "url": "https://huggingface.co/allenai/olmicro-810m-base",
+      "published_at": "2026-11-15T23:17:08Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-olmicro-450m-base",
+      "project": "allenai",
+      "version": "olmicro-450m-base",
+      "url": "https://huggingface.co/allenai/olmicro-450m-base",
+      "published_at": "2026-11-15T23:16:55Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-olmicro-275m-base",
+      "project": "allenai",
+      "version": "olmicro-275m-base",
+      "url": "https://huggingface.co/allenai/olmicro-275m-base",
+      "published_at": "2026-11-15T23:16:37Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12426",
@@ -3867,6 +4074,15 @@
       "project": "stabilityai",
       "version": "sdxl-turbo-amdnpu-medusa",
       "url": "https://huggingface.co/stabilityai/sdxl-turbo-amdnpu-medusa",
+      "published_at": "2026-11-09T12:06:39Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-stabilityai-sdxl-turbo_m1.0_npu",
+      "project": "stabilityai",
+      "version": "sdxl-turbo_m1.0_npu",
+      "url": "https://huggingface.co/stabilityai/sdxl-turbo_m1.0_npu",
       "published_at": "2026-11-09T12:06:39Z",
       "body_excerpt": "",
       "type": "model"
@@ -5213,6 +5429,15 @@
       "type": "tool"
     },
     {
+      "id": "hf-ibm-granite-granite-embedding-748m-vision-r2",
+      "project": "ibm-granite",
+      "version": "granite-embedding-748m-vision-r2",
+      "url": "https://huggingface.co/ibm-granite/granite-embedding-748m-vision-r2",
+      "published_at": "2026-10-30T21:37:33Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12017",
       "project": "llama-cpp",
       "version": "b12017",
@@ -6005,10 +6230,28 @@
       "type": "model"
     },
     {
+      "id": "hf-stabilityai-sdxl-base_m1.0_npu",
+      "project": "stabilityai",
+      "version": "sdxl-base_m1.0_npu",
+      "url": "https://huggingface.co/stabilityai/sdxl-base_m1.0_npu",
+      "published_at": "2026-10-26T16:26:44Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "hf-stabilityai-stable-diffusion-3.5-medium-amdnpu-medusa",
       "project": "stabilityai",
       "version": "stable-diffusion-3.5-medium-amdnpu-medusa",
       "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium-amdnpu-medusa",
+      "published_at": "2026-10-26T16:25:13Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-stabilityai-stable-diffusion-3.5-medium_m1.0_npu",
+      "project": "stabilityai",
+      "version": "stable-diffusion-3.5-medium_m1.0_npu",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-medium_m1.0_npu",
       "published_at": "2026-10-26T16:25:13Z",
       "body_excerpt": "",
       "type": "model"
@@ -8179,6 +8422,15 @@
       "version": "Timestral-28M",
       "url": "https://huggingface.co/mistralai/Timestral-28M",
       "published_at": "2026-10-14T17:50:53Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-ibm-granite-granite-vision-5.0-4b",
+      "project": "ibm-granite",
+      "version": "granite-vision-5.0-4b",
+      "url": "https://huggingface.co/ibm-granite/granite-vision-5.0-4b",
+      "published_at": "2026-10-14T15:47:02Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -14994,285 +15246,6 @@
       "published_at": "2026-09-02T04:03:35Z",
       "body_excerpt": "",
       "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10752",
-      "project": "llama-cpp",
-      "version": "b10752",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10752",
-      "published_at": "2026-09-02T00:13:57Z",
-      "body_excerpt": "metal : add metallib build support for xcframework (#28163) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL ",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.33.3-rc0",
-      "project": "ollama",
-      "version": "v0.33.3-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.33.3-rc0",
-      "published_at": "2026-09-02T00:11:33Z",
-      "body_excerpt": "What's Changed Honor GGUF model defined default parameters MLX, MLX-C, llama.cpp update New Contributors @marcelpetrick made their first contribution in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.33.3-rc1",
-      "project": "ollama",
-      "version": "v0.33.3-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.33.3-rc1",
-      "published_at": "2026-09-02T00:11:33Z",
-      "body_excerpt": "What's Changed Report cached prompt tokens Honor GGUF model defined default parameters MLX, MLX-C, llama.cpp update New Contributors @marcelpetrick made their first contribution in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.33.3-rc2",
-      "project": "ollama",
-      "version": "v0.33.3-rc2",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.33.3-rc2",
-      "published_at": "2026-09-02T00:11:33Z",
-      "body_excerpt": "What's Changed Report cached prompt tokens Honor GGUF model defined default parameters MLX, MLX-C, llama.cpp update New Contributors @marcelpetrick made their first contribution in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.33.3",
-      "project": "ollama",
-      "version": "v0.33.3",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.33.3",
-      "published_at": "2026-09-02T00:11:33Z",
-      "body_excerpt": "What's Changed gemma4 now supports images and audio on MLX engine Report cached prompt tokens Honor GGUF model defined default parameters MLX, MLX-C, llama.cpp update New Contributors @marcelpetrick made their first contribution in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-30b-bf16-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-30b-bf16-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-30b-bf16-mlx",
-      "published_at": "2026-09-01T20:59:34Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-30b-q8-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-30b-q8-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-30b-q8-mlx",
-      "published_at": "2026-09-01T20:47:48Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-8b-bf16-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-8b-bf16-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-bf16-mlx",
-      "published_at": "2026-09-01T20:42:50Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-3b-bf16-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-3b-bf16-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-bf16-mlx",
-      "published_at": "2026-09-01T20:41:36Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-30b-q4-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-30b-q4-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-30b-q4-mlx",
-      "published_at": "2026-09-01T20:40:40Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-3b-q8-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-3b-q8-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-q8-mlx",
-      "published_at": "2026-09-01T20:39:59Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-8b-q8-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-8b-q8-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-q8-mlx",
-      "published_at": "2026-09-01T20:39:31Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-3b-q4-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-3b-q4-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-3b-q4-mlx",
-      "published_at": "2026-09-01T20:38:57Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.2-8b-q4-mlx",
-      "project": "ibm-granite",
-      "version": "granite-4.2-8b-q4-mlx",
-      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b-q4-mlx",
-      "published_at": "2026-09-01T20:37:23Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10751",
-      "project": "llama-cpp",
-      "version": "b10751",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10751",
-      "published_at": "2026-09-01T20:13:53Z",
-      "body_excerpt": "cuda: fuse MoE weighted expert reduction (#25952) cuda : fuse MoE weighted reduction (mul + view + add) The MoE combine tail currently writes weighted expert outputs to global memory before reducing them. That intermediate global-memory traffic is the main cost. The production baseline generally runs two physical fused kernels; this path runs one. This change matches the full expert-weighting plus",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-NVIDIA-NemotronLabs-AI-for-Media-Sports-Tennis",
-      "project": "nvidia",
-      "version": "NVIDIA-NemotronLabs-AI-for-Media-Sports-Tennis",
-      "url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-AI-for-Media-Sports-Tennis",
-      "published_at": "2026-09-01T19:58:31Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10750",
-      "project": "llama-cpp",
-      "version": "b10750",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10750",
-      "published_at": "2026-09-01T19:21:42Z",
-      "body_excerpt": "kv-cells: look up the n-gram history in the sequence position index (#28040) get_prev_tokens() rebuilt a (seq, pos) -> token hash map on every ubatch by walking all used cells, while llama_kv_cells already keeps an ordered index of the positions of each sequence in seq_pos, updated on every cell mutation to serve seq_pos_min() and seq_pos_max(). The index now stores (pos, cell) pairs in a std::set",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10749",
-      "project": "llama-cpp",
-      "version": "b10749",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10749",
-      "published_at": "2026-09-01T18:57:15Z",
-      "body_excerpt": "context : autoscale n_ctx_train when yarn scaling specified (#28030) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10743",
-      "project": "llama-cpp",
-      "version": "b10743",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10743",
-      "published_at": "2026-09-01T18:18:32Z",
-      "body_excerpt": "metal : add fa-vec tuning for M2 Pro (#28122) metal: add fa-vec tuning for M2 Pro metal : update fa-vec tuning for M2 Pro with new dtypes Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-allenai-ACE2S-SHiELD-plus-supplemental-checkpoints",
-      "project": "allenai",
-      "version": "ACE2S-SHiELD-plus-supplemental-checkpoints",
-      "url": "https://huggingface.co/allenai/ACE2S-SHiELD-plus-supplemental-checkpoints",
-      "published_at": "2026-09-01T17:54:43Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10742",
-      "project": "llama-cpp",
-      "version": "b10742",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10742",
-      "published_at": "2026-09-01T17:04:31Z",
-      "body_excerpt": "metal : add fa-vec tunings for A18 Pro (MacBook Neo) (#28152) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYC",
-      "type": "tool"
-    },
-    {
-      "id": "hf-google-gnm-v3",
-      "project": "google",
-      "version": "gnm-v3",
-      "url": "https://huggingface.co/google/gnm-v3",
-      "published_at": "2026-09-01T17:03:30Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10741",
-      "project": "llama-cpp",
-      "version": "b10741",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10741",
-      "published_at": "2026-09-01T16:35:25Z",
-      "body_excerpt": "model : load hparams.n_layer_nextn before n_layer() calls (#28159) load hparams.n_layer_nextn before n_layer() calls remove duplicate loads Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10740",
-      "project": "llama-cpp",
-      "version": "b10740",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10740",
-      "published_at": "2026-09-01T15:41:34Z",
-      "body_excerpt": "metal : fix more leaks due to missing autoreleasepools (#27883) metal : fix more leaks due to missing autoreleasepools metal : rename variable metal : fix another missing pool warning Co-authored-by: YiChen Lv --------- Co-authored-by: YiChen Lv Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Lin",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10739",
-      "project": "llama-cpp",
-      "version": "b10739",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10739",
-      "published_at": "2026-09-01T15:15:28Z",
-      "body_excerpt": "metal : add fa-vec tuning for M2 Max (#28015) Rows for M2 Max (30 GPU cores) collected with 'ggml-metal-tuning fa-vec --dtype f16,q8_0', pasted into fa_vec_tuned_table. ref: Assisted-by: pi:llama.cpp/Qwen3.8-27B Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10738",
-      "project": "llama-cpp",
-      "version": "b10738",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10738",
-      "published_at": "2026-09-01T14:40:01Z",
-      "body_excerpt": "sycl : support limit max alloc memory within 2GB for host-pinned memory (#27559) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10737",
-      "project": "llama-cpp",
-      "version": "b10737",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10737",
-      "published_at": "2026-09-01T14:03:40Z",
-      "body_excerpt": "qwen4exp: fix seq_cp, block position keying, mtmd input, cuda abort, add tests (#27941) qwen4exp: follow up fixes -kvu NaN collapse fix Assisted-by: Claude indexer cache ext.x/ext.y restore fix Assisted-by: Claude kv-cells: rename seq_set to seq_get_all seq_get is already taken by the single-id getter, so the suggested name cannot be overloaded on return type alone. Assisted-by: Claude memory-hybr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10736",
-      "project": "llama-cpp",
-      "version": "b10736",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10736",
-      "published_at": "2026-09-01T13:29:54Z",
-      "body_excerpt": "tests : fix log verbosity for test-llama-archs (#28147) tests : fix log verbosity for test-llama-archs cont : naming cont : add note Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-Nemotron-3-Diarization",
-      "project": "nvidia",
-      "version": "Nemotron-3-Diarization",
-      "url": "https://huggingface.co/nvidia/Nemotron-3-Diarization",
-      "published_at": "2026-09-01T13:16:57Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10734",
-      "project": "llama-cpp",
-      "version": "b10734",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10734",
-      "published_at": "2026-09-01T11:57:33Z",
-      "body_excerpt": "metal: enable Metal 4.0 tensor API on M5+/A19+ (#27461) metal : request Metal 4.0 language version for the tensor API metal : load the tensor API kernels from a separate metallib tests : add external-metallib tensor API regression test metal : fix metallib build order for the tensor API kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabl",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10733",
-      "project": "llama-cpp",
-      "version": "b10733",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10733",
-      "published_at": "2026-09-01T10:00:12Z",
-      "body_excerpt": "ci: Bump ggml-org/ccache-action to v1.2.24 (#28083) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 7.14) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) An",
-      "type": "tool"
     }
   ]
 }
