@@ -1,6 +1,204 @@
 {
-  "updated_at": "2026-12-02T01:46:26Z",
+  "updated_at": "2026-12-03T06:42:44Z",
   "releases": [
+    {
+      "id": "llama-cpp-b12939",
+      "project": "llama-cpp",
+      "version": "b12939",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12939",
+      "published_at": "2026-12-03T02:53:52Z",
+      "body_excerpt": "test: fix mistral-large4 rope test randomly fails (#33519) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12938",
+      "project": "llama-cpp",
+      "version": "b12938",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12938",
+      "published_at": "2026-12-03T02:38:49Z",
+      "body_excerpt": "model: support Amazon-FMR/Ergo (#33485) model: support Amazon-FMR/Ergo Proper tensor mapping fix ci Update conversion/ergo.py Co-authored-by: Sigbjørn Skjæret address review comments no awkward renaming --------- Co-authored-by: Sigbjørn Skjæret Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Lin",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12937",
+      "project": "llama-cpp",
+      "version": "b12937",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12937",
+      "published_at": "2026-12-03T02:20:50Z",
+      "body_excerpt": "mtmd : emit the first Drama 3 streaming audio frame immediately (#33512) mtmd : emit the first Drama 3 streaming audio frame immediately mtmd : rename mtmd-helper-fish-dac.h to mtmd-helper-impl.h Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12936",
+      "project": "llama-cpp",
+      "version": "b12936",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12936",
+      "published_at": "2026-12-03T02:03:23Z",
+      "body_excerpt": "webgpu: skip the expert slots with id -1 in mul_mat_scale (fix CI) (#33515) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12935",
+      "project": "llama-cpp",
+      "version": "b12935",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12935",
+      "published_at": "2026-12-03T01:36:00Z",
+      "body_excerpt": "common : add Olala chat parser (#33514) common : add Olala chat parser Parse the analysis/final/tools channels instead of returning the raw turn as content, with XML tool calls carrying JSON arguments. common : address review from aldehir Drop the lazy grammar and trigger on the tools channel opener, so tool markup written in the answer stays content. Require the channel end everywhere. Without re",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12934",
+      "project": "llama-cpp",
+      "version": "b12934",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12934",
+      "published_at": "2026-12-03T01:20:02Z",
+      "body_excerpt": "ggml : reject BF16 inputs in supports_op for ops without a BF16 kernel (CPU, CUDA) (#33190) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulk",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12932",
+      "project": "llama-cpp",
+      "version": "b12932",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12932",
+      "published_at": "2026-12-03T01:04:05Z",
+      "body_excerpt": "ggml : rename the mul_mat scale arguments after their operands (#33431) ggml_mul_mat_ext and ggml_mul_mat_id_ext take the scale side-cars as scale_weight and scale_activations, which describes them by how LLM models happen to use the operands. Name them after the operands they scale instead: scale_a and scale_b, scale_as and scale_b. This matches the internal ggml_get_src_scale(op, i) helper, whic",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12931",
+      "project": "llama-cpp",
+      "version": "b12931",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12931",
+      "published_at": "2026-12-02T21:19:57Z",
+      "body_excerpt": "rpc : add SUPPORTS_OP command (#32532) rpc : add SUPPORTS_OP command The RPC device used to report every op as supported, so the scheduler and llama's fused-op probes could pick ops the remote backend cannot run. One case is flash attention over K/V rows on Vulkan. Add RPC_CMD_SUPPORTS_OP, which takes a serialized graph in the same format as GRAPH_COMPUTE and returns one support flag per node. On ",
+      "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-asenavln-4b",
+      "project": "nvidia",
+      "version": "asenavln-4b",
+      "url": "https://huggingface.co/nvidia/asenavln-4b",
+      "published_at": "2026-12-02T18:48:45Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b12930",
+      "project": "llama-cpp",
+      "version": "b12930",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12930",
+      "published_at": "2026-12-02T18:30:51Z",
+      "body_excerpt": "vulkan: update topk_moe to handle bias rather than clamp (#32957) vulkan: update topk_moe to handle bias rather than clamp use log1p in topk_moe Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.0",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12929",
+      "project": "llama-cpp",
+      "version": "b12929",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12929",
+      "published_at": "2026-12-02T18:10:40Z",
+      "body_excerpt": "CUDA: reject non-contiguous src in XIELU and LEAKY_RELU supports_op (#33383) ggml_cuda_op_xielu and ggml_cuda_op_leaky_relu assert a contiguous src0, but supports_op accepted strided views and the process aborted instead of falling back to another backend. Add test-backend-ops cases with a non-contiguous src for both ops. Fixes #33200 Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12928",
+      "project": "llama-cpp",
+      "version": "b12928",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12928",
+      "published_at": "2026-12-02T17:47:47Z",
+      "body_excerpt": "CUDA: do not use __restrict__ in FA vec helpers with PDL (#33384) ggml_cuda_memcpy_1 and the vec FA dot product / dequantize helpers take __restrict__ pointers. Once inlined, nvcc emits the Q loads of flash_attn_ext_vec as read-only (ld.global.nc) loads and hoists them above ggml_cuda_pdl_sync() (griddepcontrol.wait). With PDL the vec kernel calls ggml_cuda_pdl_lc() at its start, so it can then re",
+      "type": "tool"
+    },
+    {
+      "id": "transformers-v5.25.1",
+      "project": "transformers",
+      "version": "v5.25.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "published_at": "2026-12-02T17:30:34Z",
+      "body_excerpt": "Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo Fix activate_past_recording default value (#51640) by @Cyrilvallez [kernels] Use mamba-ssm v6 and flash-attn4",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12927",
+      "project": "llama-cpp",
+      "version": "b12927",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12927",
+      "published_at": "2026-12-02T14:07:11Z",
+      "body_excerpt": "CUDA: fix grid-stride loop step in k_get_rows (#33140) Each thread in k_get_rows processes 2 elements per iteration (i00 starts at 2(blockIdx.yblockDim.x + threadIdx.x)), so the loop stride must be 2gridDim.yblockDim.x instead of gridDim.y*blockDim.x to avoid redundant iterations and overlapping writes when ne00 > 256. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silic",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12926",
+      "project": "llama-cpp",
+      "version": "b12926",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12926",
+      "published_at": "2026-12-02T13:22:07Z",
+      "body_excerpt": "server : avoid re-verifying tokens on checkpoint replay at temp 0 (#33373) server : re-accept replayed draft tokens at temp 0 (#23268) Assisted-by: Claude Opus 5.5 Update tools/server/server-context.cpp cont : remove comment --------- Co-authored-by: Ruixiang Wang Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enab",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12925",
+      "project": "llama-cpp",
+      "version": "b12925",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12925",
+      "published_at": "2026-12-02T12:43:11Z",
+      "body_excerpt": "hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (#33497) Move F8_E4M3 HMX-FP16 scaling from weight dequant to the F32 epilogue, add hvx_vec_mul_f32_f32_ieee for pre-v79 to properly handle INF in scales. Also move shared qf32 vector helpers into hvx-base.h. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12924",
+      "project": "llama-cpp",
+      "version": "b12924",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12924",
+      "published_at": "2026-12-02T11:48:38Z",
+      "body_excerpt": "sycl: extend K-type validation to V-types for flash attention (#32703) sycl: extend K-type validation to V-types for flash attention Same fix as the one done for CUDA in #24403 Assisted-by: Claude Opus 5.5 sycl: moved KV-type support check before MKL path. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFr",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12923",
+      "project": "llama-cpp",
+      "version": "b12923",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12923",
+      "published_at": "2026-12-02T11:10:11Z",
+      "body_excerpt": "app : set distinct PDB_NAME for llama-app (#33156) Overview On Windows shared builds ( and ), both () and (, producing ) write to () with the default linker PDB name . When links after , MSVC updates in place (bumping its PDB age from 1 to 2 and overwriting 's DBI/symbol streams), which breaks symbol loading when debugging . Set on so emits while keeps . Additional information Refs #23296 Validati",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12921",
+      "project": "llama-cpp",
+      "version": "b12921",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12921",
+      "published_at": "2026-12-02T07:05:33Z",
+      "body_excerpt": "llama : refactor decision model api (#33305) non-overlap version wip drop ggml_prec_set Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12919",
+      "project": "llama-cpp",
+      "version": "b12919",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12919",
+      "published_at": "2026-12-02T04:42:36Z",
+      "body_excerpt": "hexagon: optimize IQ2_XSS grid gathers (#33407) Co-authored-by: Max Krasnyansky Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12918",
+      "project": "llama-cpp",
+      "version": "b12918",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12918",
+      "published_at": "2026-12-02T04:14:42Z",
+      "body_excerpt": "ggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12917",
+      "project": "llama-cpp",
+      "version": "b12917",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12917",
+      "published_at": "2026-12-02T03:55:08Z",
+      "body_excerpt": "jinja : support Unicode whitespace and multi-byte chars in strip/trim (#33461) jinja : support Unicode whitespace and multi-byte chars in strip/trim Assisted-by: Antigravity jinja : clarify Unicode strip comments and use args.func_name Assisted-by: Antigravity --------- Co-authored-by: matheusbrito Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI e",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12910",
       "project": "llama-cpp",
@@ -173,6 +371,42 @@
       "type": "model"
     },
     {
+      "id": "hf-allenai-molmoweb2_4B",
+      "project": "allenai",
+      "version": "molmoweb2_4B",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B",
+      "published_at": "2026-11-30T19:56:55Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_9B",
+      "project": "allenai",
+      "version": "molmoweb2_9B",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B",
+      "published_at": "2026-11-30T19:54:05Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_9B_stage2",
+      "project": "allenai",
+      "version": "molmoweb2_9B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage2",
+      "published_at": "2026-11-30T19:51:54Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_9B_stage1",
+      "project": "allenai",
+      "version": "molmoweb2_9B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_9B_stage1",
+      "published_at": "2026-11-30T19:49:44Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12868",
       "project": "llama-cpp",
       "version": "b12868",
@@ -189,6 +423,15 @@
       "published_at": "2026-11-30T18:52:06Z",
       "body_excerpt": "jinja : fix negative string indexing (#33370) jinja : fix negative string indexing jinja : avoid redundant casts in negative index path Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Alpamayo2-Edge-Robotics",
+      "project": "nvidia",
+      "version": "Alpamayo2-Edge-Robotics",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-Robotics",
+      "published_at": "2026-11-30T17:35:42Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "unsloth-v0.1.926-beta",
@@ -357,6 +600,15 @@
       "project": "ollama",
       "version": "v0.40.20-rc0",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "published_at": "2026-11-28T23:06:39Z",
+      "body_excerpt": "What's Changed bump llama-server by @pdevine in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.20-rc1",
+      "project": "ollama",
+      "version": "v0.40.20-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
       "published_at": "2026-11-28T23:06:39Z",
       "body_excerpt": "What's Changed bump llama-server by @pdevine in Full Changelog:",
       "type": "tool"
@@ -641,6 +893,33 @@
       "type": "tool"
     },
     {
+      "id": "hf-allenai-molmoweb2_4B_stage2",
+      "project": "allenai",
+      "version": "molmoweb2_4B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage2",
+      "published_at": "2026-11-26T23:15:02Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_4B_stage1",
+      "project": "allenai",
+      "version": "molmoweb2_4B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_4B_stage1",
+      "published_at": "2026-11-26T23:13:36Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_27B_stage2",
+      "project": "allenai",
+      "version": "molmoweb2_27B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage2",
+      "published_at": "2026-11-26T23:11:06Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b12800",
       "project": "llama-cpp",
       "version": "b12800",
@@ -648,6 +927,24 @@
       "published_at": "2026-11-26T23:08:22Z",
       "body_excerpt": "opencl: add MoE int8 bin kernel host side changes for Adreno A850 (#33069) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (C",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_27B_stage1",
+      "project": "allenai",
+      "version": "molmoweb2_27B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B_stage1",
+      "published_at": "2026-11-26T23:04:38Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_27B",
+      "project": "allenai",
+      "version": "molmoweb2_27B",
+      "url": "https://huggingface.co/allenai/molmoweb2_27B",
+      "published_at": "2026-11-26T23:01:45Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12798",
@@ -945,6 +1242,24 @@
       "published_at": "2026-11-25T21:51:00Z",
       "body_excerpt": "ggml: allow input async copies (#30685) ggml: allow input async copies Copy the host inputs of a split with set_tensor_async followed by a single synchronize, instead of one blocking copy per input. This is opt-in per device through the new async_host_input cap, which only CUDA sets. Other backends keep the current path. The async path is used without pipeline parallelism only. With pipeline paral",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-MiniMax-H3-FP8",
+      "project": "nvidia",
+      "version": "MiniMax-H3-FP8",
+      "url": "https://huggingface.co/nvidia/MiniMax-H3-FP8",
+      "published_at": "2026-11-25T17:37:00Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-MiniMax-H3-NVFP4",
+      "project": "nvidia",
+      "version": "MiniMax-H3-NVFP4",
+      "url": "https://huggingface.co/nvidia/MiniMax-H3-NVFP4",
+      "published_at": "2026-11-25T17:36:23Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12728",
@@ -1719,6 +2034,24 @@
       "published_at": "2026-11-21T04:28:53Z",
       "body_excerpt": "sycl: Improve Grouped XMX GEMM by avoiding SLM staging (#31428) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "project": "nvidia",
+      "version": "Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-SurfaceCode-Experimental-Ultra",
+      "published_at": "2026-11-21T01:16:57Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-Ising-Decoder-ColorCode-Experimental-Ultra",
+      "project": "nvidia",
+      "version": "Ising-Decoder-ColorCode-Experimental-Ultra",
+      "url": "https://huggingface.co/nvidia/Ising-Decoder-ColorCode-Experimental-Ultra",
+      "published_at": "2026-11-21T01:16:56Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "unsloth-v0.1.922-beta",
@@ -15011,177 +15344,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10797",
       "published_at": "2026-09-04T08:36:28Z",
       "body_excerpt": "ggml-cpu(s390x) : fix q5_1 uninitialized v_acc (#28332) Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10796",
-      "project": "llama-cpp",
-      "version": "b10796",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10796",
-      "published_at": "2026-09-04T05:31:09Z",
-      "body_excerpt": "src : add n_expert_used_max function (#28323) src : add n_expert_used_max function With Commit c61b98b875eaa5e654a3f5c73b34c310d2c6ab4c (\"model: add NVIDIA Nemotron-3-Puzzle-75B-A9B (NemotronHPuzzle) support (#25444)\") it is now possible for each layer to have a specific number of experts but there are a few checks that need to be updated to handle this upon model loading. For example: And later: ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10795",
-      "project": "llama-cpp",
-      "version": "b10795",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10795",
-      "published_at": "2026-09-04T04:30:55Z",
-      "body_excerpt": "sycl: fuse rms_norm+mul+add and add+add residual chains (#27610) Fuse RMS_NORM+MUL+ADD and ADD+ADD under GGML_SYCL_ENABLE_FUSION. ADD+ADD uses the same binbcast indexing and type matrix as standalone add() (f32, f16, f16/f32, i32, i16, bf16, including broadcast and non-contiguous). Unsupported combinations fall back to two add() launches. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10794",
-      "project": "llama-cpp",
-      "version": "b10794",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10794",
-      "published_at": "2026-09-04T03:20:12Z",
-      "body_excerpt": "SYCL: Refactor GGML_SYCL_ENABLE_MKL_FA to global var (#26863) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYC",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10793",
-      "project": "llama-cpp",
-      "version": "b10793",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10793",
-      "published_at": "2026-09-03T22:18:00Z",
-      "body_excerpt": "llama: fix whole source code rebuilt on each new commit (#28278) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10792",
-      "project": "llama-cpp",
-      "version": "b10792",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10792",
-      "published_at": "2026-09-03T21:09:20Z",
-      "body_excerpt": "common/json-schema : fix GBNF grammar generation for empty object schemas (#28279) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10791",
-      "project": "llama-cpp",
-      "version": "b10791",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10791",
-      "published_at": "2026-09-03T20:22:55Z",
-      "body_excerpt": "opencl: quant lm_head / decode GEMV and medium-batch GEMM optimizations (speculative decoding/MTP) (#26477) opencl: quant lm_head / decode GEMV and medium-batch GEMM optimizations opencl: guard q4_K/q6_K tiled_ns convert-kernel registration for non-Adreno build opencl: gate q4_K MUL_MAT+GLU fusion dispatch to Adreno opencl: require the noshuffle weight layout in the q4_K GLU fusion gate opencl: do",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10790",
-      "project": "llama-cpp",
-      "version": "b10790",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10790",
-      "published_at": "2026-09-03T19:52:20Z",
-      "body_excerpt": "tune MMVQ to MMQ crossover for SM87 (#28285) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10786",
-      "project": "llama-cpp",
-      "version": "b10786",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10786",
-      "published_at": "2026-09-03T12:44:27Z",
-      "body_excerpt": "mtmd: propagate const to preproc class (#28310) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Androi",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10785",
-      "project": "llama-cpp",
-      "version": "b10785",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10785",
-      "published_at": "2026-09-03T12:19:45Z",
-      "body_excerpt": "metal : add sparse FA (#28098) metal : support n_kv_max sparse mask hint in flash attention vec kernel add kernel_flash_attn_ext_vec_idx: compacts finite mask entries into a per-row index list (Hillis-Steele scan, one threadgroup per row) extend vec FA kernel with optional sparse index gathering (FC slot 5) add host-side gate: sparse path when n_kv_max > 0, mask present, supported head sizes / KV ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10784",
-      "project": "llama-cpp",
-      "version": "b10784",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10784",
-      "published_at": "2026-09-03T11:52:21Z",
-      "body_excerpt": "metal : fix glu dispatch with ne00 = 1 (#28306) metal : fix glu dispatch with ne00 = 1 tests : disable ill-defined tests Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10783",
-      "project": "llama-cpp",
-      "version": "b10783",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10783",
-      "published_at": "2026-09-03T11:17:14Z",
-      "body_excerpt": "mtmd : add in various places (#28307) mtmd : mark context as const in more methods Mark as in: mtmd_bitmap_init_lazy mtmd_tokenize mtmd_tokenize_from_parts mtmd_helper_support_video mtmd_helper_bitmap_init_from_file mtmd_helper_bitmap_init_from_buf mtmd_helper_video_init mtmd_helper_video_init_from_buf mtmd_helper_model_can_chat The tokenization functions in particular are useful to have marked , ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10782",
-      "project": "llama-cpp",
-      "version": "b10782",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10782",
-      "published_at": "2026-09-03T10:26:22Z",
-      "body_excerpt": "CUDA: Allow concurrent streams per split for multi-GPU (#28198) CUDA: Allow CUDA optimization per split for multi-GPU. Previous guard caused multi-GPU to skip the graph optimization. The graph is already split per device and the optimization doesnt run over the whole model but once per split, and thus should be allowed. However, the CUDA event ggml_cuda_concurrent_event belongs to whichever GPU wa",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10781",
-      "project": "llama-cpp",
-      "version": "b10781",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10781",
-      "published_at": "2026-09-03T09:57:39Z",
-      "body_excerpt": "vulkan: fix FA dequant path engagement (#28190) Skip the nb[3] check when ne[3] == 1, the shader never reads it for a single stream. Cache views carry the full-buffer stride there, so the old check reduced to n_kv == kv_size and the path only engaged with the cache full. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10780",
-      "project": "llama-cpp",
-      "version": "b10780",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10780",
-      "published_at": "2026-09-03T09:33:43Z",
-      "body_excerpt": "sycl : enhance the api to support peer-to-peer copy (#27550) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10778",
-      "project": "llama-cpp",
-      "version": "b10778",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10778",
-      "published_at": "2026-09-03T08:56:59Z",
-      "body_excerpt": "misc : prevent RAM peaking at model loading stage (#27483) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL F",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10777",
-      "project": "llama-cpp",
-      "version": "b10777",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10777",
-      "published_at": "2026-09-03T08:27:43Z",
-      "body_excerpt": "sycl: reduce redundant work in Q4_K multi-column MMVQ (#27062) sycl: Q4_K Weight unpack optimization and reuse between destination Columns sycl: Q4_K small N (N=2..4) + two output rows by subgroup reuse of activation between two rows. sycl: gate Q4_K two-row reuse for small N=2 sycl: Fix on magic number now uses Q4_K_MMVQ_ROW_PAIR_MIN_NROWS=6272 for it, added tests for coverage around Q4_K_MMVQ_RO",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10776",
-      "project": "llama-cpp",
-      "version": "b10776",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10776",
-      "published_at": "2026-09-03T07:57:16Z",
-      "body_excerpt": "model: add NVIDIA Nemotron-3-Puzzle-75B-A9B (NemotronHPuzzle) support (#25444) hparams: add per-layer n_ff_exp/n_expert_used arrays with scalar-or-array loading G1/G2 infrastructure for variable-per-layer expert FFN size and top-k routing (required for Puzzle-75B which has 5 distinct n_ff_exp values and 7 top-k values across its 40 MoE layers). Design: rename scalar members to _impl suffix (follow",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10775",
-      "project": "llama-cpp",
-      "version": "b10775",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10775",
-      "published_at": "2026-09-03T02:16:38Z",
-      "body_excerpt": "mtmd: fix idefics3 preproc (#28273) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: Android a",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10774",
-      "project": "llama-cpp",
-      "version": "b10774",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10774",
-      "published_at": "2026-09-03T01:52:31Z",
-      "body_excerpt": "finetune: fix no KV cache (#27199) training: fix no KV cache apply @ ggerganov suggestion Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64",
       "type": "tool"
     }
   ]
