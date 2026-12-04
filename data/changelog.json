@@ -1,6 +1,195 @@
 {
-  "updated_at": "2026-12-03T06:42:44Z",
+  "updated_at": "2026-12-04T07:38:59Z",
   "releases": [
+    {
+      "id": "unsloth-v0.1.929-beta",
+      "project": "unsloth",
+      "version": "v0.1.929-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta",
+      "published_at": "2026-12-04T06:30:35Z",
+      "body_excerpt": "Qwen4 35B-A3B is here! Qwen4 35B-A3B is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. Highlights Run Qwen4-35B-A3B: with vision + 1M context. Unsloth automatically setups engram for optimal perf",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12974",
+      "project": "llama-cpp",
+      "version": "b12974",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12974",
+      "published_at": "2026-12-04T06:24:29Z",
+      "body_excerpt": "hexagon: CONV_2D/3D Cin chunking and cost-based tile solver (#32989) hexagon: CONV_2D/3D Cin chunking and cost-based tile solver stage input channels in chunks stage per (channel, kd) channel stride > 24-bit 2D DMA stride limit split weight packing into work items replace first-fit tile selection with a solver use fastdiv for the dilation division in the per-channel stage path hexagon: conv-2d/3d ",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.928-beta",
+      "project": "unsloth",
+      "version": "v0.1.928-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta",
+      "published_at": "2026-12-04T04:51:23Z",
+      "body_excerpt": "Qwen4 35B-A3B is here! Qwen4 35B-A3B is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. Highlights Run Qwen4-35B-A3B: with vision + 1M context. Unsloth automatically setups engram for optimal perf",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.21",
+      "project": "ollama",
+      "version": "v0.40.21",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "published_at": "2026-12-04T03:20:31Z",
+      "body_excerpt": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in llama.cpp: version bump b12973 by @dhiltgen in docs: document licenses field in show api by @mintlify[bot] in New Contributors @mintlify[bot] made their first contribution in @sarahwu185 made their first contribution in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "transformers-v5.26.0",
+      "project": "transformers",
+      "version": "v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "published_at": "2026-12-04T02:09:29Z",
+      "body_excerpt": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, handles text generation, and handles image and video inputs. The documentation shows usage with the checkpoint. Links: Documentation Add qwen4 (#51678) by @vasqu in #51678 Qwen4 MoE Qwen4 MoE uses the",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.927-beta",
+      "project": "unsloth",
+      "version": "v0.1.927-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta",
+      "published_at": "2026-12-04T02:03:36Z",
+      "body_excerpt": "Qwen4 35B-A3B is here! Qwen4 35B-A3B is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM. Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases. Highlights Run Qwen4-35B-A3B: with vision + 1M context. Unsloth automatically setups engram for optimal perf",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12973",
+      "project": "llama-cpp",
+      "version": "b12973",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+      "published_at": "2026-12-03T23:47:15Z",
+      "body_excerpt": "hexagon: move conv2d_dw kernels to a separate file (#32982) hexagon: move conv2d-dw kernels to conv2d-dw-ops.c hexagon: split conv2d-dw headers as well hexagon: add support for f16/f32 mixed types in conv2d --------- Co-authored-by: Max Krasnyansky Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12972",
+      "project": "llama-cpp",
+      "version": "b12972",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+      "published_at": "2026-12-03T23:25:14Z",
+      "body_excerpt": "vulkan: add subgroup shader for pool1d (#33221) vulkan: add subgroup shader for pool1d Assisted-by: Google AI Search Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (V",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12971",
+      "project": "llama-cpp",
+      "version": "b12971",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+      "published_at": "2026-12-03T23:07:40Z",
+      "body_excerpt": "rpc : fix stale alloc_size cache entry reused for larger src tensor (#33611) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or FLASH_ATTN_EXT on CUDA/Metal with the KV length. A size cached for a sma",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12969",
+      "project": "llama-cpp",
+      "version": "b12969",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+      "published_at": "2026-12-03T19:27:12Z",
+      "body_excerpt": "model: qwen4 (#33626) Co-authored-by: Sigbjørn Skjæret Co-authored-by: Pedro Cuenca Co-authored-by: Pascal Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12966",
+      "project": "llama-cpp",
+      "version": "b12966",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+      "published_at": "2026-12-03T17:19:04Z",
+      "body_excerpt": "hexagon: conv2d_dw 5x5 performance improvement (#32979) hexagon: conv2d-dw 5x5 kernel dbl buf DMA Co-authored-by: Todor Boinovski hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline --------- Co-authored-by: Todor Boinovski Co-authored-by: Max Krasnyansky Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12963",
+      "project": "llama-cpp",
+      "version": "b12963",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12963",
+      "published_at": "2026-12-03T16:32:38Z",
+      "body_excerpt": "ui: answer a list of CORS origins with the origin that asked (#33602) server: answer a list of CORS origins with the one that asked With more than one origin in --cors-origins, Access-Control-Allow-Origin carried the whole comma-separated list, which browsers reject. The request's own origin is now sent back when it is in the list, with Vary: Origin, and none otherwise. Assisted-by: Claude (Opus 5",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12962",
+      "project": "llama-cpp",
+      "version": "b12962",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12962",
+      "published_at": "2026-12-03T16:15:04Z",
+      "body_excerpt": "models: laguna/afmoe: move inp_out_ids crop before attn_o_proj in last layer (#33557) models: laguna/afmoe: move inp_out_ids crop before attn_o_proj in last layer Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer (il == n_layer - 1) to run before the attention output projection wo (attn_o_proj) in laguna.cpp and afmoe.cpp, and before attn_post_norm in afmoe.cpp. Since build_lora_m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12957",
+      "project": "llama-cpp",
+      "version": "b12957",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12957",
+      "published_at": "2026-12-03T15:12:16Z",
+      "body_excerpt": "CUDA: add internal ops (#33600) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (C",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12952",
+      "project": "llama-cpp",
+      "version": "b12952",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12952",
+      "published_at": "2026-12-03T14:53:52Z",
+      "body_excerpt": "deepseek41 : cut the indexer candidate mask memory (#33495) Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12951",
+      "project": "llama-cpp",
+      "version": "b12951",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12951",
+      "published_at": "2026-12-03T14:39:55Z",
+      "body_excerpt": "metal : remove the quantized FA kernels for head sizes that are not multiples of 32 (#33534) The quantized K/V branches address the cache in whole quantization blocks relative to the first element of the head, so a quantized KV cache requires the head size to be divisible by the block size (32 for q4_0/q4_1/q5_0/q5_1/q8_0) Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (MacBook, M5 Ma",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12950",
+      "project": "llama-cpp",
+      "version": "b12950",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12950",
+      "published_at": "2026-12-03T13:40:15Z",
+      "body_excerpt": "ggml : add internal ops (#33000) A custom op without a function (fun == NULL) is an internal op: userdata points to a null-terminated string that identifies an op implemented in the backends. Such an op has no ggml_ function and is not part of the API. the CPU backend finds the op by its id, supports_op is false for an id that it does not know the params of the op are in op_params, after the custo",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12948",
+      "project": "llama-cpp",
+      "version": "b12948",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12948",
+      "published_at": "2026-12-03T10:25:55Z",
+      "body_excerpt": "openvino: update to OV 2026.5, CI fixes, add model support, add mtmd support (#33505) ggml-openvino: translate recurrent cache replay graphs Assisted-by: Codex ggml-openvino: use host USM for 4-D KV on integrated GPUs Assisted-by: Codex Revert \"ggml-openvino: use host USM for 4-D KV on integrated GPUs\" This reverts commit 575db27dd93e70e5ee5aa44edb49c6e8236d43cc. ggml-openvino: key compiled replay",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12946",
+      "project": "llama-cpp",
+      "version": "b12946",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12946",
+      "published_at": "2026-12-03T10:07:27Z",
+      "body_excerpt": "vulkan: add support for kv rows to Flash Attention (#33172) vulkan: Support flash attention rows reduce prefill regression fix rdna4 prefill store row indices in shmem use separate shader instance for cm2 kv rows to avoid Nvidia slowdown add support for Xe FA shaders fixes after review zero softmax weights for inactive columns, reject op for unsupported strides fix shmem calculation, check_results",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12945",
+      "project": "llama-cpp",
+      "version": "b12945",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12945",
+      "published_at": "2026-12-03T09:54:58Z",
+      "body_excerpt": "ggml-cpu(arm): SVE Implementation of gemv q6 k 8x8 q8 k (#29256) gemv_q6_K_8x8_q8_K SVE 128 implementation - compile successful added debug logs, accuracy issue is fixed, benchmarks run SVE 256 impl - in progress SVE 256 working - needs perf optimization 8 lane svmla Expanded 16 bytes to 32 bytes of data per sb loop - doesnt work SVE 256 matches NEON Perf predicates simplified cleanup q6 scales lo",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12942",
+      "project": "llama-cpp",
+      "version": "b12942",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12942",
+      "published_at": "2026-12-03T09:29:31Z",
+      "body_excerpt": "CUDA: allow the short conv fusion when past is the state cell (#33504) Since #30139 the recurrent states are read in place from the cache, so the conv past of Inkling 2 is a view of the same state rows the store writes. The overlap check rejected that, and the fusion never matched in decode. A thread reads the K - 1 past values of its channel into registers before it stores the new state at the sa",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12939",
       "project": "llama-cpp",
@@ -9,6 +198,24 @@
       "published_at": "2026-12-03T02:53:52Z",
       "body_excerpt": "test: fix mistral-large4 rope test randomly fails (#33519) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
       "type": "tool"
+    },
+    {
+      "id": "hf-Qwen-Qwen4-35B-A3B-FP8",
+      "project": "Qwen",
+      "version": "Qwen4-35B-A3B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+      "published_at": "2026-12-03T02:46:44Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-Qwen-Qwen4-35B-A3B",
+      "project": "Qwen",
+      "version": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published_at": "2026-12-03T02:45:46Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12938",
@@ -117,6 +324,15 @@
       "published_at": "2026-12-02T17:30:34Z",
       "body_excerpt": "Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo Fix activate_past_recording default value (#51640) by @Cyrilvallez [kernels] Use mamba-ssm v6 and flash-attn4",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-Molmo3-8B",
+      "project": "allenai",
+      "version": "Molmo3-8B",
+      "url": "https://huggingface.co/allenai/Molmo3-8B",
+      "published_at": "2026-12-02T17:07:11Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12927",
@@ -306,6 +522,24 @@
       "published_at": "2026-12-01T12:18:28Z",
       "body_excerpt": "vulkan: enable split-K for GQA batches above the tile row count (#32097) vulkan: enable split-K for GQA steps above tile row count Assisted-by: Codex Simplify test cases for flash attention extension Removed nested loops for test cases with variable parameters and replaced with a single test case for specific values. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon",
       "type": "tool"
+    },
+    {
+      "id": "hf-google-medgemma-2-26B-A4B-it",
+      "project": "google",
+      "version": "medgemma-2-26B-A4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "published_at": "2026-12-01T10:30:53Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-google-medgemma-2-E4B-it",
+      "project": "google",
+      "version": "medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "published_at": "2026-12-01T10:29:45Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12894",
@@ -611,6 +845,15 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
       "published_at": "2026-11-28T23:06:39Z",
       "body_excerpt": "What's Changed bump llama-server by @pdevine in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.20",
+      "project": "ollama",
+      "version": "v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "published_at": "2026-11-28T23:06:39Z",
+      "body_excerpt": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131. Note: Molmo 3 is supported on Apple silicon in this relea",
       "type": "tool"
     },
     {
@@ -1456,6 +1699,15 @@
       "version": "CodonFM-Encodon-5B-v1",
       "url": "https://huggingface.co/nvidia/CodonFM-Encodon-5B-v1",
       "published_at": "2026-11-24T21:21:14Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-Molmo3-4B",
+      "project": "allenai",
+      "version": "Molmo3-4B",
+      "url": "https://huggingface.co/allenai/Molmo3-4B",
+      "published_at": "2026-11-24T19:35:50Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -15245,105 +15497,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10817",
       "published_at": "2026-09-05T09:27:03Z",
       "body_excerpt": "sycl: attribute device allocations by site (GGML_SYCL_MEMTRACE) (#27631) define two new environment variables to better understand how much memory is being allocated, and when. This has been invaluable in inproving the --fit algorithm, and is likely to be useful when debugging other memory-related issues. will be required to enable the following: GGML_SYCL_MEMTRACE=1 will show per-site memory usag",
-      "type": "tool"
-    },
-    {
-      "id": "sglang-v0.5.19",
-      "project": "sglang",
-      "version": "v0.5.19",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
-      "published_at": "2026-09-05T02:27:42Z",
-      "body_excerpt": "Highlights 786 PRs from 214 contributors. New models in this release (see the cookbook for all supported models): | Model | Type | PRs | Cookbook | |---|---|---|---| | Qwen3.8 (2.4T-A95B) | Autoregressive | #35758 ⭐ | link | | Qwen3.8-27B | Autoregressive | #34859 | link | | dots3.note | Autoregressive | #33829 ⭐ | link | | Ling-3.0-flash | Autoregressive | #33561 | link | | Ling-3.0-tiny | Autore",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-Qwen3.8-27B-NVFP4",
-      "project": "nvidia",
-      "version": "Qwen3.8-27B-NVFP4",
-      "url": "https://huggingface.co/nvidia/Qwen3.8-27B-NVFP4",
-      "published_at": "2026-09-04T21:43:04Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10816",
-      "project": "llama-cpp",
-      "version": "b10816",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10816",
-      "published_at": "2026-09-04T19:57:56Z",
-      "body_excerpt": "metal : add remaining fa-vec tunings for M3 (#28396) addition of m3 in fa_vec_tuned_table adding q4_0,q4_1,q5_0,q5_1 in ggml-metal-tuning Fix formatting in ggml-metal-tuning.cpp Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-v0.4.0",
-      "project": "llama-cpp",
-      "version": "v0.4.0",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.4.0",
-      "published_at": "2026-09-04T19:56:47Z",
-      "body_excerpt": "Overview llama.cpp 0.4.0 adds initial Qwen3.8-Flash-Next and Nemotron-3-Puzzle support, on-demand tensor reading, per-slot server context limits, video input options, and a ggml update to 0.23.0 with major sparse flash attention and RDMA work. API changes Added and (#27794). Added to quantize params (#27795). Bumped session/state versions for KV-cell token tracking (#27762). Added and (#28250). Ma",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10814",
-      "project": "llama-cpp",
-      "version": "b10814",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10814",
-      "published_at": "2026-09-04T19:30:32Z",
-      "body_excerpt": "opencl: extend the elementwise and data‐movement op coverage (#27633) opencl: add extended elementwise unary ops (sgn, step, elu, hardswish, hardsigmoid, floor, ceil, round, trunc) Adds nine GGML_UNARY_OP_ elementwise ops that were falling back to CPU on the OpenCL backend, following the same variant shape as the existing ABS op: f32, f32_4 (vec4), f16, f16_4 (vec4), and stride-addressed f32_nc / ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10813",
-      "project": "llama-cpp",
-      "version": "b10813",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10813",
-      "published_at": "2026-09-04T19:02:50Z",
-      "body_excerpt": "opencl: add Adreno xmem SDPA path (#26331) opencl: add Adreno xmem SDPA path Assisted-by: Codex Removed the Adreno-specific queue profiling override Clean up formatting 修复数值误差优化gqa/mask attn Assisted-by: Codex add env GGML_OPENCL_XMEM_SDPA Assisted-by: OpenAI Codex --------- Co-authored-by: happyyzy Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10809",
-      "project": "llama-cpp",
-      "version": "b10809",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10809",
-      "published_at": "2026-09-04T17:55:12Z",
-      "body_excerpt": "llama.cpp : bump version to 0.4.0 (#28386) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10798",
-      "project": "llama-cpp",
-      "version": "b10798",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10798",
-      "published_at": "2026-09-04T15:03:27Z",
-      "body_excerpt": "common : make build info output stream configurable (#28322) Let llama_print_build_info write to a caller-provided FILE* instead of hardcoding stderr. The parameter defaults to stderr so existing callers keep their current behavior. The version command in llama-app now passes stdout, so plain version output goes to stdout where users expect it. Signed-off-by: Adrien Gallouët Website: Attestations:",
-      "type": "tool"
-    },
-    {
-      "id": "hf-allenai-OlmoEarth-v1_3-Base",
-      "project": "allenai",
-      "version": "OlmoEarth-v1_3-Base",
-      "url": "https://huggingface.co/allenai/OlmoEarth-v1_3-Base",
-      "published_at": "2026-09-04T15:00:16Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-nvidia-NVIDIA-Nemotron-Labs-3-Competitive-Coding-550B-A55B-NVFP4",
-      "project": "nvidia",
-      "version": "NVIDIA-Nemotron-Labs-3-Competitive-Coding-550B-A55B-NVFP4",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-3-Competitive-Coding-550B-A55B-NVFP4",
-      "published_at": "2026-09-04T14:34:50Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10797",
-      "project": "llama-cpp",
-      "version": "b10797",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10797",
-      "published_at": "2026-09-04T08:36:28Z",
-      "body_excerpt": "ggml-cpu(s390x) : fix q5_1 uninitialized v_acc (#28332) Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP",
       "type": "tool"
     }
   ]
