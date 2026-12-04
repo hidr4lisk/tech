@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-04T07:38:59Z",
+  "updated_at": "2026-12-04T20:32:39Z",
   "releases": [
+    {
+      "id": "llama-cpp-b12995",
+      "project": "llama-cpp",
+      "version": "b12995",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12995",
+      "published_at": "2026-12-04T20:12:30Z",
+      "body_excerpt": "models : avoid using explicit inplace ops (#33721) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libr",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12994",
+      "project": "llama-cpp",
+      "version": "b12994",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12994",
+      "published_at": "2026-12-04T18:49:27Z",
+      "body_excerpt": "vulkan: tune Flash Attention flip shader for RDNA3/4 large ubatch (#33683) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (C",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12992",
+      "project": "llama-cpp",
+      "version": "b12992",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12992",
+      "published_at": "2026-12-04T16:42:50Z",
+      "body_excerpt": "openvino: CI fixes, new models, improve NPU, Q2_0 support (#33652) ggml-openvino : add Q2_0 and Bonsai 2 support openvino: enable text inference for Nemotron Lightning and LFM3 Assisted-by: Codex openvino: enable NPU host gather by default docs : host gather is on by default openvino: compute ELU with an accurate expm1 ggml-openvino: compute NPU RoPE cos/sin on the host for long contexts Assisted-",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12991",
+      "project": "llama-cpp",
+      "version": "b12991",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12991",
+      "published_at": "2026-12-04T16:22:07Z",
+      "body_excerpt": "server: remove legacy mmproj_model loading event (#33676) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12988",
+      "project": "llama-cpp",
+      "version": "b12988",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12988",
+      "published_at": "2026-12-04T16:07:10Z",
+      "body_excerpt": "ggml-cpu(s390x): use optimized kernels (#33260) Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUD",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12987",
+      "project": "llama-cpp",
+      "version": "b12987",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12987",
+      "published_at": "2026-12-04T15:34:58Z",
+      "body_excerpt": "common : recognize Q4_K in the -hf default quant preference (#33686) Repos shipping a bare Q4_K quant next to Q8_0 fell through to Q8_0 by default, since only Q4_K_M and Q8_0 were in the preference list. Try Q4_K between the two; the tag still matches as a full token, so Q4_K never picks a Q4_K_M file and vice versa. Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12986",
+      "project": "llama-cpp",
+      "version": "b12986",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12986",
+      "published_at": "2026-12-04T14:14:45Z",
+      "body_excerpt": "opencl : fix build (#33691) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-v1.1.1",
+      "project": "llama-cpp",
+      "version": "v1.1.1",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
+      "published_at": "2026-12-04T08:21:49Z",
+      "body_excerpt": "Overview llama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Ergo (1.1T MoE), clef-omni, Apertus v1.5 text support and MiniCPM5 MoE, reworks the decision-model batch API into pool spans and attention scopes, and brings background tasks for the built-in shell tool in together with the matching task list in Llama Chat. It also fixes a long list of core and server issues (shared SWA cell reuse, the KV ca",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12977",
+      "project": "llama-cpp",
+      "version": "b12977",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12977",
+      "published_at": "2026-12-04T07:46:23Z",
+      "body_excerpt": "llama.cpp : bump version to 1.1.1 (#33672) llama.cpp : bump version to 1.1.1 authors : update Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vu",
+      "type": "tool"
+    },
+    {
+      "id": "hf-microsoft-Sico-GUI-9B",
+      "project": "microsoft",
+      "version": "Sico-GUI-9B",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-9B",
+      "published_at": "2026-12-04T07:06:55Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-Sico-GUI-4B",
+      "project": "microsoft",
+      "version": "Sico-GUI-4B",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+      "published_at": "2026-12-04T07:06:52Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-Sico-GUI-2B",
+      "project": "microsoft",
+      "version": "Sico-GUI-2B",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-2B",
+      "published_at": "2026-12-04T07:06:50Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-Sico-GUI-0.8B",
+      "project": "microsoft",
+      "version": "Sico-GUI-0.8B",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-0.8B",
+      "published_at": "2026-12-04T07:06:48Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
     {
       "id": "unsloth-v0.1.929-beta",
       "project": "unsloth",
@@ -15470,33 +15587,6 @@
       "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0",
       "published_at": "2026-09-05T23:49:00Z",
       "body_excerpt": "Use Ollama models in ChatGPT Desktop Ollama models can now be used directly in ChatGPT Desktop, so you can keep your existing workflow while running open models. Setup is available from the Ollama app on MacOS. This release also improves structured output performance on Apple Silicon, adds support for OpenAI-compatible client tool search and response compaction. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10819",
-      "project": "llama-cpp",
-      "version": "b10819",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10819",
-      "published_at": "2026-09-05T10:36:39Z",
-      "body_excerpt": "metal : fix memory leak in early return (#28399) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Andro",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10818",
-      "project": "llama-cpp",
-      "version": "b10818",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10818",
-      "published_at": "2026-09-05T09:56:20Z",
-      "body_excerpt": "sycl : fix test-backend-ops CI break && restore Kronecker product FWHT support (#28016) (#28254) Reapply \"sycl : add Kronecker product FWHT support for sizes 384, 640, 768, 12…\" (#28184) This reverts commit c845263f8b7d60113e213a3bd2d5cc6472ccf204. tests : fix unused variable M in test-backend-ops tests: fix trailing space error and isolate kronecker tests for sycl backend only Website: Attestatio",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10817",
-      "project": "llama-cpp",
-      "version": "b10817",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10817",
-      "published_at": "2026-09-05T09:27:03Z",
-      "body_excerpt": "sycl: attribute device allocations by site (GGML_SYCL_MEMTRACE) (#27631) define two new environment variables to better understand how much memory is being allocated, and when. This has been invaluable in inproving the --fit algorithm, and is likely to be useful when debugging other memory-related issues. will be required to enable the following: GGML_SYCL_MEMTRACE=1 will show per-site memory usag",
       "type": "tool"
     }
   ]
