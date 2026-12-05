@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-04T20:32:39Z",
+  "updated_at": "2026-12-05T06:57:00Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13004",
+      "project": "llama-cpp",
+      "version": "b13004",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+      "published_at": "2026-12-05T04:58:20Z",
+      "body_excerpt": "qwen4exp : MTP eh_proj as one matmul over all streams and tokens (#33702) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13002",
+      "project": "llama-cpp",
+      "version": "b13002",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13002",
+      "published_at": "2026-12-04T23:36:01Z",
+      "body_excerpt": "hexagon: add support for DSV4_HC_COMB (#33565) hexagon: add DSV4_HC_COMB op hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills hexagon: convert new DSV4 ops to use dma_pipeline hexagon: dsv4 support for mixed f16/f32 and f16 lowering hexagon: dsv4 minor fixes for sigmoid accuracy --------- Co-authored-by: Max Kra",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13001",
+      "project": "llama-cpp",
+      "version": "b13001",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13001",
+      "published_at": "2026-12-04T23:05:45Z",
+      "body_excerpt": "hexagon: FlashAttention optimizations and a quick MatMul quant-scales follow-up (#33741) docs : document Hexagon worker stack budget, ddr_spad, and vextract Add developer guidelines for avoiding HVX-to-scalar vextract in hot loops and using ddr_spad_base to stay within the 16 KB worker stack budget. Assisted-by: Gemini hexagon : add strip-chunked FA mask scan and tile cmask skipping Chunk fa_scan_",
+      "type": "tool"
+    },
+    {
+      "id": "sglang-v1.0.0",
+      "project": "sglang",
+      "version": "v1.0.0",
+      "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+      "published_at": "2026-12-04T22:25:32Z",
+      "body_excerpt": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options depr",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13000",
+      "project": "llama-cpp",
+      "version": "b13000",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13000",
+      "published_at": "2026-12-04T21:54:45Z",
+      "body_excerpt": "server, chat: mark media using jinja bitmask (#33555) server, chat: mark media using jinja bitmask refactor: get_media_marker(use_global: true|false) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12999",
+      "project": "llama-cpp",
+      "version": "b12999",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12999",
+      "published_at": "2026-12-04T21:39:35Z",
+      "body_excerpt": "chat : apply named tool_choice in the qwen3-coder parser (#33701) chat : apply named tool_choice in the qwen3-coder parser Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon chat : drop the qwen3-coder named tool_choice test Assisted-by: Claude Opus 5.5 Assisted-by: Gemini 4 Neon Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABL",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b12997",
+      "project": "llama-cpp",
+      "version": "b12997",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
+      "published_at": "2026-12-04T21:21:30Z",
+      "body_excerpt": "hexagon: optimize fused GLU and rescale W8A8 matmul (#33581) hexagon : optimize W8A8 signed-m rescale and FP16 GLU epilogue Use hmx_qf32_to_i32_zp128 + xor 0x80 for signed-m rescale, stage 32x64 W8A8 1g/2g GLU tiles in L1D with direct Wqf32->Vhf pack. SW-pipeline 1-vec FP16 GLU strips (2-loop scratch split for GEGLU). hexagon : move GLU strip scratch to ddr_spad and unify F16 path Stage per-worker",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b12995",
       "project": "llama-cpp",
@@ -198,6 +261,15 @@
       "published_at": "2026-12-03T23:07:40Z",
       "body_excerpt": "rpc : fix stale alloc_size cache entry reused for larger src tensor (#33611) The RPC client's alloc-size cache key for ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors. For ops in ggml_op_alloc_size_may_expand() the server-side allocation size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or FLASH_ATTN_EXT on CUDA/Metal with the KV length. A size cached for a sma",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-failure-gen-yam-bimanual-inference",
+      "project": "nvidia",
+      "version": "failure-gen-yam-bimanual-inference",
+      "url": "https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference",
+      "published_at": "2026-12-03T22:44:49Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12969",
@@ -477,6 +549,15 @@
       "published_at": "2026-12-02T12:43:11Z",
       "body_excerpt": "hexagon : fix F8_E4M3 INF scale handling in matmul epilogue (#33497) Move F8_E4M3 HMX-FP16 scaling from weight dequant to the F32 epilogue, add hvx_vec_mul_f32_f32_ieee for pre-v79 to properly handle INF in scales. Also move shared qf32 vector helpers into hvx-base.h. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-vernier",
+      "project": "allenai",
+      "version": "vernier",
+      "url": "https://huggingface.co/allenai/vernier",
+      "published_at": "2026-12-02T11:50:06Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12924",
@@ -2925,6 +3006,24 @@
       "published_at": "2026-11-18T22:56:20Z",
       "body_excerpt": "model : limite: reject mudd configs that index past mudd_tap_idx on load (#32562) n_mudd_taps comes from limite.mudd.tap_count, a scalar read separately from the length-checked tap_indices array. mudd_tap_idx is a fixed std::array indexed at [in_taps] in both the tensor load and the graph build, so a crafted GGUF with n_layer n_mudd_taps > 512 reads past the array. Reject that at hparams load; the",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-BF16",
+      "published_at": "2026-11-18T20:44:33Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E2B-2GB",
+      "published_at": "2026-11-18T20:44:14Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "hf-nvidia-Nemotron-3.5-Rerank-1B-NVFP4",
@@ -15551,42 +15650,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10821",
       "published_at": "2026-09-06T09:58:54Z",
       "body_excerpt": "metal : add remaining fa-vec tunings for M2 Max (#28458) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP1",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.0-rc1",
-      "project": "ollama",
-      "version": "v0.34.0-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0-rc1",
-      "published_at": "2026-09-05T23:49:00Z",
-      "body_excerpt": "Use Ollama models in ChatGPT Desktop Ollama models can now be used directly in ChatGPT Desktop, so you can keep your existing workflow while running open models. Setup is available from the Ollama app on MacOS. This release also improves structured output performance on Apple Silicon, adds support for OpenAI-compatible client tool search and response compaction, and makes images work correctly thr",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.0-rc3",
-      "project": "ollama",
-      "version": "v0.34.0-rc3",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0-rc3",
-      "published_at": "2026-09-05T23:49:00Z",
-      "body_excerpt": "Use Ollama models in ChatGPT Desktop Ollama models can now be used directly in ChatGPT Desktop, so you can keep your existing workflow while running open models. Setup is available from the Ollama app on MacOS. This release also improves structured output performance on Apple Silicon, adds support for OpenAI-compatible client tool search and response compaction, and makes images work correctly thr",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.0-rc4",
-      "project": "ollama",
-      "version": "v0.34.0-rc4",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0-rc4",
-      "published_at": "2026-09-05T23:49:00Z",
-      "body_excerpt": "Use Ollama models in ChatGPT Desktop Ollama models can now be used directly in ChatGPT Desktop, so you can keep your existing workflow while running open models. Setup is available from the Ollama app on MacOS. This release also improves structured output performance on Apple Silicon, adds support for OpenAI-compatible client tool search and response compaction, and makes images work correctly thr",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.0",
-      "project": "ollama",
-      "version": "v0.34.0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0",
-      "published_at": "2026-09-05T23:49:00Z",
-      "body_excerpt": "Use Ollama models in ChatGPT Desktop Ollama models can now be used directly in ChatGPT Desktop, so you can keep your existing workflow while running open models. Setup is available from the Ollama app on MacOS. This release also improves structured output performance on Apple Silicon, adds support for OpenAI-compatible client tool search and response compaction. Full Changelog:",
       "type": "tool"
     }
   ]
