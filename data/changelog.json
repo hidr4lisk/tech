@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-05T06:57:00Z",
+  "updated_at": "2026-12-05T20:08:41Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13019",
+      "project": "llama-cpp",
+      "version": "b13019",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+      "published_at": "2026-12-05T18:27:09Z",
+      "body_excerpt": "ggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689) Declare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only \"r\" to early-clobber output \"=&r\" to match the other mova.x.m blocks. Assisted-by: Antigravity Website: Attestations",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13018",
+      "project": "llama-cpp",
+      "version": "b13018",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+      "published_at": "2026-12-05T18:08:21Z",
+      "body_excerpt": "ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736) ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K Add a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when ggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked Q5_K dispatch already requires i8mm); other vector lengths fall through to the existing NEON code. One 32-byte vector covers 4 interleav",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13017",
+      "project": "llama-cpp",
+      "version": "b13017",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+      "published_at": "2026-12-05T17:43:11Z",
+      "body_excerpt": "vulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800) vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles optimize fp16 matmul for vision decoder shapes Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU)",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.22-rc0",
+      "project": "ollama",
+      "version": "v0.40.22-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "published_at": "2026-12-05T16:41:42Z",
+      "body_excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in mlxrunner: persist inactive conversation caches by @dhiltgen in llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13016",
+      "project": "llama-cpp",
+      "version": "b13016",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13016",
+      "published_at": "2026-12-05T16:19:37Z",
+      "body_excerpt": "ggml-cpu : move f8_e4m3 dot product locals inside arch guard (#33810) Fixes -Werror=unused-variable on non-AVX x86 targets introduced by #33714. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CP",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13007",
+      "project": "llama-cpp",
+      "version": "b13007",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13007",
+      "published_at": "2026-12-05T12:37:16Z",
+      "body_excerpt": "CUDA: few-row MMQ for F8_E4M3 weights (#33584) CUDA: few-row MMQ for F8_E4M3 CUDA: few-row MMQ for F8_E4M3 on Ada and Ampere CUDA: few-row gate checks dim-0 strides and F8 src1 precision Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13006",
+      "project": "llama-cpp",
+      "version": "b13006",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13006",
+      "published_at": "2026-12-05T11:59:00Z",
+      "body_excerpt": "vulkan: clamp rms_norm_mul_rope read to avoid OOB (#33705) vulkan: clamp rms_norm_mul_rope read to avoid OOB add comments to mark as workaround Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13005",
+      "project": "llama-cpp",
+      "version": "b13005",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13005",
+      "published_at": "2026-12-05T10:54:55Z",
+      "body_excerpt": "qwen4exp : normalize the MTP hidden input over the full hcn_embd width (#33778) The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one RMSNorm over the whole hcn_embd residual and only split it into streams afterwards. The GGUF already stores the weight as [hc*n_embd], so no re-conversion is needed. Targ",
+      "type": "tool"
+    },
+    {
+      "id": "localai-v5.2.0",
+      "project": "localai",
+      "version": "v5.2.0",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.2.0",
+      "published_at": "2026-12-05T09:08:37Z",
+      "body_excerpt": "LocalAI 5.2.0 brings faster llama.cpp inference and multi-step agent automations. llama.cpp can adjust drafting as requests pile up and stream model experts when GPU memory is tight. In Agents → Automations, a file arriving can start a workflow that reads it, passes it to an agent, and asks for approval before sending the result. Highlights: ⚡ Tune llama.cpp for your hardware with per-model speed ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13004",
       "project": "llama-cpp",
@@ -15605,51 +15686,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10827",
       "published_at": "2026-09-06T20:50:00Z",
       "body_excerpt": "opencl: properly choose weights pack for q4_K, q5_K mul_mat (#28402) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10826",
-      "project": "llama-cpp",
-      "version": "b10826",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10826",
-      "published_at": "2026-09-06T16:40:14Z",
-      "body_excerpt": "cuda: fixes races in mmid and mmf (#28475) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10825",
-      "project": "llama-cpp",
-      "version": "b10825",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10825",
-      "published_at": "2026-09-06T13:22:26Z",
-      "body_excerpt": "grammar : fix max repetition threshold (#28469) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Androi",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10823",
-      "project": "llama-cpp",
-      "version": "b10823",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10823",
-      "published_at": "2026-09-06T11:57:39Z",
-      "body_excerpt": "common: add --log-jsonl (#28437) common: add --log-jsonl rename unknown to none Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP3",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10822",
-      "project": "llama-cpp",
-      "version": "b10822",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10822",
-      "published_at": "2026-09-06T11:30:39Z",
-      "body_excerpt": "ui : embed assets directly with CMake (#28445) Remove the build-time C++ helper and external gzip dependency, simplifying cross-compilation. Keep the generated C++ in templates for readability and preserve fully embedded UI assets. Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iO",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10821",
-      "project": "llama-cpp",
-      "version": "b10821",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10821",
-      "published_at": "2026-09-06T09:58:54Z",
-      "body_excerpt": "metal : add remaining fa-vec tunings for M2 Max (#28458) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP1",
       "type": "tool"
     }
   ]
