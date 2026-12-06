@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-06T06:47:13Z",
+  "updated_at": "2026-12-06T20:09:06Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13034",
+      "project": "llama-cpp",
+      "version": "b13034",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+      "published_at": "2026-12-06T19:13:04Z",
+      "body_excerpt": "test-mtmd-model: Fix MSVC build (#33811) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13033",
+      "project": "llama-cpp",
+      "version": "b13033",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+      "published_at": "2026-12-06T18:53:07Z",
+      "body_excerpt": "CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID (#33618) CUDA: skip the slots with id -1 in MUL_MAT_ID and ADD_ID An id of -1 skips the slot (#26631): MUL_MAT_ID gives a zero row for it and ADD_ID a copy of src0. The CUDA backend did not do this, so test-backend-ops excluded these cases for it. All paths do it now and the exclusion is removed. CUDA: cap the MUL_MAT_ID zeroing blocks, trim",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13032",
+      "project": "llama-cpp",
+      "version": "b13032",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+      "published_at": "2026-12-06T15:24:54Z",
+      "body_excerpt": "hexagon: support for mixed quant types in fused MUL_MAT_NX (#33861) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13030",
+      "project": "llama-cpp",
+      "version": "b13030",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13030",
+      "published_at": "2026-12-06T13:51:59Z",
+      "body_excerpt": "metal : add native F8_E4M3 support (#33533) metal : add native F8_E4M3 support Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID, GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA head-size list for 32-aligned K/V. This makes the Qwen3.8-27B-NVFP4 model run fully on Metal: graph splits drop from 290 to 2",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13029",
+      "project": "llama-cpp",
+      "version": "b13029",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13029",
+      "published_at": "2026-12-06T13:34:21Z",
+      "body_excerpt": "vulkan: Disable BDA for MoltenVK (#33865) vulkan: Disable BDA for MoltenVK Update ggml/src/ggml-vulkan/ggml-vulkan.cpp Co-authored-by: Ruben Ortlam --------- Co-authored-by: Ruben Ortlam Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13028",
+      "project": "llama-cpp",
+      "version": "b13028",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13028",
+      "published_at": "2026-12-06T13:12:38Z",
+      "body_excerpt": "metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13026",
+      "project": "llama-cpp",
+      "version": "b13026",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13026",
+      "published_at": "2026-12-06T11:15:35Z",
+      "body_excerpt": "vulkan : support strided F32 inputs for OUT_PROD (#33538) vulkan : support strided F32 inputs for OUT_PROD vulkan : simplify OUT_PROD support check sycl : require contiguous src0 for OUT_PROD Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13024",
       "project": "llama-cpp",
@@ -15578,87 +15641,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10852",
       "published_at": "2026-09-08T00:40:49Z",
       "body_excerpt": "hexagon: add RELU and LEAKY_RELU ops (#28585) hexagon: add RELU op hexagon: add LEAKY_RELU op too Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ub",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10850",
-      "project": "llama-cpp",
-      "version": "b10850",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10850",
-      "published_at": "2026-09-07T20:03:47Z",
-      "body_excerpt": "tests : initialize the L2_NORM batch array (#28553) tests: bind the L2_NORM batch count to a local GCC cannot prove the loop fills norms up to the index read after it while the bound is a class member, so it reports a maybe uninitialized use. Reading the count once into a local restores the tracking. tests: initialize the L2_NORM batch array The read after the fill loop is only provably defined on",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10844",
-      "project": "llama-cpp",
-      "version": "b10844",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10844",
-      "published_at": "2026-09-07T19:28:41Z",
-      "body_excerpt": "vulkan: add DeepSeek-V4 hyper-connection fused ops (DSV4_HC_COMB/PRE/POST) (#26578) vulkan: add DeepSeek-V4 hyper-connection fused ops (DSV4_HC_COMB/PRE/POST) CUDA has these ops from the DeepSeek-V4 merge and Metal gained them in PR 26459. Vulkan was the last major backend running the unfused primitive chain. On DeepSeek-V4-Flash the unfused Sinkhorn comb chain alone takes about 32% of decode op t",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10842",
-      "project": "llama-cpp",
-      "version": "b10842",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10842",
-      "published_at": "2026-09-07T18:13:50Z",
-      "body_excerpt": "ggml: add gfx90c HIP support (#26454) ggml: add gfx90c HIP support ggml: make gfx90c HIP support compliant with specifications Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 1",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10840",
-      "project": "llama-cpp",
-      "version": "b10840",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10840",
-      "published_at": "2026-09-07T14:31:44Z",
-      "body_excerpt": "CUDA: branchless Q4_K/Q5_K unpack to speed up mmvq, L2 prefetch on DGX Spark (#26705) Update Q4_K and Q5_K to use branchless computation, which stops the scale unpack being re-executed for every column in mmvq, improving perf at batch sizes > 1 Gating the change off from DGX Spark due to no gain Adding prefetch gated to Spark, making branchless change in Q4_K and Q5_K general and modifying switch ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10839",
-      "project": "llama-cpp",
-      "version": "b10839",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10839",
-      "published_at": "2026-09-07T11:14:21Z",
-      "body_excerpt": "vulkan: support type-aligned GET_ROWS (#28253) vulkan: fall back to CPU for GET_ROWS with misaligned offsets The Vulkan GET_ROWS shader asserts when a tensor's backing-buffer offset plus view_offs is misaligned w.r.t. minStorageBufferOffsetAlignment (see init_pushconst_tensor_offsets). Previously this caused a hard crash on models using ggml_view + ggml_get_rows (e.g. Qwen3-TTS, Qwen3-VL). Return ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10837",
-      "project": "llama-cpp",
-      "version": "b10837",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10837",
-      "published_at": "2026-09-07T08:35:42Z",
-      "body_excerpt": "caps : recheck typed content if template checks for string (#28511) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10835",
-      "project": "llama-cpp",
-      "version": "b10835",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10835",
-      "published_at": "2026-09-07T08:08:50Z",
-      "body_excerpt": "ggml-cuda: fix divergent barrier in f16 flash attention (#27870) ggml-cuda: fix divergent barrier in f16 flash attention ggml-cuda: avoid duplicate metadata pointer setup Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulk",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10834",
-      "project": "llama-cpp",
-      "version": "b10834",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10834",
-      "published_at": "2026-09-07T07:18:38Z",
-      "body_excerpt": "ggml: allow backend inputs to not create another split (#28387) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (S",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10833",
-      "project": "llama-cpp",
-      "version": "b10833",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10833",
-      "published_at": "2026-09-07T06:49:18Z",
-      "body_excerpt": "vulkan: rms_norm fusion opportunities (#28024) Support RMS_NORM + MUL + ADD (+ MUL) and RMS_NORM + VIEW + SET_ROWS. Extend ROPE + VIEW + SET_ROWS to support IMROPE. Worth around 4% in gemma4 on my system. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) U",
       "type": "tool"
     }
   ]
