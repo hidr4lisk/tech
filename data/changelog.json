@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-06T20:09:06Z",
+  "updated_at": "2026-12-07T07:17:26Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13043",
+      "project": "llama-cpp",
+      "version": "b13043",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13043",
+      "published_at": "2026-12-07T04:43:25Z",
+      "body_excerpt": "common : preserve properties when oneOf or anyOf share schema root (#33897) (#33927) Co-authored-by: Marko Kranjcic Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13042",
+      "project": "llama-cpp",
+      "version": "b13042",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13042",
+      "published_at": "2026-12-07T03:12:32Z",
+      "body_excerpt": "Pin host experts when MOE cache is enabled with -lm auto (#33612) Pin host experts when MOE cache is enabled Address review comments Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDN",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13041",
+      "project": "llama-cpp",
+      "version": "b13041",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13041",
+      "published_at": "2026-12-07T00:10:50Z",
+      "body_excerpt": "server: fix for templates dropping media marker (#33933) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13040",
+      "project": "llama-cpp",
+      "version": "b13040",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13040",
+      "published_at": "2026-12-06T23:52:53Z",
+      "body_excerpt": "server : add named tool support for anthropic (#33931) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13039",
+      "project": "llama-cpp",
+      "version": "b13039",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13039",
+      "published_at": "2026-12-06T23:32:39Z",
+      "body_excerpt": "sycl: XMX enablement 1/4 - XMX Compat layer (#32728) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13037",
+      "project": "llama-cpp",
+      "version": "b13037",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13037",
+      "published_at": "2026-12-06T22:48:30Z",
+      "body_excerpt": "CUDA: speed up im2col when ICKHKW is small (#33791) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 lib",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13036",
+      "project": "llama-cpp",
+      "version": "b13036",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13036",
+      "published_at": "2026-12-06T22:33:37Z",
+      "body_excerpt": "cuda : fuse 3-op SIGMOID -> SCALE -> DSV4_HC_POST for qwen4exp (#33707) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13035",
+      "project": "llama-cpp",
+      "version": "b13035",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
+      "published_at": "2026-12-06T22:16:10Z",
+      "body_excerpt": "HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867) ggml-cuda: hip: change warp_prefix_inclusive_sum to dpp ggml-cuda: hip: fix DPP identity permutation encoding Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos Update ggml/src/ggml-cuda/common.cuh Co-authored-by: uvos ggml-cuda: assert warp prefix sum width Assisted-by",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13034",
       "project": "llama-cpp",
@@ -15605,42 +15677,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10855",
       "published_at": "2026-09-08T10:03:31Z",
       "body_excerpt": "opencl: properly handle non-contiguous inputs to conv2d (#28503) opencl: fix conv2d non-contiguous strides opencl: format Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-NV-Reason-CT",
-      "project": "nvidia",
-      "version": "NV-Reason-CT",
-      "url": "https://huggingface.co/nvidia/NV-Reason-CT",
-      "published_at": "2026-09-08T05:06:51Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10853",
-      "project": "llama-cpp",
-      "version": "b10853",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10853",
-      "published_at": "2026-09-08T03:58:37Z",
-      "body_excerpt": "model : support Kimi-K3 recurrent-state rollback (#28466) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP",
-      "type": "tool"
-    },
-    {
-      "id": "hf-EleutherAI-qwen3-8b-djinnsdf-dolci",
-      "project": "EleutherAI",
-      "version": "qwen3-8b-djinnsdf-dolci",
-      "url": "https://huggingface.co/EleutherAI/qwen3-8b-djinnsdf-dolci",
-      "published_at": "2026-09-08T01:35:39Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10852",
-      "project": "llama-cpp",
-      "version": "b10852",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10852",
-      "published_at": "2026-09-08T00:40:49Z",
-      "body_excerpt": "hexagon: add RELU and LEAKY_RELU ops (#28585) hexagon: add RELU op hexagon: add LEAKY_RELU op too Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ub",
       "type": "tool"
     }
   ]
