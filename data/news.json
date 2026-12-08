@@ -1,6 +1,72 @@
 {
-  "updated_at": "2026-12-07T07:17:19Z",
+  "updated_at": "2026-12-08T01:38:57Z",
   "items": [
+    {
+      "id": "simonw-2026-12-07-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integra",
+      "source": "simonw",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "published_at": "2026-12-07T23:57:32Z",
+      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, ",
+      "tags": [
+        "simonw"
+      ]
+    },
+    {
+      "id": "simonw-2026-12-07-a-web-app-for-running-live-transcription-through-cohere-tran",
+      "source": "simonw",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "published_at": "2026-12-07T21:46:56Z",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for e",
+      "tags": [
+        "simonw"
+      ]
+    },
+    {
+      "id": "google-2026-12-07-join-google-and-kaggles-new-ai-evaluation-intensive",
+      "source": "google",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "published_at": "2026-12-07T18:00:00Z",
+      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "tags": [
+        "google"
+      ]
+    },
+    {
+      "id": "meta-2026-12-07-meta-is-contributing-velox-to-the-linux-foundation",
+      "source": "meta",
+      "title": "Meta Is Contributing Velox to the Linux Foundation",
+      "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+      "published_at": "2026-12-07T17:06:43Z",
+      "summary": "Today, we’re announcing that Velox, Meta’s open-source unified execution engine, is being released to the Linux Foundation. Under the Linux Foundation, Velox will have the resources and neutrality required to continue fo",
+      "tags": [
+        "meta"
+      ]
+    },
+    {
+      "id": "meta-2026-12-07-from-domain-expertise-to-ai-agents-scaling-ads-inference-fle",
+      "source": "meta",
+      "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+      "published_at": "2026-12-07T17:00:57Z",
+      "summary": "We’re introducing the Ads Serving Efficiency Agent (ASEA), a top-level orchestration agent that coordinates capacity optimization in Meta’s ads inference fleet. ASEA empowers engineers to scale inference optimization fas",
+      "tags": [
+        "meta"
+      ]
+    },
+    {
+      "id": "simonw-2026-12-07-datasette-llm-03a0",
+      "source": "simonw",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "published_at": "2026-12-07T07:03:41Z",
+      "summary": "Release: datasette-llm 0.3a0\n        \n\nUsers with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take pr",
+      "tags": [
+        "simonw"
+      ]
+    },
     {
       "id": "simonw-2026-12-07-llm-ui-smells-how-to-avoid-them",
       "source": "simonw",
@@ -10,6 +76,17 @@
       "summary": "LLM UI Smells &amp; How to Avoid Them\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI desig",
       "tags": [
         "simonw"
+      ]
+    },
+    {
+      "id": "huggingface-2026-12-07-harness-adapters-for-all-now",
+      "source": "huggingface",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "",
+      "tags": [
+        "huggingface"
       ]
     },
     {
@@ -244,17 +321,6 @@
       ]
     },
     {
-      "id": "huggingface-2026-11-30-granite-docling-v2-compact-vision-language-models-for-end-to",
-      "source": "huggingface",
-      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-      "published_at": "2026-11-30T15:10:01Z",
-      "summary": "",
-      "tags": [
-        "huggingface"
-      ]
-    },
-    {
       "id": "google-2026-11-30-were-rolling-out-a-new-model-training-control-for-search-ser",
       "source": "google",
       "title": "We're rolling out a new model training control for Search Services History.",
@@ -272,39 +338,6 @@
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "published_at": "2026-11-29T23:58:09Z",
       "summary": "Lenny&#x27;s Podcast: Coding is solved—now what do we do? - Simon Willison\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
-      "id": "simonw-2026-11-28-code-driven-ai-illustrations-are-more-useful-than-images-fro",
-      "source": "simonw",
-      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-      "published_at": "2026-11-28T17:45:40Z",
-      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to crea",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
-      "id": "simonw-2026-11-27-datasette-charts-04a0",
-      "source": "simonw",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "published_at": "2026-11-27T23:57:17Z",
-      "summary": "Release: datasette-charts 0.4a0\n        The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 buil",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
-      "id": "simonw-2026-11-27-datasette-mcp-04",
-      "source": "simonw",
-      "title": "datasette-mcp 0.4",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-      "published_at": "2026-11-27T00:26:17Z",
-      "summary": "Release: datasette-mcp 0.4\n        Fixed for compatibility with Datasette 1.0a44.\n    \n    \n        Tags: model-context-protocol, datasette",
       "tags": [
         "simonw"
       ]
@@ -558,28 +591,6 @@
       "url": "https://engineering.fb.com/2026/10/29/security/catching-bugs-before-they-land-jittestings-human-on-the-loop-approach-at-full-scale/",
       "published_at": "2026-10-29T16:00:12Z",
       "summary": "Over the last year we&#8217;ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we&#8217;re sharing the results and p",
-      "tags": [
-        "meta"
-      ]
-    },
-    {
-      "id": "meta-2026-10-28-meta-andromeda-powering-the-next-generation-of-ads-retrieval",
-      "source": "meta",
-      "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
-      "url": "https://engineering.fb.com/2026/10/28/ml-applications/meta-andromeda-next-gen-ads-retrieval-gpu-co-design/",
-      "published_at": "2026-10-28T16:00:01Z",
-      "summary": "This post describes the next generation of Meta Andromeda, Meta&#8217;s personalized ads retrieval engine, and how co-designing the model, system, and GPU hardware unlocks a new efficiency frontier for ads retrieval. In ",
-      "tags": [
-        "meta"
-      ]
-    },
-    {
-      "id": "meta-2026-10-27-privacylib-privacy-controls-at-the-data-access-boundary",
-      "source": "meta",
-      "title": "PrivacyLib: Privacy Controls at the Data Access Boundary",
-      "url": "https://engineering.fb.com/2026/10/27/security/privacylib/",
-      "published_at": "2026-10-27T16:00:12Z",
-      "summary": "This latest deep dive into Meta’s Privacy Aware Infrastructure (PAI) takes a look at PrivacyLib.  A privacy requirement must hold as data moves through Meta&#8217;s diverse data and processing systems. Historically, supp",
       "tags": [
         "meta"
       ]
@@ -868,17 +879,6 @@
       "summary": "&quot;In projecting language back as the model for thought, we lose sight of the tacit embodied understanding that undergirds our intelligence.&quot; &#x2013;Terry WinogradThe recent successes of generative AI models hav",
       "tags": [
         "gradient"
-      ]
-    },
-    {
-      "id": "qwen-2025-04-29-qwen3-think-deeper-act-faster",
-      "source": "qwen",
-      "title": "Qwen3: Think Deeper, Act Faster",
-      "url": "https://qwenlm.github.io/blog/qwen3/",
-      "published_at": "2025-04-29T04:00:00+08:00",
-      "summary": "QWEN CHAT GitHub Hugging Face ModelScope Kaggle DEMO DISCORD\nIntroduction Today, we are excited to announce the release of Qwen3, the latest addition to the Qwen family of large language models. Our flagship model, Qwen3",
-      "tags": [
-        "qwen"
       ]
     }
   ]

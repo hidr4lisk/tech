@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-07T07:17:26Z",
+  "updated_at": "2026-12-08T01:39:03Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13056",
+      "project": "llama-cpp",
+      "version": "b13056",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13056",
+      "published_at": "2026-12-07T21:54:10Z",
+      "body_excerpt": "CUDA: use row strides in the CUB cumsum path, reject non-contiguous rows (#33576) The per-row cub::DeviceScan loop in cumsum_cuda advanced src/dst by i * ne00, so a row-strided view (e.g. ggml_view_2d with nb1 > ne0) read the stride gap and wrote outside the view. Compute the row offset from nb01..nb03 / nb1..nb3 instead. The fallback kernel ignores the inner strides s00/s0, so a transposed input ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13054",
+      "project": "llama-cpp",
+      "version": "b13054",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13054",
+      "published_at": "2026-12-07T21:15:55Z",
+      "body_excerpt": "vulkan: add IQ4_NL scalar MMQ (integer dot) matmul (#31764) vulkan: add IQ4_NL scalar MMQ (integer dot) matmul Assisted-by: Claude Opus 5.5 vulkan: handle MMQ_SUDOT in IQ4_NL MMQ Assisted-by: Claude Opus 5.5 vulkan: count IQ4_NL kvalues in MMQ shmem check Assisted-by: Claude Opus 5.5 vulkan: count IQ4_XS, MXFP4 and NVFP4 LUTs in MMQ shmem check These types also copy lookup tables into shared memor",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13053",
+      "project": "llama-cpp",
+      "version": "b13053",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13053",
+      "published_at": "2026-12-07T20:52:38Z",
+      "body_excerpt": "vulkan: flash attention split_k and MLA optimizations (#33267) vulkan: optimize FA split_k reduce shader Each workgroup row sums part of the splits with an online max/sum, then the parts are combined after one barrier. Decode FA (4 kv heads x 8 q heads, D 128), 4096 KV: 8.48 -> 6.67 us. tg64 at depth 4096 on RTX 5090: Qwen3-30B-A3B +3.3%, Llama-3-8B +1.3%, gpt-oss-20b +1.2%. RTX 4070: within noise",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13051",
+      "project": "llama-cpp",
+      "version": "b13051",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13051",
+      "published_at": "2026-12-07T20:10:04Z",
+      "body_excerpt": "sycl : Implement top_k mask (#33697) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13050",
+      "project": "llama-cpp",
+      "version": "b13050",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13050",
+      "published_at": "2026-12-07T19:54:18Z",
+      "body_excerpt": "sycl : fix get_rows int overflow (#33657) Inkling models have a lookup step that builds a table of position biases - for every token in the current batch it fetches a small row for every token in the current context: TableSize = tokensInContext tokensInBatch. With a 16k prompt & 512 batch size - that's about 8.4 million rows. The rows are small - just one number/attn head, but a lot of them and SY",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13048",
+      "project": "llama-cpp",
+      "version": "b13048",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13048",
+      "published_at": "2026-12-07T19:48:34Z",
+      "body_excerpt": "metal : add a direct mul_mm tensor path for F16/BF16 src0 (#33917) The tensor-API MUL_MAT kernel stages the src0 tile into threadgroup memory before each matmul2d call. When src0 is already stored in the operand type (F16/BF16) that staging is a pure copy, so add kernel_mul_mm_tensor_direct, which wraps src0 in a device tensor and runs the full K extent in a single matmul2d call - no threadgroup m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13047",
+      "project": "llama-cpp",
+      "version": "b13047",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13047",
+      "published_at": "2026-12-07T18:56:06Z",
+      "body_excerpt": "cuda : add F8_E4M3 support for the lightning indexer (#33913) The lightning indexer kernels dequantize K through get_dequantize_V, which already routes GGML_TYPE_F8_E4M3 to dequantize_V_f8_e4m3 (shared with flash-attention). Accept an F8_E4M3 K tensor in supports_op and add the matching F8 dispatch cases for the mma, vec, and tile kernels across all head counts, so an FP8 indexer cache stays on th",
+      "type": "tool"
+    },
+    {
+      "id": "transformers-v5.27.0",
+      "project": "transformers",
+      "version": "v5.27.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+      "published_at": "2026-12-07T17:05:26Z",
+      "body_excerpt": "Release v5.27.0 New Model additions Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, wit",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13046",
+      "project": "llama-cpp",
+      "version": "b13046",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13046",
+      "published_at": "2026-12-07T16:06:43Z",
+      "body_excerpt": "metal : add F8_E4M3 support for the lightning indexer (#33911) Instantiate kernel_lightning_indexer by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for the F8 K path. Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 128GB) Website: Attestation",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.930-beta",
+      "project": "unsloth",
+      "version": "v0.1.930-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta",
+      "published_at": "2026-12-07T13:00:03Z",
+      "body_excerpt": "Qwen4 GGUF training is here and general GGUF training works in Unsloth! LoRAs trained on Qwen4 now load on its GGUF in llama.cpp. Also new: a GGUF int8 base for faster LoRA training, INT8 full fine-tuning, an Import & export page and faster Qwen4 on Mac. Highlights Qwen4 2x faster Import & export page imports chats from more coding agents and chat apps, or from another Unsloth install. Keep import",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13045",
+      "project": "llama-cpp",
+      "version": "b13045",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13045",
+      "published_at": "2026-12-07T12:01:28Z",
+      "body_excerpt": "metal : remove unused FA_TYPES macros (#33895) Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and FA_TYPES_F32, but not every file uses all three variants. Remove the macros (and their #undef) that are never referenced: fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal, fa_vec_q{4_0,4_1,5_0,5_1,8_0}.metal : drop unused FA_TYPES_F32 fa_f32.metal : drop unused FA_TYPES_BF fa_f8_e4m3",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13044",
+      "project": "llama-cpp",
+      "version": "b13044",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13044",
+      "published_at": "2026-12-07T10:40:44Z",
+      "body_excerpt": "chat : fix empty string parameter in qwen3-coder parser (#33772) chat : fix empty string parameter in qwen3-coder parser Assisted-by: Claude Opus 5.5 chat : end qwen3-coder string value at the first closing tag --------- Co-authored-by: Alde Rojas Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework L",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13043",
       "project": "llama-cpp",
@@ -2313,6 +2421,15 @@
       "published_at": "2026-11-24T00:38:04Z",
       "body_excerpt": "ggml-cuda : handle zero blocks in few-row MMQ quantization (#32566) Assisted-by: ChatGPT (GPT-6) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 ",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Halos-Safety-Reasoner",
+      "project": "nvidia",
+      "version": "Halos-Safety-Reasoner",
+      "url": "https://huggingface.co/nvidia/Halos-Safety-Reasoner",
+      "published_at": "2026-11-23T23:57:11Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12655",
@@ -15587,96 +15704,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10868",
       "published_at": "2026-09-09T02:00:39Z",
       "body_excerpt": "Add IQ type handling for MoE (#28476) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYC",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10867",
-      "project": "llama-cpp",
-      "version": "b10867",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10867",
-      "published_at": "2026-09-08T17:31:06Z",
-      "body_excerpt": "llama: disable lazy tensor loading by default on iGPUs (#28326) llama: add lazy mode auto, fix iGPU regression revert changes except disabling lazy load on iGPUs in AUTO Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulka",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10865",
-      "project": "llama-cpp",
-      "version": "b10865",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10865",
-      "published_at": "2026-09-08T15:11:37Z",
-      "body_excerpt": "Revert \"ggml-cuda : restore prop.integrated on HIP builds (#24233)\" (#28604) This reverts commit c7d8722922a2599dc4d77f8808d8e6c2fde5e7a2. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10864",
-      "project": "llama-cpp",
-      "version": "b10864",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10864",
-      "published_at": "2026-09-08T14:31:22Z",
-      "body_excerpt": "server : apply checkpoint min-step eviction only when the checkpoint list is full (#28302) The spacing eviction in create_checkpoint() keeps the oldest checkpoint and erases every later one within checkpoint_min_step of it. For prompts shorter than checkpoint_min_step this drops the checkpoint at n_tokens - 4 that the next request resumes from, so hybrid/recurrent models re-prefill from the previo",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.807-beta",
-      "project": "unsloth",
-      "version": "v0.1.807-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.807-beta",
-      "published_at": "2026-09-08T14:21:12Z",
-      "body_excerpt": "This is a large performance and reliability + bug fix release for Unsloth Highlights AMD uses Vulkan by default - 20% perf boost for prefill, decoding vs ROCM Windows llama-server.exe is now signed, reducing false positives for SAC AMD gibberish issues in Strix, iGPUs fixed in (upstream - reported to AMD) Over 200+ bug fixes, 50% smaller binaries and performance improvements Updated PyTorch to 2.1",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10863",
-      "project": "llama-cpp",
-      "version": "b10863",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10863",
-      "published_at": "2026-09-08T13:58:40Z",
-      "body_excerpt": "metal : fix idle threads in mul_mv_iq3_xxs for ne00 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) An",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10859",
-      "project": "llama-cpp",
-      "version": "b10859",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10859",
-      "published_at": "2026-09-08T12:35:03Z",
-      "body_excerpt": "llama : add missing headers (#28566) fix compile-error: add missing header Bug: #28557 Signed-off-by: Pepper Gray fix compile-error: add missing header Bug: #28559 Signed-off-by: Pepper Gray fix compile-error: add missing header Bug: #28560 Signed-off-by: Pepper Gray fix compile-error: add missing header Bug: #28561 Signed-off-by: Pepper Gray fix compile-error: add missing header Bug: #28562 Signe",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10858",
-      "project": "llama-cpp",
-      "version": "b10858",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10858",
-      "published_at": "2026-09-08T12:06:01Z",
-      "body_excerpt": "vulkan : fuse UNARY(GELU|SIGMOID|SILU|SOFTPLUS) + MUL (#27220) vulkan : fuse UNARY(SIGMOID|SILU|SOFTPLUS) + MUL vulkan : fuse UNARY(SIGMOID|SILU|SOFTPLUS) + MUL implement fusion in unary.comp behind UNARY_MUL_FUSION ifdef, specialized pipelines per op instead of runtime branching fuse adjacent nodes only, ordering handled by graph_optimize drop runtime consumer scan and pending_unary_mul deferral ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10857",
-      "project": "llama-cpp",
-      "version": "b10857",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10857",
-      "published_at": "2026-09-08T11:36:00Z",
-      "body_excerpt": "Fix Vulkan-Hpp handle usage on 32-bit targets. (#22892) On 32-bit platforms, Vulkan non-dispatchable handles such as VkBuffer are represented as uint64_t, and Vulkan-Hpp disables implicit conversions for type safety. This exposes two issues in ggml-vulkan: 1. vk::Buffer is streamed directly into std::ostream in debug/memory logs. 2. vk::Buffer is cast to VkBuffer before being passed to Vulkan-Hpp ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10856",
-      "project": "llama-cpp",
-      "version": "b10856",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10856",
-      "published_at": "2026-09-08T10:49:05Z",
-      "body_excerpt": "chat : split specialized parsers into common/parsers (#27764) chat : split specialized parsers into common/parsers Move the 14 dedicated template parsers out of chat.cpp into one file each under common/parsers, mirroring the src/models split. chat.cpp keeps the template detection in common_chat_try_specialized_template() and drops from 3915 to 1513 lines. common/parsers/parsers.h holds the shared ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10855",
-      "project": "llama-cpp",
-      "version": "b10855",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10855",
-      "published_at": "2026-09-08T10:03:31Z",
-      "body_excerpt": "opencl: properly handle non-contiguous inputs to conv2d (#28503) opencl: fix conv2d non-contiguous strides opencl: format Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) ",
       "type": "tool"
     }
   ]
