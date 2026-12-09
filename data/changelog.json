@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-08T17:56:11Z",
+  "updated_at": "2026-12-09T03:32:46Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13089",
+      "project": "llama-cpp",
+      "version": "b13089",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13089",
+      "published_at": "2026-12-09T03:20:04Z",
+      "body_excerpt": "CUDA: read the Inkling 2 loop-controller inputs in place (#33925) CUDA: read the Inkling 2 loop-controller inputs in place CUDA: prefetch from the token 0 blocks only, check the 7-node CONCAT explicitly --------- Co-authored-by: praneshgo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13088",
+      "project": "llama-cpp",
+      "version": "b13088",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13088",
+      "published_at": "2026-12-09T03:04:19Z",
+      "body_excerpt": "CUDA: fuse the GDN conv state and prologue chains (#33868) CUDA: fuse the GDN conv state and prologue chains Two fusions for the gated delta net layers of the recurrent models (Qwen3.5/3.6, Qwen4, qwen4exp): conv state: the CONCAT of the conv state and the input, the store of the last columns (CPY of build_conv_state, or the rollback history of build_conv_state_replay with its GET_ROWS window), SS",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13086",
+      "project": "llama-cpp",
+      "version": "b13086",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13086",
+      "published_at": "2026-12-09T02:42:32Z",
+      "body_excerpt": "webgpu : use row strides in CUMSUM and index rows past one dispatch dimension (#34005) webgpu : use row strides in CUMSUM and index rows past one dispatch dimension Assisted-by: Claude Code webgpu : drop the dst strides from CUMSUM Assisted-by: Claude Code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFr",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13085",
+      "project": "llama-cpp",
+      "version": "b13085",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13085",
+      "published_at": "2026-12-09T02:17:28Z",
+      "body_excerpt": "hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_body (#34016) hexagon: avoid qf32 branch PHI miscompile in hvx_copy_f32_f16_loop_body Convert both low and high qf32 halves to sf unconditionally before the nloe >= 32 branch to avoid a HEXAGON_Tools 21.0.04 miscompile that emits vadd(v12.sf, v30.sf) on unconverted qf32 bits for tail lengths. Assisted-by: Gemini hexagon: fix ieee c",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13084",
+      "project": "llama-cpp",
+      "version": "b13084",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13084",
+      "published_at": "2026-12-09T00:56:00Z",
+      "body_excerpt": "server: notify download progress for router clients (#33835) server: notify download progress for router clients In router mode, a model instance that downloads files while loading (e.g. a draft-mtp model) reported no progress, so from the outside it looks like nothing happens. Relay the download progress and result to the router so clients can display it via /models/sse. Assisted-by: Qwen 4 35b n",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13083",
+      "project": "llama-cpp",
+      "version": "b13083",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13083",
+      "published_at": "2026-12-08T21:04:54Z",
+      "body_excerpt": "ggml-alloc: reuse view parents in place (#34030) The view parent branch of ggml_gallocr_allocate_node has been dead since the allocator assigns addresses lazily: the ownership check ran on the view itself, which is never allocated, so every view parent was treated as external. Check the ownership on the view source, require a zero view offset (data pointers are still NULL during the reservation, s",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13082",
+      "project": "llama-cpp",
+      "version": "b13082",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13082",
+      "published_at": "2026-12-08T20:47:38Z",
+      "body_excerpt": "metal : optimize F8_E4M3 dequantization (#33999) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13081",
+      "project": "llama-cpp",
+      "version": "b13081",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13081",
+      "published_at": "2026-12-08T20:18:13Z",
+      "body_excerpt": "metal : support kv_rows for F8_E4M3 FLASH_ATTN_EXT (#34025) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13079",
+      "project": "llama-cpp",
+      "version": "b13079",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13079",
+      "published_at": "2026-12-08T20:01:13Z",
+      "body_excerpt": "ggml : skip zero-size reads in ggml_backend_tensor_get_async (#33709) A zero-byte async read with a null destination on an RPC backend was sent as a command without a reply, but the server still replies. The next command with a reply then read the stale header and aborted. Return early on size 0, like ggml_backend_tensor_get() already does. Assisted-by: Claude Opus 5.5 Website: Attestations: macOS",
+      "type": "tool"
+    },
+    {
+      "id": "hf-EleutherAI-midspeed",
+      "project": "EleutherAI",
+      "version": "midspeed",
+      "url": "https://huggingface.co/EleutherAI/midspeed",
+      "published_at": "2026-12-08T19:24:01Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-EgoHand-v2-EA",
+      "project": "nvidia",
+      "version": "EgoHand-v2-EA",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+      "published_at": "2026-12-08T18:50:50Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
     {
       "id": "llama-cpp-b13077",
       "project": "llama-cpp",
@@ -425,6 +524,15 @@
       "type": "tool"
     },
     {
+      "id": "ollama-v0.40.22-rc1",
+      "project": "ollama",
+      "version": "v0.40.22-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "published_at": "2026-12-05T16:41:42Z",
+      "body_excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in mlxrunner: persist inactive conversation caches by @dhiltgen in llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in Full Changelog:",
+      "type": "tool"
+    },
+    {
       "id": "llama-cpp-b13016",
       "project": "llama-cpp",
       "version": "b13016",
@@ -479,6 +587,15 @@
       "type": "tool"
     },
     {
+      "id": "hf-allenai-false-negative-filter",
+      "project": "allenai",
+      "version": "false-negative-filter",
+      "url": "https://huggingface.co/allenai/false-negative-filter",
+      "published_at": "2026-12-05T02:06:10Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b13002",
       "project": "llama-cpp",
       "version": "b13002",
@@ -504,6 +621,42 @@
       "published_at": "2026-12-04T22:25:32Z",
       "body_excerpt": "SGLang v1.0.0 SGLang 1.0 consolidates the capabilities developed through the 0.5 series and begins the 1.x line with clearer rules for compatibility and upgrades. What changes when you upgrade Unsupported settings are rejected. Settings that SGLang adjusted or ignored with a warning in 0.5 now fail at startup or with a 4xx, for the cases fixed in this release. A cleaner interface. The options depr",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-specter3-late",
+      "project": "allenai",
+      "version": "specter3-late",
+      "url": "https://huggingface.co/allenai/specter3-late",
+      "published_at": "2026-12-04T22:17:21Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-specter3-large",
+      "project": "allenai",
+      "version": "specter3-large",
+      "url": "https://huggingface.co/allenai/specter3-large",
+      "published_at": "2026-12-04T22:16:58Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-specter3-small",
+      "project": "allenai",
+      "version": "specter3-small",
+      "url": "https://huggingface.co/allenai/specter3-small",
+      "published_at": "2026-12-04T22:15:28Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-specter3-base",
+      "project": "allenai",
+      "version": "specter3-base",
+      "url": "https://huggingface.co/allenai/specter3-base",
+      "published_at": "2026-12-04T22:12:26Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13000",
@@ -15669,15 +15822,6 @@
       "published_at": "2026-09-10T07:51:19Z",
       "body_excerpt": "model: fix all granite family parameter counts (#28643) model: fix all granite family parameter counts Signed-off-by: Aaron Teo model: fix additional include, add missing prefix for active experts Signed-off-by: Aaron Teo model: fix code alignment, rm unused 40 block case Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS",
       "type": "tool"
-    },
-    {
-      "id": "hf-deepseek-ai-DeepSeek-V4.1-Flash",
-      "project": "deepseek-ai",
-      "version": "DeepSeek-V4.1-Flash",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-      "published_at": "2026-09-10T02:17:58Z",
-      "body_excerpt": "",
-      "type": "model"
     }
   ]
 }
