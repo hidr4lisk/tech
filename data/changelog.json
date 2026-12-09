@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-09T03:32:46Z",
+  "updated_at": "2026-12-09T20:18:52Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13115",
+      "project": "llama-cpp",
+      "version": "b13115",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13115",
+      "published_at": "2026-12-09T20:14:31Z",
+      "body_excerpt": "CUDA/HIP: support gdn prolog fusion on non-warp32 machines (#34076) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13111",
+      "project": "llama-cpp",
+      "version": "b13111",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13111",
+      "published_at": "2026-12-09T19:56:52Z",
+      "body_excerpt": "model : fix fused QKV support in qwen4exp (#33853) model : support fused QKV with strided views in qwen4exp Use build_qkv for full attention layers and preserve the per-head query and gate layout using the projection tensor strides. Add a regression test comparing fused and separate QKV projections. Assisted-by: OpenAI Codex tests : drop the qwen4exp-specific fused QKV test model : use contiguous ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13107",
+      "project": "llama-cpp",
+      "version": "b13107",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13107",
+      "published_at": "2026-12-09T19:16:38Z",
+      "body_excerpt": "vulkan: dequantize once per row in mul_mat_vec; prefer dequant path over MMVQ on Mali (#33704) vulkan: Mali: prefer dequant mul_mat_vec over MMVQ, dequantize once per row On ARM Mali (G720) the MMVQ path is slower than the dequant mul_mat_vec shader, so do not use it there. In mul_mat_vec.comp iter() for K_PER_ITER == 8, loop rows outside and columns inside so each A block is dequantized once for ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13105",
+      "project": "llama-cpp",
+      "version": "b13105",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13105",
+      "published_at": "2026-12-09T19:01:21Z",
+      "body_excerpt": "common: return freed state blobs to the system on Apple platforms (#34106) libmalloc keeps freed large blocks in the process footprint for reuse. With the prompt cache and the context checkpoints this adds about 3 GB on a long agent load, so the server goes well past --cache-ram. Allocate the state blobs with mmap on Apple platforms, munmap returns the pages at once. Other platforms already return",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13104",
+      "project": "llama-cpp",
+      "version": "b13104",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13104",
+      "published_at": "2026-12-09T17:48:49Z",
+      "body_excerpt": "vulkan: handle misaligned tensors in rope and rope fusion (#33234) vulkan: handle misaligned tensors in rope and rope fusion rms_norm_mul_rope fusion requires mul operand to have contiguous rows. Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit. tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6%, Qwen3.5-35B-A3B +0.5% (10 full-attention layers, ~4 us each); Qwen3-30B-A3B (ne",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13101",
+      "project": "llama-cpp",
+      "version": "b13101",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13101",
+      "published_at": "2026-12-09T15:26:11Z",
+      "body_excerpt": "server: thin out old context checkpoints by the min-step spacing (#34101) The min-step spacing was only applied once a slot held n_ctx_checkpoints checkpoints, so every user message kept one. On hybrid models a long agent conversation then holds 20 to 24 recurrent states, and only a few conversations fit in the prompt cache. Keep the checkpoints of the current task, those of the last min-step toke",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13099",
+      "project": "llama-cpp",
+      "version": "b13099",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
+      "published_at": "2026-12-09T14:05:30Z",
+      "body_excerpt": "argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (#33974) metal : fix argmax returning -1 on all-neg-inf rows Allow each thread with larg =' scan never recorded -INFINITY elements, and threads that visited no column kept a (-1e9, -1) pair that won the reduction against recorded (-inf, col) pairs. Record the first visited element even when it is below the sentinel, and never let ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13098",
+      "project": "llama-cpp",
+      "version": "b13098",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
+      "published_at": "2026-12-09T07:31:50Z",
+      "body_excerpt": "CUDA: accept fully read sources in fusion overlap checks (#34089) Since the allocator reuses view parents in place, the Q/K RMS_NORM writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE output is the norm input itself and the overlap check turned the fusion down. Replace the topk-moe flag of ggml_cuda_check_fusion_memory_ranges with a may_alias source that the fused kernel reads comp",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13097",
+      "project": "llama-cpp",
+      "version": "b13097",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13097",
+      "published_at": "2026-12-09T05:57:47Z",
+      "body_excerpt": "vulkan: add initial support for PowerVR GPUs (#32400) Introducing experimental Vulkan backend support for PowerVR GPUs Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR Enabling CONCAT tests on PowerVR Removing device->serialize_submissions = true on P",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13095",
+      "project": "llama-cpp",
+      "version": "b13095",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13095",
+      "published_at": "2026-12-09T05:16:04Z",
+      "body_excerpt": "rpc : forget cached graph uids on the client when a buffer is freed (#34054) rpc : forget cached graph uids on the client when a buffer is freed Since #24292 the server discards all of its cached graphs on FREE_BUFFER, but the client kept the uids in graph_uids. The next compute of a cached graph sent GRAPH_RECOMPUTE, the server failed with \"graph with uid N not found\" and closed the connection, a",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13093",
+      "project": "llama-cpp",
+      "version": "b13093",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13093",
+      "published_at": "2026-12-09T04:28:50Z",
+      "body_excerpt": "sycl: XMX enablement 2/4 - Complete type support (#32730) Co-authored-by: Titaniumtown Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13091",
+      "project": "llama-cpp",
+      "version": "b13091",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13091",
+      "published_at": "2026-12-09T03:57:17Z",
+      "body_excerpt": "server : keep a stop request made while the model loads (#33901) Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13090",
+      "project": "llama-cpp",
+      "version": "b13090",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13090",
+      "published_at": "2026-12-09T03:36:15Z",
+      "body_excerpt": "ggml-cpu : round the chunk size up to an even number when MUL_MAT nrc=2 (#33541) When mul_mat falls back to one chunk per thread (NUMA, or fewer than 4 chunks per thread), dr0/dr1 can be odd. Every chunk then fails the even-range check and the whole matmul runs with num_rows_per_vec_dot = 1, so the 2-row i8mm vec_dot kernels are never used. Round dr0/dr1 up to a multiple of vec_dot_num_rows so the",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13089",
       "project": "llama-cpp",
@@ -378,6 +495,15 @@
       "published_at": "2026-12-06T23:32:39Z",
       "body_excerpt": "sycl: XMX enablement 1/4 - XMX Compat layer (#32728) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "project": "allenai",
+      "version": "LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "url": "https://huggingface.co/allenai/LitAgent-Single-SFT-9B-lgb6a0-2n-12-04-2026",
+      "published_at": "2026-12-06T22:59:53Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13037",
@@ -15695,132 +15821,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10901",
       "published_at": "2026-09-10T22:41:01Z",
       "body_excerpt": "vulkan: use CPU writes in ggml_backend_vk_cpy_tensor_async if the context is idle (#28618) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10900",
-      "project": "llama-cpp",
-      "version": "b10900",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10900",
-      "published_at": "2026-09-10T19:00:20Z",
-      "body_excerpt": "vulkan: use add_alloc_dep to enable topk_moe fusion for prefill (#28422) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10899",
-      "project": "llama-cpp",
-      "version": "b10899",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10899",
-      "published_at": "2026-09-10T18:33:48Z",
-      "body_excerpt": "vulkan: small M matrix optimizations for qwen (#28457) vulkan: optimize m=1 mul_mat by swapping A/B vulkan: Improve small M perf Allow split_k with small M. Make small vs med tile selection (for coopmat2) depend on M, not just N. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10897",
-      "project": "llama-cpp",
-      "version": "b10897",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10897",
-      "published_at": "2026-09-10T17:59:13Z",
-      "body_excerpt": "ci : Update WoA CUDA 13.4 release to use 13.4.1 GA redistributables (#28687) Move Windows ARM64 CUDA 13.4 builds from the Developer Preview archives to the 13.4.1 GA redistributables Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10896",
-      "project": "llama-cpp",
-      "version": "b10896",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10896",
-      "published_at": "2026-09-10T15:42:27Z",
-      "body_excerpt": "spec: fix failed to decode mtmd chunk with DFlash (#28587) speculative: fix failed to decode mtmd chunk with DFlash When using DFlash w/ vision models, the drafter memory fails to allocate new tokens because images report a fixed offset. Stop copying them to allow the drafter to continue. address PR feedback limit M-RoPE skip to images only, allow audio to pass through. Clean up comments to align ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10894",
-      "project": "llama-cpp",
-      "version": "b10894",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10894",
-      "published_at": "2026-09-10T13:51:23Z",
-      "body_excerpt": "models: clean up some dead switch branches in old models (#28669) Some of these if statements were copypastaed in a former refactor and never cleaned up to remove the cases that could never happen anymore. The only thing that's shared between these relatives anymore is llama_model_bert::graph::graph, so the rest of the code doesn't need the conditionals. Website: Attestations: macOS/iOS: macOS App",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10893",
-      "project": "llama-cpp",
-      "version": "b10893",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10893",
-      "published_at": "2026-09-10T12:40:44Z",
-      "body_excerpt": "tests : increase tolerance for Add fusion tests (#28691) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP1",
-      "type": "tool"
-    },
-    {
-      "id": "whisper-cpp-b5127",
-      "project": "whisper-cpp",
-      "version": "b5127",
-      "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5127",
-      "published_at": "2026-09-10T11:55:26Z",
-      "body_excerpt": "Note: the Windows arm64 (CUDA) build () uses a preview edition of the CUDA Toolkit for Windows on Arm and should be considered experimental.",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10892",
-      "project": "llama-cpp",
-      "version": "b10892",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10892",
-      "published_at": "2026-09-10T11:54:20Z",
-      "body_excerpt": "tests : drop SYCL special-casing in test-backend-ops.cpp (#28688) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10891",
-      "project": "llama-cpp",
-      "version": "b10891",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10891",
-      "published_at": "2026-09-10T11:26:00Z",
-      "body_excerpt": "vulkan: fall back to shared-memory reduction for dmmv on PowerVR (#28341) The Imagination proprietary Vulkan compiler returns VK_ERROR_UNKNOWN from vkCreateComputePipelines for every dequant mul_mat_vec shader built with the subgroup-only reduction that requires a subgroup size >= 16. That covers the k-quants, the i-quants, TQ2_0, MXFP4 and NVFP4. ggml rethrows, so the first generated token of any",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10889",
-      "project": "llama-cpp",
-      "version": "b10889",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10889",
-      "published_at": "2026-09-10T10:04:48Z",
-      "body_excerpt": "memory : avoid allocating V cache for indexer (it's not used) (#28330) Co-authored-by: Stanisław Szymczyk Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (Open",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10888",
-      "project": "llama-cpp",
-      "version": "b10888",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10888",
-      "published_at": "2026-09-10T09:39:23Z",
-      "body_excerpt": "vulkan : add command-buffer debug labels for GPU profilers (#28101) vulkan : add command-buffer debug labels for GPU profilers Co-authored-by: gabby-zy Assisted-by: Claude Code vulkan : close the queue debug label with the label struct --------- Co-authored-by: gabby-zy Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10887",
-      "project": "llama-cpp",
-      "version": "b10887",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10887",
-      "published_at": "2026-09-10T09:07:52Z",
-      "body_excerpt": "ggml-cpu(s390x): add repack support for q4_0 (#28667) ggml-cpu: clean comments Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVI",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10886",
-      "project": "llama-cpp",
-      "version": "b10886",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10886",
-      "published_at": "2026-09-10T08:32:40Z",
-      "body_excerpt": "ggml-cpu(s390x): add Q1_0 vector intrinsic support (#28606) ggml-cpu: add support Signed-off-by: Aaron Teo ggml-cpu: clean up variable naming for understanding Signed-off-by: Aaron Teo docs: update support for Q1_0 Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS In",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10885",
-      "project": "llama-cpp",
-      "version": "b10885",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10885",
-      "published_at": "2026-09-10T07:51:19Z",
-      "body_excerpt": "model: fix all granite family parameter counts (#28643) model: fix all granite family parameter counts Signed-off-by: Aaron Teo model: fix additional include, add missing prefix for active experts Signed-off-by: Aaron Teo model: fix code alignment, rm unused 40 block case Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS",
       "type": "tool"
     }
   ]
