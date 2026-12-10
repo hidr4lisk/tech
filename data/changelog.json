@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-09T20:18:52Z",
+  "updated_at": "2026-12-10T13:54:00Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13145",
+      "project": "llama-cpp",
+      "version": "b13145",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "published_at": "2026-12-10T12:54:18Z",
+      "body_excerpt": "deepseek41: prompt processing optimization (#33578) deepseek41: prompt processing optimization deepseek41 : fix multi-ubatch SWA masking and rollback margin Assisted-by: Antigravity deepseek41: added support for the DSpark model deepseek41: bug fix for the stale KV for DSpark model cont : add llama_model_n_layer_swa deepseek41: added note on the effect of batch-splitting --------- Co-authored-by: ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13144",
+      "project": "llama-cpp",
+      "version": "b13144",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13144",
+      "published_at": "2026-12-10T12:31:25Z",
+      "body_excerpt": "ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT (#34062) ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13141",
+      "project": "llama-cpp",
+      "version": "b13141",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13141",
+      "published_at": "2026-12-10T10:40:32Z",
+      "body_excerpt": "ggml : use a separate host weight copy for each split (#33256) ggml : use a separate host weight copy for each split ggml : address review findings for per-split host weight copies Assisted-by: Gemini 4 Neon ggml : add co-author trailer Co-authored-by: erdincyasar --------- Co-authored-by: erdincyasar Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiA",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13132",
+      "project": "llama-cpp",
+      "version": "b13132",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13132",
+      "published_at": "2026-12-09T22:07:55Z",
+      "body_excerpt": "ggml-hrx : transpile kernels to .loomb at build time (#33754) ggml-hrx : transpile kernels to .loomb at build time ggml-hrx : transpile the target records to .loomb ggml-hrx : escape the byte regex replacements and check for a missing kernel ggml-hrx: index one bytecode file per Loom source Compile shared inputs once. Embed their relative paths and add all bytecode providers and device targets to ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13129",
+      "project": "llama-cpp",
+      "version": "b13129",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
+      "published_at": "2026-12-09T21:51:03Z",
+      "body_excerpt": "CUDA: fuse the Inkling 2 relative-position bias (#33726) CUDA: fuse the Inkling 2 relative-position bias CUDA: check dst in the rel-bias fusion, cap grid.y at the SM count inkling2 : build the rel bias before the KV stores --------- Co-authored-by: praneshgo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XC",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13122",
+      "project": "llama-cpp",
+      "version": "b13122",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13122",
+      "published_at": "2026-12-09T21:30:32Z",
+      "body_excerpt": "vulkan : fuse qwen4exp's SIGMOID -> SCALE -> hc_post chain again (#33710) Since #31028 qwen4exp builds the hc_post weights as 2*sigmoid(inject), with the 1/hc scale moved into the inject matmul. The existing HC_POST_GATE pattern expects SCALE -> UNARY -> SCALE -> DSV4_HC_POST, so it no longer matched and the three ops ran as separate dispatches. Add a SIGMOID -> SCALE -> DSV4_HC_POST pattern that ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13121",
+      "project": "llama-cpp",
+      "version": "b13121",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13121",
+      "published_at": "2026-12-09T21:12:27Z",
+      "body_excerpt": "vulkan: use the large tile for the i-quant and K-quant matmul on GCN (#33784) vulkan: use the large tile for the i-quant and K-quant matmul on GCN The medium tile for the quant matmul is 64x64 on GCN. The 128x128 large tile halves the shared memory traffic per MAC and is up to 16% faster at prefill batch sizes. It only pays off for the LUT i-quants and the K-quants, the legacy quants do not benefi",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13120",
+      "project": "llama-cpp",
+      "version": "b13120",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13120",
+      "published_at": "2026-12-09T20:49:22Z",
+      "body_excerpt": "vulkan: optimize expert selection in topk_moe (#33170) vulkan : keep topk_moe expert arrays in registers The argmax scan was bounded by n_experts, which is a push constant for expert counts that are not a power of two. The loop never unrolled and probs[] and selection_probs[] were dynamically indexed, so they spilled to local memory. Bound the scan by experts_per_thread WARP_SIZE instead. Invalid ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13115",
       "project": "llama-cpp",
@@ -15722,105 +15794,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10917",
       "published_at": "2026-09-11T20:30:32Z",
       "body_excerpt": "cmake : skip PCH for llama-server PCH when using MSVC (#28763) This commit fixes an issue that I introduced when adding PCH (precompiled headers) in Commit 3bcfeb700fce9ff38a050dcd3f6a856319e948ba (\"cmake : add PCH and unity build to improve build times (#28091)\". See linked issue for details. Co-authored-by: mjungnickel18 Co-authored-by: Pascal Resolves: Refs: Website: Attestations: macOS/iOS: ma",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10909",
-      "project": "llama-cpp",
-      "version": "b10909",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10909",
-      "published_at": "2026-09-11T12:13:16Z",
-      "body_excerpt": "metal : single-source fusion table + fusion debug rework (#28164) metal : rework fusion patterns into a single table All fusable op patterns for the Metal backend are now declared once in a fusion table (ggml-metal-fuse.cpp) and consumed by both the graph optimizer (ggml_metal_fuse_max, packing) and the op encoders (ggml_metal_fuse_next, compute). The two phases share the same pattern table plus g",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10908",
-      "project": "llama-cpp",
-      "version": "b10908",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10908",
-      "published_at": "2026-09-11T11:44:19Z",
-      "body_excerpt": "metal : fix idle threads in the remaining iq mul_mv kernels for ne00 = 4. Only the split path uses N_R0_ _SPLIT = 8. The K-quants have the same idle-thread issue but a different lane mapping, so they are left for a separate change. metal : offset the src0 row pointer once in the iq mul_mv kernels q2, dh, sc, qh and signs are all derived from xr, so the row slice offset only has to be applied to xr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10907",
-      "project": "llama-cpp",
-      "version": "b10907",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10907",
-      "published_at": "2026-09-11T11:10:30Z",
-      "body_excerpt": "model : fix MTP context kv cache allocation for deepseek2, glm4moe, … (#28630) model : fix MTP context kv cache allocation for deepseek2, glm4moe, cohere2moe architectures (#28626) model: add inverse architecture gating and comprehensive architecture testing for mtp layer filtering model : slim NextN filter comment, drop test-llama-archs changes Website: Attestations: macOS/iOS: macOS Apple Silico",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10906",
-      "project": "llama-cpp",
-      "version": "b10906",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10906",
-      "published_at": "2026-09-11T10:40:18Z",
-      "body_excerpt": "server: fix speculation after an image (#28715) server: fix speculation after an image Pass the actual position to the drafter after an image, instead of the token count. Affects every drafter, not just DFlash. rename draft n_past to pos0 n_past is used to denote number of tokens and this parameter is meant to be a position Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10905",
-      "project": "llama-cpp",
-      "version": "b10905",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10905",
-      "published_at": "2026-09-11T09:38:25Z",
-      "body_excerpt": "CUDA/HIP: Flash Attention tuning (gfx1201) (#28102) HIP: enable mma FA for head size 256 on RDNA4, tune configs Assisted-by: Claude Assisted-by: Codex HIP: prefer whole-tile FA grids over stream-k on AMD WMMA Assisted-by: Claude Assisted-by: Codex revise stream_k logic revise kernel selection logic --------- Co-authored-by: Johannes Gäßler Website: Attestations: macOS/iOS: macOS Apple Silicon (arm",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10903",
-      "project": "llama-cpp",
-      "version": "b10903",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10903",
-      "published_at": "2026-09-11T06:33:01Z",
-      "body_excerpt": "vulkan: fix data race and OOB access in argsort(large) (#28705) argsort had a data race in the inner loop, which VVL caught. But I don't think this was causing failures in practice. argsort_large has OOB accesses which might explain the failures in CI, but I couldn't reproduce it locally and I don't think it's a convincing explanation of the failures. Website: Attestations: macOS/iOS: macOS Apple ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10902",
-      "project": "llama-cpp",
-      "version": "b10902",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10902",
-      "published_at": "2026-09-11T05:53:49Z",
-      "body_excerpt": "opencl: add A8 Q4_0 mm binary kernel support (#28268) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) ",
-      "type": "tool"
-    },
-    {
-      "id": "whisper-cpp-v1.9.4",
-      "project": "whisper-cpp",
-      "version": "v1.9.4",
-      "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.4",
-      "published_at": "2026-09-11T05:31:55Z",
-      "body_excerpt": "Overview New version has been released. Nightly build: b5130 More info: dist : releases and versioning of ggml-org projects Changelog since v1.9.3 927cfce3 metal : remove leftover ggml-metal.metal kernels file (#4051) dd80eb2a scripts : use sed instead of grep for version parsing [no ci] (#4052) 1fa6dfa0 ci : update WoA CUDA 13.4 to use 13.4.1 GA (#4053) a2b36eb6 whisper : bump version to 1.9.4 (#",
-      "type": "tool"
-    },
-    {
-      "id": "whisper-cpp-b5130",
-      "project": "whisper-cpp",
-      "version": "b5130",
-      "url": "https://github.com/ggml-org/whisper.cpp/releases/tag/b5130",
-      "published_at": "2026-09-11T05:29:10Z",
-      "body_excerpt": "",
-      "type": "tool"
-    },
-    {
-      "id": "hf-allenai-AstaBrief_8B_SFT",
-      "project": "allenai",
-      "version": "AstaBrief_8B_SFT",
-      "url": "https://huggingface.co/allenai/AstaBrief_8B_SFT",
-      "published_at": "2026-09-10T23:36:30Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10901",
-      "project": "llama-cpp",
-      "version": "b10901",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10901",
-      "published_at": "2026-09-10T22:41:01Z",
-      "body_excerpt": "vulkan: use CPU writes in ggml_backend_vk_cpy_tensor_async if the context is idle (#28618) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x6",
       "type": "tool"
     }
   ]
