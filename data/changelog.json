@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-10T13:54:00Z",
+  "updated_at": "2026-12-11T09:01:18Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13171",
+      "project": "llama-cpp",
+      "version": "b13171",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "published_at": "2026-12-11T06:49:18Z",
+      "body_excerpt": "vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937) vulkan : support LIGHTNING_INDEXER on devices without fp16 Assisted-by: Claude Opus 5.5 vulkan : compute the exact lightning indexer shared memory size Assisted-by: Claude Opus 5.5 vulkan : use FLOAT16 and FLOAT_TYPEV4 in the lightning indexer shader Assisted-by: Claude Opus 5.5 vulkan : use a 1D k_tile in the lightning indexer sh",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13170",
+      "project": "llama-cpp",
+      "version": "b13170",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+      "published_at": "2026-12-11T05:58:04Z",
+      "body_excerpt": "rpc : do not run custom ops on the server (#34302) The op params of a custom op are client pointers: a function and its userdata, or the id string of an internal op. The server called the backend supports_op on them, and the CPU backend read the id string of ggml_internal_top_k_rows (qwen4exp) at a client address: the server crashed in test-llama-archs --rpc. The server now reports custom ops as u",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13159",
+      "project": "llama-cpp",
+      "version": "b13159",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+      "published_at": "2026-12-11T05:25:54Z",
+      "body_excerpt": "ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ub",
+      "type": "tool"
+    },
+    {
+      "id": "hf-microsoft-moge-2-vitb-normal",
+      "project": "microsoft",
+      "version": "moge-2-vitb-normal",
+      "url": "https://huggingface.co/microsoft/moge-2-vitb-normal",
+      "published_at": "2026-12-11T03:57:35Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-moge-2-vits-normal",
+      "project": "microsoft",
+      "version": "moge-2-vits-normal",
+      "url": "https://huggingface.co/microsoft/moge-2-vits-normal",
+      "published_at": "2026-12-11T03:55:30Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-moge-2-vitl-normal",
+      "project": "microsoft",
+      "version": "moge-2-vitl-normal",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl-normal",
+      "published_at": "2026-12-11T03:53:27Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-moge-2-vitl",
+      "project": "microsoft",
+      "version": "moge-2-vitl",
+      "url": "https://huggingface.co/microsoft/moge-2-vitl",
+      "published_at": "2026-12-11T03:50:48Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-moge-3-vitg",
+      "project": "microsoft",
+      "version": "moge-3-vitg",
+      "url": "https://huggingface.co/microsoft/moge-3-vitg",
+      "published_at": "2026-12-11T02:53:07Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-microsoft-moge-3-vitl",
+      "project": "microsoft",
+      "version": "moge-3-vitl",
+      "url": "https://huggingface.co/microsoft/moge-3-vitl",
+      "published_at": "2026-12-11T02:47:08Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13146",
+      "project": "llama-cpp",
+      "version": "b13146",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "published_at": "2026-12-10T16:20:36Z",
+      "body_excerpt": "moe-cache : look up and fill the cache within the graph (#33963) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.932-beta",
+      "project": "unsloth",
+      "version": "v0.1.932-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta",
+      "published_at": "2026-12-10T14:00:56Z",
+      "body_excerpt": "Qwen4 now runs faster on NVIDIA, AMD and Mac, with better speculative decoding and faster long prompts on MoE models. This release also adds Characters, Remote Unsloth connections, background tool tasks, and faster image and video generation on AMD. Highlights Faster Qwen4 chats new kernels and better spec dec on NVIDIA, AMD, Mac Qwen4 5090 & >=32GB faster up to 400-450 token/s from 250 token/s Ch",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13145",
       "project": "llama-cpp",
@@ -726,6 +825,15 @@
       "project": "ollama",
       "version": "v0.40.22-rc1",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "published_at": "2026-12-05T16:41:42Z",
+      "body_excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in mlxrunner: persist inactive conversation caches by @dhiltgen in llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in Full Changelog:",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.22",
+      "project": "ollama",
+      "version": "v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "published_at": "2026-12-05T16:41:42Z",
       "body_excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in mlxrunner: persist inactive conversation caches by @dhiltgen in llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in Full Changelog:",
       "type": "tool"
@@ -15740,60 +15848,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10924",
       "published_at": "2026-09-12T09:18:57Z",
       "body_excerpt": "server: frame the router child state command as a whole line (#28747) The child writes its state commands on stdout while the logger writes on stderr, and both share a single pipe. The logger emits the trailing color reset after the newline of a debug, warn or error entry, so that escape sequence has no newline of its own and the router reads it glued in front of the next command. The line prefix ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10923",
-      "project": "llama-cpp",
-      "version": "b10923",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10923",
-      "published_at": "2026-09-12T08:56:39Z",
-      "body_excerpt": "opencl: fix several bugs where the backend aborts (#27630) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL F",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10922",
-      "project": "llama-cpp",
-      "version": "b10922",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10922",
-      "published_at": "2026-09-12T08:30:45Z",
-      "body_excerpt": "opencl: add bin kernel (#28677) opencl: add A8 Q4_K non-MoE binary kernel opencl: fix layout compatibility opencl: rename binary kernel selection helpers --------- Co-authored-by: Li He Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10921",
-      "project": "llama-cpp",
-      "version": "b10921",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10921",
-      "published_at": "2026-09-12T08:04:36Z",
-      "body_excerpt": "webgpu: align tensor bindings to the type block size (#28382) Walk the binding offset back until the distance to the tensor is a whole number of blocks, so block quantized views get a valid element offset in the shader. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10920",
-      "project": "llama-cpp",
-      "version": "b10920",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10920",
-      "published_at": "2026-09-12T07:15:37Z",
-      "body_excerpt": "hexagon: support for multi-device model split (aka row-split) (#28589) hex-row-split: add support for multi-device row spliting Co-authored-by: Max Krasnyansky hex-mdev: add work splitting to fused kernels hex-mdev: use mdev_ prefix for all multi-device state hex-mdev: make device configuration more expressive to support device groups hex-mdev: fix mdev session init hex-mdev: fused nx (2x,3x) matm",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10919",
-      "project": "llama-cpp",
-      "version": "b10919",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10919",
-      "published_at": "2026-09-12T02:18:40Z",
-      "body_excerpt": "ggml-webgpu: Update to a recent version of Dawn (#28683) ggml-webgpu: Update to a recent version of Dawn No module scanning Accept review suggestion to update comment Co-authored-by: Masashi Yoshimura --------- Co-authored-by: Masashi Yoshimura Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10917",
-      "project": "llama-cpp",
-      "version": "b10917",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10917",
-      "published_at": "2026-09-11T20:30:32Z",
-      "body_excerpt": "cmake : skip PCH for llama-server PCH when using MSVC (#28763) This commit fixes an issue that I introduced when adding PCH (precompiled headers) in Commit 3bcfeb700fce9ff38a050dcd3f6a856319e948ba (\"cmake : add PCH and unity build to improve build times (#28091)\". See linked issue for details. Co-authored-by: mjungnickel18 Co-authored-by: Pascal Resolves: Refs: Website: Attestations: macOS/iOS: ma",
       "type": "tool"
     }
   ]
