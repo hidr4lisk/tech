@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-12T05:33:19Z",
+  "updated_at": "2026-12-12T21:51:35Z",
   "releases": [
+    {
+      "id": "hf-EleutherAI-selfpred-qwen3-14b-rate-predictor",
+      "project": "EleutherAI",
+      "version": "selfpred-qwen3-14b-rate-predictor",
+      "url": "https://huggingface.co/EleutherAI/selfpred-qwen3-14b-rate-predictor",
+      "published_at": "2026-12-12T20:06:04Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "unsloth-v0.1.934-beta",
+      "project": "unsloth",
+      "version": "v0.1.934-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta",
+      "published_at": "2026-12-12T11:04:01Z",
+      "body_excerpt": "Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes. Qwen4 GGUF training now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs. Highlights Patch to fix some Qwen4 performance",
+      "type": "tool"
+    },
     {
       "id": "hf-nvidia-EgoHand-v2-EA",
       "project": "nvidia",
@@ -15713,60 +15731,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10950",
       "published_at": "2026-09-14T01:38:11Z",
       "body_excerpt": "ggml-cuda: fallback to F32 on device without BF16 hardware acceleration (#28846) ggml-cuda: fallback to F32 on device without BF16 hardware acceleration: (Nvidia >= AMPERE, AMD >= RDNA3 or = CDNA) apply logic to NVIDIA as well --------- Co-authored-by: Johannes Gäßler Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10948",
-      "project": "llama-cpp",
-      "version": "b10948",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10948",
-      "published_at": "2026-09-13T19:08:25Z",
-      "body_excerpt": "tests : exclude HY_V4 from WebGPU test-llama-archs tests (#28855) Co-authored-by: Stanisław Szymczyk Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10947",
-      "project": "llama-cpp",
-      "version": "b10947",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10947",
-      "published_at": "2026-09-13T18:43:33Z",
-      "body_excerpt": "models : guard the expert FFN size fallback in nemotron-h against a zero divisor (#28779) The NextN/MTP tail loop derives the expert FFN size as n_ff/n_expert_used when expert_feed_forward_length gives nothing for the layer. Both values come from per-layer arrays that legitimately hold 0 on layers that are not MoE, so a checkpoint whose predict layers hold 0 in both divides by zero and dies with S",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10946",
-      "project": "llama-cpp",
-      "version": "b10946",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10946",
-      "published_at": "2026-09-13T18:19:18Z",
-      "body_excerpt": "ggml-cpu(s390x): guard VXE-only repack helpers (#28775) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10944",
-      "project": "llama-cpp",
-      "version": "b10944",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10944",
-      "published_at": "2026-09-13T16:12:26Z",
-      "body_excerpt": "sycl : Fix get mem error (#28227) fix for unsupport zes API optimize the code adjust the log level rm unused head files Update docs/backend/SYCL.md Co-authored-by: Titaniumtown fix the error to detect level zero SDK/dev package, stop build after detect the error update the message fix the build error when missed to install level zero dev package rm GGML_SYCL_DEV_DEBUG, mv read env vars in all entr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10941",
-      "project": "llama-cpp",
-      "version": "b10941",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10941",
-      "published_at": "2026-09-13T10:34:11Z",
-      "body_excerpt": "tests : reduce FA test sizes (#28842) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android: Android",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10938",
-      "project": "llama-cpp",
-      "version": "b10938",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10938",
-      "published_at": "2026-09-13T06:45:18Z",
-      "body_excerpt": "vulkan: workaround NV queuesubmit driver bug (#28830) There is a driver bug where two queues on the same VkDevice simultaneously submitting can break some internal synchronization. Until it's fixed, add a mutex around queuesubmit. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 ",
       "type": "tool"
     }
   ]
