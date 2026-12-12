@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-11T09:01:18Z",
+  "updated_at": "2026-12-12T05:33:19Z",
   "releases": [
+    {
+      "id": "hf-nvidia-EgoHand-v2-EA",
+      "project": "nvidia",
+      "version": "EgoHand-v2-EA",
+      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
+      "published_at": "2026-12-11T20:41:39Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-NV-KERMT-70M-v2-1",
+      "project": "nvidia",
+      "version": "NV-KERMT-70M-v2-1",
+      "url": "https://huggingface.co/nvidia/NV-KERMT-70M-v2-1",
+      "published_at": "2026-12-11T19:13:44Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "transformers-v5.27.1",
+      "project": "transformers",
+      "version": "v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "published_at": "2026-12-11T15:38:15Z",
+      "body_excerpt": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.933-beta",
+      "project": "unsloth",
+      "version": "v0.1.933-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta",
+      "published_at": "2026-12-11T13:51:26Z",
+      "body_excerpt": "Qwen4 GGUF training now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs. Highlights New Monitor page live tokens/s, CPU, GPU, memory and recent requests NOTE: If you experience SLOWER inference after new update, please RESTART Unsloth, it should be muc",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13171",
       "project": "llama-cpp",
@@ -376,15 +412,6 @@
       "version": "midspeed",
       "url": "https://huggingface.co/EleutherAI/midspeed",
       "published_at": "2026-12-08T19:24:01Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-nvidia-EgoHand-v2-EA",
-      "project": "nvidia",
-      "version": "EgoHand-v2-EA",
-      "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
-      "published_at": "2026-12-08T18:50:50Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -835,7 +862,7 @@
       "version": "v0.40.22",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "published_at": "2026-12-05T16:41:42Z",
-      "body_excerpt": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in mlxrunner: persist inactive conversation caches by @dhiltgen in llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in Full Changelog:",
+      "body_excerpt": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the",
       "type": "tool"
     },
     {
@@ -15740,114 +15767,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10938",
       "published_at": "2026-09-13T06:45:18Z",
       "body_excerpt": "vulkan: workaround NV queuesubmit driver bug (#28830) There is a driver bug where two queues on the same VkDevice simultaneously submitting can break some internal synchronization. Until it's fixed, add a mutex around queuesubmit. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10937",
-      "project": "llama-cpp",
-      "version": "b10937",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10937",
-      "published_at": "2026-09-13T05:14:47Z",
-      "body_excerpt": "opencl: apply the noshuffle row-alignment rule to q4_K, q5_K and q8_0, not just q6_K (#28575) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10936",
-      "project": "llama-cpp",
-      "version": "b10936",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10936",
-      "published_at": "2026-09-13T01:07:38Z",
-      "body_excerpt": "chat : improve parsing of complex types in qwen3-coder (#28742) chat : improve schema support in qwen3 parser cont : clean up grammar a bit Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10935",
-      "project": "llama-cpp",
-      "version": "b10935",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10935",
-      "published_at": "2026-09-13T00:39:34Z",
-      "body_excerpt": "common: add LOG_JSON macro to log structured data (#28586) add LOG_JSON macro fit: add demo LOG_JSON Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10934",
-      "project": "llama-cpp",
-      "version": "b10934",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10934",
-      "published_at": "2026-09-13T00:15:56Z",
-      "body_excerpt": "common : implement common_schema internal representation for JSON schemas (#28736) common : implement common_schema types common : implement a json schema optimizer common : reduce optimizations common : refactor json-schema-to-grammar to use common_schema common : use common_trie common/schema : implement type/kind resolution cont : cleanup cont : remove common_chat_tool_parameters cont : simplif",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10933",
-      "project": "llama-cpp",
-      "version": "b10933",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10933",
-      "published_at": "2026-09-12T23:35:30Z",
-      "body_excerpt": "jinja : support dot property integer literals (#28817) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10932",
-      "project": "llama-cpp",
-      "version": "b10932",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10932",
-      "published_at": "2026-09-12T23:09:50Z",
-      "body_excerpt": "cmake: leave the timestamp out of precompiled headers on clang (#28816) Clang stores the modification time of the precompiled header sources inside the header and refuses the header when they differ. A cached header restored from another checkout carries the timestamps of that checkout, so the build fails. The option covers the compilers ccache treats as MSVC while they are clang underneath, clang",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10931",
-      "project": "llama-cpp",
-      "version": "b10931",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10931",
-      "published_at": "2026-09-12T14:48:43Z",
-      "body_excerpt": "ui : add cache (#28802) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10930",
-      "project": "llama-cpp",
-      "version": "b10930",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10930",
-      "published_at": "2026-09-12T13:01:59Z",
-      "body_excerpt": "server : allow model downloads at model limit fix issue #26809 (#28530) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10929",
-      "project": "llama-cpp",
-      "version": "b10929",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10929",
-      "published_at": "2026-09-12T12:28:32Z",
-      "body_excerpt": "ggml-cuda: hip add specific config table for AMD GCN (#27841) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYC",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10927",
-      "project": "llama-cpp",
-      "version": "b10927",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10927",
-      "published_at": "2026-09-12T10:57:36Z",
-      "body_excerpt": "vendor : update cpp-httplib to 0.56.0 (#28787) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64 (SYCL FP16) Android",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10926",
-      "project": "llama-cpp",
-      "version": "b10926",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10926",
-      "published_at": "2026-09-12T10:30:50Z",
-      "body_excerpt": "syscl : Handle (fail gracefully) unsupported tq1_0 quants (#28681) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10924",
-      "project": "llama-cpp",
-      "version": "b10924",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10924",
-      "published_at": "2026-09-12T09:18:57Z",
-      "body_excerpt": "server: frame the router child state command as a whole line (#28747) The child writes its state commands on stdout while the logger writes on stderr, and both share a single pipe. The logger emits the trailing color reset after the newline of a debug, warn or error entry, so that escape sequence has no newline of its own and the router reads it glued in front of the next command. The line prefix ",
       "type": "tool"
     }
   ]
