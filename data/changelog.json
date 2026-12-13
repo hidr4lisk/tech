@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T21:51:35Z",
+  "updated_at": "2026-12-13T12:40:45Z",
   "releases": [
     {
       "id": "hf-EleutherAI-selfpred-qwen3-14b-rate-predictor",
@@ -15686,51 +15686,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10956",
       "published_at": "2026-09-14T13:57:29Z",
       "body_excerpt": "sycl: rfc: Use radix select for top_k (#28670) sycl: GPU-resident TOP_K for large k, parallelised over the device The SYCL backend refused GGML_OP_TOP_K above k = 32 and let it fall back to the CPU, a backend round-trip per call. The limit was not conservatism: the scan-merge kernels keep (split_block + 1) k candidate (value, index) pairs in SLM, so at k = 128 a work-group already needs 132 KB and",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10955",
-      "project": "llama-cpp",
-      "version": "b10955",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10955",
-      "published_at": "2026-09-14T10:42:51Z",
-      "body_excerpt": "ggml-cpu : disable PCH and fix CACHE_LINE_SIZE ambiguity to fix heap corruption (#28882) Disable the ggml-cpu precompiled header and remove the std::hardware_destructive_interference_size branch from CACHE_LINE_SIZE. The PCH force-includes ggml-impl.h before ops.h, which pulls in via / and defines __cpp_lib_hardware_interference_size. This makes the C++ kernels use CACHE_LINE_SIZE = 256 (hardware ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10952",
-      "project": "llama-cpp",
-      "version": "b10952",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10952",
-      "published_at": "2026-09-14T08:26:46Z",
-      "body_excerpt": "sycl : fix oneDNN scratchpad breaking the pool free order (#28704) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (ROCm 10.0) Ubuntu x64 (OpenVINO) Ubuntu x64 (SYCL FP32) Ubuntu x64",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10951",
-      "project": "llama-cpp",
-      "version": "b10951",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10951",
-      "published_at": "2026-09-14T04:05:10Z",
-      "body_excerpt": "common : move llama_n_rs_seq to before llama_decode (#28749) This commit moves the llama_n_rs_seq function call to before the llama_decode call and returns directly if the check is true, removing the setting of res and the goto statement. The motivation for this change is to avoid the llama_decode call if it is not needed. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple S",
-      "type": "tool"
-    },
-    {
-      "id": "hf-Qwen-Qwen-Image-2.1",
-      "project": "Qwen",
-      "version": "Qwen-Image-2.1",
-      "url": "https://huggingface.co/Qwen/Qwen-Image-2.1",
-      "published_at": "2026-09-14T03:47:26Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10950",
-      "project": "llama-cpp",
-      "version": "b10950",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10950",
-      "published_at": "2026-09-14T01:38:11Z",
-      "body_excerpt": "ggml-cuda: fallback to F32 on device without BF16 hardware acceleration (#28846) ggml-cuda: fallback to F32 on device without BF16 hardware acceleration: (Nvidia >= AMPERE, AMD >= RDNA3 or = CDNA) apply logic to NVIDIA as well --------- Co-authored-by: Johannes Gäßler Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x",
       "type": "tool"
     }
   ]
