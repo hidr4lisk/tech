@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-14T07:31:45Z",
+  "updated_at": "2026-12-15T09:50:21Z",
   "items": [
+    {
+      "id": "simonw-2026-12-14-sqlite-utils-44",
+      "source": "simonw",
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "published_at": "2026-12-14T22:41:58Z",
+      "summary": "Release: sqlite-utils 4.4\n        \ntable.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes",
+      "tags": [
+        "simonw"
+      ]
+    },
+    {
+      "id": "huggingface-2026-12-14-programmatic-inference-compiling-requests-into-self-verifyin",
+      "source": "huggingface",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_at": "2026-12-14T21:49:44Z",
+      "summary": "",
+      "tags": [
+        "huggingface"
+      ]
+    },
+    {
+      "id": "microsoft-2026-12-14-small-model-edits-can-remove-ai-refusal-behavior-but-a-train",
+      "source": "microsoft",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "published_at": "2026-12-14T17:01:03Z",
+      "summary": "The ability to avoid giving actionable answers to harmful requests is important for AI safety. Microsoft researchers found that Fool’s Gold, a defense that makes harmful AI answers unreliable, remained effective against ",
+      "tags": [
+        "microsoft"
+      ]
+    },
+    {
+      "id": "meta-2026-12-14-exploring-ai-assisted-privacy-vulnerability-discovery",
+      "source": "meta",
+      "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
+      "published_at": "2026-12-14T17:00:41Z",
+      "summary": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline tha",
+      "tags": [
+        "meta"
+      ]
+    },
     {
       "id": "simonw-2026-12-13-gpt-63-astra-is-a-beast-at-video-creation-and-3d-modeling",
       "source": "simonw",
@@ -266,17 +310,6 @@
       ]
     },
     {
-      "id": "huggingface-2026-12-08-specter3-embeddings-for-scientific-search-and-patent-retriev",
-      "source": "huggingface",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "published_at": "2026-12-08T20:06:21Z",
-      "summary": "",
-      "tags": [
-        "huggingface"
-      ]
-    },
-    {
       "id": "simonw-2026-12-08-quoting-anthropic",
       "source": "simonw",
       "title": "Quoting Anthropic",
@@ -296,17 +329,6 @@
       "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
       "tags": [
         "google"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-07-the-llm-cli-tool-with-reasoning-openai-endpoints-and-integra",
-      "source": "simonw",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "published_at": "2026-12-07T23:57:32Z",
-      "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, ",
-      "tags": [
-        "simonw"
       ]
     },
     {
@@ -607,17 +629,6 @@
       ]
     },
     {
-      "id": "meta-2026-11-09-extending-lldb-to-debug-applications-that-span-cpus-and-gpus",
-      "source": "meta",
-      "title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
-      "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
-      "published_at": "2026-11-09T17:00:12Z",
-      "summary": "We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs. It separates shared debugger infrastructure from hardware-specific device control. The design r",
-      "tags": [
-        "meta"
-      ]
-    },
-    {
       "id": "google-2026-10-13-gemini-4-argon-built-to-solve-your-hardest-problems",
       "source": "google",
       "title": "Gemini 4 Argon: Built to solve your hardest problems",
@@ -756,17 +767,6 @@
       "url": "https://www.microsoft.com/en-us/research/blog/aurora-1-5-extending-open-foundation-models-for-weather-and-earth-system-applications/",
       "published_at": "2026-07-09T16:46:22Z",
       "summary": "Aurora 1.5 adds 22 more variables, hourly temporal resolution, and probabilistic ensemble forecasting to the Aurora foundation model, making it more useful for real-world weather, climate, and energy applications.\nThe po",
-      "tags": [
-        "microsoft"
-      ]
-    },
-    {
-      "id": "microsoft-2026-07-08-flint-a-visualization-language-for-the-ai-era",
-      "source": "microsoft",
-      "title": "Flint: A visualization language for the AI era",
-      "url": "https://www.microsoft.com/en-us/research/blog/flint-a-visualization-language-for-the-ai-era/",
-      "published_at": "2026-07-08T16:00:00Z",
-      "summary": "Short chart specifications are easy to write, but often produce uninspiring results. Flint is an open-source visualization language that offers a middle path, letting AI agents create expressive charts from compact, huma",
       "tags": [
         "microsoft"
       ]
