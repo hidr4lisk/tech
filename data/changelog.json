@@ -1,12 +1,120 @@
 {
-  "updated_at": "2026-12-14T07:31:49Z",
+  "updated_at": "2026-12-15T09:50:29Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13304",
+      "project": "llama-cpp",
+      "version": "b13304",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13304",
+      "published_at": "2026-12-15T00:46:15Z",
+      "body_excerpt": "vulkan: add n-first quantized matmul for faster AMD GCN prompt processing (#34197) vulkan: add n-first matmul mode for AMD GCN fix larger ubatch, tune quants remove unnecessary check Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s39",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13302",
+      "project": "llama-cpp",
+      "version": "b13302",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13302",
+      "published_at": "2026-12-15T00:30:01Z",
+      "body_excerpt": "cuda : compute the hc_pre weights inside the hc_pre kernel (#34207) When the MUL -> ADD -> SIGMOID -> SCALE weights chain feeds only DSV4_HC_PRE, the hc_pre kernel now computes the weights itself, so the dsv4_hc_weights launch for that chain goes away. F32 only, like the weights fusion. Assisted-by: Claude Code Signed-off-by: Van Lee Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) ma",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13299",
+      "project": "llama-cpp",
+      "version": "b13299",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13299",
+      "published_at": "2026-12-15T00:15:20Z",
+      "body_excerpt": "ggml-hrx : add elementwise ops, CONCAT and PAD (#34243) ggml-hrx : add elementwise ops, CONCAT and PAD Add F32 ADD, SUB, MUL, DIV, SCALE, UNARY, SWIGLU, CONCAT and PAD kernels to the HRX backend, tests for the PAD perf shapes and the HRX column of the ops table. ggml-hrx : share the launch helpers and check the launch limits Move ggml_hrx_span, ggml_hrx_fits_i32 and ggml_hrx_launch_strides to ggml",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13298",
+      "project": "llama-cpp",
+      "version": "b13298",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13298",
+      "published_at": "2026-12-14T23:58:06Z",
+      "body_excerpt": "models: qwen35/qwen35moe: move inp_out_ids crop before wo in last layer (#34046) Advance the ggml_get_rows(..., inp_out_ids) crop of the last layer to run right after build_attn, before sigmoid(gate), mul and the output projection wo, in qwen35.cpp and qwen35moe.cpp. sigmoid, mul and wo operate strictly row-wise without mixing positions or touching the KV cache, so advancing the crop is mathematic",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.23-rc0",
+      "project": "ollama",
+      "version": "v0.40.23-rc0",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+      "published_at": "2026-12-14T20:48:44Z",
+      "body_excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in docs: adding Teams documentation by @anra8571 in docs: adding Audio capability page by @anra8571 in mlxrunner: Qwen MoE routed-expert Metal",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13269",
+      "project": "llama-cpp",
+      "version": "b13269",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13269",
+      "published_at": "2026-12-14T18:29:05Z",
+      "body_excerpt": "CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real shapes. Take the SIMT tiling there too, with the same reduction threshold as AMD. Website: Attestations: macOS/iOS: macOS",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13267",
+      "project": "llama-cpp",
+      "version": "b13267",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
+      "published_at": "2026-12-14T15:03:36Z",
+      "body_excerpt": "CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234) CUDA: use q4_0 and q8_0 K/V in the tile kernel Generate tile instances for q4_0 and q8_0 K/V combinations. Dequantize each K/V block in flash_attn_load_tile_dequant into shared memory, and leave the tile math unchanged. Select the tile kernel on RDNA4 and RDNA3 for tuned GQA shapes with head sizes 64, 128 and 256 and no logit softcap. Convert",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13265",
+      "project": "llama-cpp",
+      "version": "b13265",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+      "published_at": "2026-12-14T13:08:37Z",
+      "body_excerpt": "vulkan: compile shaders on demand with shaderc (#33639) vulkan: compile shaders on demand with Shaderc Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library. Assisted-by: Codex Assisted-by: Claude Opus 5.5 vulkan: fix Shaderc build configura",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13264",
+      "project": "llama-cpp",
+      "version": "b13264",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+      "published_at": "2026-12-14T12:48:10Z",
+      "body_excerpt": "hexagon: HVX optimizations in FA and MM (#34650) hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention Assisted-by: Gemini hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul Assisted-by: Gemini hexagon : add GQA multi-head 2h QK and 4h dealt PV for HVX flash attention Assisted-by: Gemini hexagon : add sub-superblock parallel splitting for W8A8 weight rescaling A",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13263",
+      "project": "llama-cpp",
+      "version": "b13263",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13263",
+      "published_at": "2026-12-14T11:55:10Z",
+      "body_excerpt": "vulkan: disable integer dot product on Turnip Adreno 6xx (#33922) vulkan: disable integer dot product on Turnip Adreno 6xx The mixed-signedness integer dot product gives wrong results on Turnip with Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT). Assisted-by: Claude Code vulkan: link the Mesa issue for the Turnip int-dot workaround Assisted-by: Claude Code vulkan: also report in",
+      "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-scenefields",
+      "project": "nvidia",
+      "version": "scenefields",
+      "url": "https://huggingface.co/nvidia/scenefields",
+      "published_at": "2026-12-12T20:37:17Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
     {
       "id": "hf-EleutherAI-selfpred-qwen3-14b-rate-predictor",
       "project": "EleutherAI",
       "version": "selfpred-qwen3-14b-rate-predictor",
       "url": "https://huggingface.co/EleutherAI/selfpred-qwen3-14b-rate-predictor",
       "published_at": "2026-12-12T20:06:04Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-deepseek-ai-DeepSeek-V4.1-Flash-1214",
+      "project": "deepseek-ai",
+      "version": "DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "published_at": "2026-12-12T15:40:56Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -3762,6 +3870,15 @@
       "published_at": "2026-11-20T06:38:02Z",
       "body_excerpt": "vulkan: disable subgroup arithmetic on Qualcomm's driver (#30826) On Adreno, subgroupAdd() after divergent code returns wrong sums. The fused ADD+RMS_NORM partial-sum path hits this, so the decode-step norm is garbage and models emit stray tokens after long prompts. Clear subgroup_arithmetic for the Qualcomm proprietary driver, which also turns off add_rms_fusion and the other subgroupAdd paths. t",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Alpamayo2-Edge-DFlash2",
+      "project": "nvidia",
+      "version": "Alpamayo2-Edge-DFlash2",
+      "url": "https://huggingface.co/nvidia/Alpamayo2-Edge-DFlash2",
+      "published_at": "2026-11-20T00:09:38Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12556",
@@ -15335,231 +15452,6 @@
       "url": "https://github.com/unslothai/unsloth/releases/tag/Windows-ARM64",
       "published_at": "2026-09-16T11:26:07Z",
       "body_excerpt": "",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10997",
-      "project": "llama-cpp",
-      "version": "b10997",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10997",
-      "published_at": "2026-09-16T09:03:44Z",
-      "body_excerpt": "HIP: broaden MoE ncols_opt tile heuristic on RDNA3.5 architecture (#28935) It's found the MoE ncols_opt tile heuristic needs to be broadened to include the RDNA3.5 architecture. The code change is implemented in ggml/src/ggml-cuda/mmq.cu and just change the GGML_CUDA_CC_IS_RDNA3_0 to GGML_CUDA_CC_IS_RDNA3 in the condition. The dense dispatch logic remains unchanged. The Test machine configuration ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10996",
-      "project": "llama-cpp",
-      "version": "b10996",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10996",
-      "published_at": "2026-09-16T08:36:49Z",
-      "body_excerpt": "chat : force on reasoning budget end for qwen3-coder (#28869) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 librari",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10995",
-      "project": "llama-cpp",
-      "version": "b10995",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10995",
-      "published_at": "2026-09-16T07:57:31Z",
-      "body_excerpt": "vulkan: make MUL_MAT_ID BN/2 tail unconditional (#28923) Use BN/2 as the default for BNover2 and as the disabled fallback for BNover4, and remove the enable gate from the MUL_MAT_ID BN/2 branch. The BN/4 branch remains gated by enable_smaller_matrices, while the p.N path is unchanged. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABL",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10994",
-      "project": "llama-cpp",
-      "version": "b10994",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10994",
-      "published_at": "2026-09-16T07:23:56Z",
-      "body_excerpt": "metal: fix NaN in mul_mm_id when activations exceed f16 range (#26223) test-backend-ops: reproduce MUL_MAT_ID NaN for activations beyond f16 The Metal mul_mm_id path narrows src1 to for the simdgroup MMA ( in every instantiation; ggml-metal.metal:10582 and :10595, mirrored at :10643/:10654 in the tensor-ops path). f16 saturates at 65504, so a model whose activations exceed that produces inf, and t",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10993",
-      "project": "llama-cpp",
-      "version": "b10993",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10993",
-      "published_at": "2026-09-16T06:54:07Z",
-      "body_excerpt": "ci : add self-hosted webgpu to hf-jobs (#28712) add self-hosted vulkan and webgpu to hf-jobs try t4-medium cont : adjust cpu backend threads try t4-small again restore cm jobs --------- Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10992",
-      "project": "llama-cpp",
-      "version": "b10992",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10992",
-      "published_at": "2026-09-16T06:11:32Z",
-      "body_excerpt": "llama-bench: support --version to print build info (#28971) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries",
-      "type": "tool"
-    },
-    {
-      "id": "hf-EleutherAI-olmo3-7b-sdf-sft-clean150",
-      "project": "EleutherAI",
-      "version": "olmo3-7b-sdf-sft-clean150",
-      "url": "https://huggingface.co/EleutherAI/olmo3-7b-sdf-sft-clean150",
-      "published_at": "2026-09-16T05:51:40Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-EleutherAI-olmo3-7b-sdf-sft-scrub-b1reset150",
-      "project": "EleutherAI",
-      "version": "olmo3-7b-sdf-sft-scrub-b1reset150",
-      "url": "https://huggingface.co/EleutherAI/olmo3-7b-sdf-sft-scrub-b1reset150",
-      "published_at": "2026-09-16T05:50:32Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10991",
-      "project": "llama-cpp",
-      "version": "b10991",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10991",
-      "published_at": "2026-09-15T23:42:29Z",
-      "body_excerpt": "hexagon: add back missing contiguous fast-path and hvx_copy_uu for each run (#28886) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10990",
-      "project": "llama-cpp",
-      "version": "b10990",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10990",
-      "published_at": "2026-09-15T23:15:35Z",
-      "body_excerpt": "hex-cpy: use dma if src and dst are contiguous (#28906) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10989",
-      "project": "llama-cpp",
-      "version": "b10989",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10989",
-      "published_at": "2026-09-15T22:24:56Z",
-      "body_excerpt": "HIP: Enable AllReduce for ROCm (#27825) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA ",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.2-rc0",
-      "project": "ollama",
-      "version": "v0.34.2-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.2-rc0",
-      "published_at": "2026-09-15T21:21:07Z",
-      "body_excerpt": "What's Changed llama.cpp updates Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.2-rc1",
-      "project": "ollama",
-      "version": "v0.34.2-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.2-rc1",
-      "published_at": "2026-09-15T21:21:07Z",
-      "body_excerpt": "What's Changed llama.cpp updates Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.2-rc3",
-      "project": "ollama",
-      "version": "v0.34.2-rc3",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.2-rc3",
-      "published_at": "2026-09-15T21:21:07Z",
-      "body_excerpt": "What's Changed Added first-run setup when running , with options to sign in or continue locally. Setup completion is shared with the desktop app on macOS and Windows. Added to open the desktop app’s Apps page directly on macOS and Windows. Fixed excessive memory growth during long generations with MLX speculative decoding. Updated llama.cpp. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.2",
-      "project": "ollama",
-      "version": "v0.34.2",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.2",
-      "published_at": "2026-09-15T21:21:07Z",
-      "body_excerpt": "What's Changed Added first-run setup when running , with options to sign in or continue locally. Setup completion is shared with the desktop app on macOS and Windows. Added to open the desktop app’s Apps page directly on macOS and Windows. Fixed excessive memory growth during long generations with MLX speculative decoding. Updated llama.cpp. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10988",
-      "project": "llama-cpp",
-      "version": "b10988",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10988",
-      "published_at": "2026-09-15T18:50:59Z",
-      "body_excerpt": "opencl: choose the MoE expert matmul by batch size for speculative decoding/MTP (#27637) opencl: gate the prebuilt q4_0 MoE GEMM on routing count opencl: stop writing zeros into the padded MoE activation slots opencl: rephrase claude's comments --------- Co-authored-by: Li He Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-RT-DETR-Hand-Detector-v1",
-      "project": "nvidia",
-      "version": "RT-DETR-Hand-Detector-v1",
-      "url": "https://huggingface.co/nvidia/RT-DETR-Hand-Detector-v1",
-      "published_at": "2026-09-15T16:58:11Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b10985",
-      "project": "llama-cpp",
-      "version": "b10985",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10985",
-      "published_at": "2026-09-15T14:19:41Z",
-      "body_excerpt": "rpc : hash-cache only weights (#28789) rpc : hash-cache only weights ggml_backend_rpc_buffer_set_tensor and ggml_backend_rpc_set_tensor_async hashed every transfer above HASH_THRESHOLD and let serve it from its file cache. The cache is meant for weights, but the activations ggml_backend_sched copies between backends took the same path: with a two-node split of Qwen3.8-Flash-Next every prefill ubat",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10984",
-      "project": "llama-cpp",
-      "version": "b10984",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10984",
-      "published_at": "2026-09-15T13:41:51Z",
-      "body_excerpt": "cuda: support row-contiguous SUM_ROWS (#26308) cuda: support row-contiguous SUM_ROWS organize the code and add GGML_OP_MEAN to support row-contiguous tensors using the same shared kernel, and add a test to MEAN permute/slice Keep original comments and add if/else branch Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10983",
-      "project": "llama-cpp",
-      "version": "b10983",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10983",
-      "published_at": "2026-09-15T13:09:46Z",
-      "body_excerpt": "models : move build_arch_graph() after graph() template specialization (#28934) Move build_arch_graph()'s function definitions after the graph and graph template specializations have been explicitly defined. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10982",
-      "project": "llama-cpp",
-      "version": "b10982",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10982",
-      "published_at": "2026-09-15T12:33:00Z",
-      "body_excerpt": "vulkan: support sparse Flash Attention (#28105) vulkan: add sparse Flash Attention support for DSV4/GLM tune implementation add tests avoid nondeterministic atomicAdd add cm2 decode vector support simplify logic and make variable names more consistent add cm2 f16vec4 binding for decode vector Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10981",
-      "project": "llama-cpp",
-      "version": "b10981",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10981",
-      "published_at": "2026-09-15T12:00:14Z",
-      "body_excerpt": "OpenVINO: optimize stateful decode and GPU MoE inference (#28638) exclude GPU/NPU failing POOL_2D case Fix pool case ggml-openvino: fix stateful decode for Gemma-4 per-layer-type head sizes ggml-openvino: fix MSVC narrowing error in permute ggml-openvino: classify sliding-window layers structurally on interleaved-SWA models ggml-openvino: add GGML_OPENVINO_REQUANT_KQUANT to select a 4-bit requant ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10980",
-      "project": "llama-cpp",
-      "version": "b10980",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10980",
-      "published_at": "2026-09-15T11:32:03Z",
-      "body_excerpt": "opencl: add generic ssm_scan (#28881) opencl: add generic ssm_scan opencl: fix whitespace Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10978",
-      "project": "llama-cpp",
-      "version": "b10978",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10978",
-      "published_at": "2026-09-15T10:59:40Z",
-      "body_excerpt": "metal : add FA kernels for HSK=96, HSV=64 (MiniCPM3) (#28599) metal : add FA kernels for HSK=96, HSV=64 (MiniCPM3) MiniCPM3 sets attention.key_length to 96 and does not set attention.value_length, which defaults to n_embd / n_head = 64. Metal had no (96, 64) instantiation, so -fa auto aborted on the missing kernel_flash_attn_ext_vec_f16_dk96_dv64. Instantiate the tile kernel at (96, 64) for every ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10977",
-      "project": "llama-cpp",
-      "version": "b10977",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10977",
-      "published_at": "2026-09-15T10:07:04Z",
-      "body_excerpt": "ci: Bump CUDA Windows x64 builds to 13.4.1 (#28930) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu ",
       "type": "tool"
     }
   ]
