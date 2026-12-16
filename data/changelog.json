@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-16T16:54:32Z",
+  "updated_at": "2026-12-16T23:52:54Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13393",
+      "project": "llama-cpp",
+      "version": "b13393",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13393",
+      "published_at": "2026-12-16T23:43:57Z",
+      "body_excerpt": "vulkan: generated epilogue fusion (#33412) vulkan: generated epilogue fusion (codegen) Elementwise ops that follow a big op (the anchor) are fused into it as an epilogue compiled at runtime with the Vulkan backend's built-in Shaderc. GGML_VULKAN_CODEGEN enables it at build time (default ON), and GGML_VK_DISABLE_CODEGEN disables it at runtime. Where an epilogue applies, it takes precedence over the",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13392",
+      "project": "llama-cpp",
+      "version": "b13392",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13392",
+      "published_at": "2026-12-16T23:22:43Z",
+      "body_excerpt": "vulkan: use the Intel xe_fa prefill kernel for quantized K/V (#34246) vulkan: use the Intel xe_fa prefill kernel for dequantized K/V Quantized K/V prefill already dequantizes K/V into an f16 scratch when neq1 >= 64. Feed that scratch to the xe_fa prefill kernel instead of the generic flash attention path. Applies to every type with a dequant_transpose shader (q8_0, and q4_0 with #30738). tests: mo",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13391",
+      "project": "llama-cpp",
+      "version": "b13391",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13391",
+      "published_at": "2026-12-16T23:05:14Z",
+      "body_excerpt": "vulkan: run IQ1/IQ2 quants through the integer-dot matmul (#34096) vulkan: run IQ1/IQ2 quants through the integer-dot matmul The Vulkan backend builds mul_mmq only for the legacy and K quants plus iq3_s, iq4_nl and iq4_xs, so the IQ1/IQ2 types fall back to the LUT decode with fp16 math and never reach the integer dot path. Add block_a_cache tilings and grid decodes for iq2_s, iq2_xs, iq2_xxs, iq1_",
+      "type": "tool"
+    },
+    {
+      "id": "hf-allenai-SamudrACE2-CM4",
+      "project": "allenai",
+      "version": "SamudrACE2-CM4",
+      "url": "https://huggingface.co/allenai/SamudrACE2-CM4",
+      "published_at": "2026-12-16T19:37:04Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13385",
+      "project": "llama-cpp",
+      "version": "b13385",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13385",
+      "published_at": "2026-12-16T18:50:05Z",
+      "body_excerpt": "server : skip the enc-dec GGUF probe when the model path is empty (#34879) The enc-dec check added in #34034 calls common_get_gguf_info() on params.model.path whenever n_parallel != 1 (the server default is auto). With -hf the model path is still empty at that point, so the probe becomes gguf_init_from_file(\"\") and logs a benign error on every server startup: E gguf_init_from_file: failed to open ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13382",
+      "project": "llama-cpp",
+      "version": "b13382",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13382",
+      "published_at": "2026-12-16T18:01:09Z",
+      "body_excerpt": "qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695) qwen4 : convert the RadixArk DFlash2 source checkpoint Use the Qwen4 tokenizer during draft export and capture the mixed attention inputs expected by the Qwen4-35B-A3B drafter. Document conversion from the published Safetensors checkpoint with the in-tree converter. The capture follows winjw7/llama.cpp@eba0494. Assisted-by: Codex convert : load ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13378",
       "project": "llama-cpp",
@@ -196,7 +250,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 8dbf18c4556567d958ec83500da795b521e92171 Date: 2026-12-16T16:15:43Z Subject: fix(addons): type and log install preview refusals (#13922) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: d6d607e4cb42a5bbfe21706b2be570f0b48d6af3 Date: 2026-12-16T23:14:36Z Subject: fix(llama-cpp): build the glue on HIP and the NInfer kernels below sm_90 This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -380,6 +434,15 @@
       "type": "tool"
     },
     {
+      "id": "ollama-v0.40.23-rc4",
+      "project": "ollama",
+      "version": "v0.40.23-rc4",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+      "published_at": "2026-12-14T20:48:44Z",
+      "body_excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in docs: adding Teams documentation by @anra8571 in docs: adding Audio capability page by @anra8571 in mlxrunner: Qwen MoE routed-expert Metal",
+      "type": "tool"
+    },
+    {
       "id": "hf-nvidia-Qwen4-35B-A3B-NVFP4",
       "project": "nvidia",
       "version": "Qwen4-35B-A3B-NVFP4",
@@ -468,6 +531,24 @@
       "published_at": "2026-12-12T11:04:01Z",
       "body_excerpt": "Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes. Qwen4 GGUF training now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs. Highlights Patch to fix some Qwen4 performance",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_2B_stage2",
+      "project": "allenai",
+      "version": "molmoweb2_2B_stage2",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage2",
+      "published_at": "2026-12-12T00:07:25Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_2B_stage1",
+      "project": "allenai",
+      "version": "molmoweb2_2B_stage1",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B_stage1",
+      "published_at": "2026-12-12T00:06:34Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "hf-allenai-molmoweb2_2B",
@@ -15524,24 +15605,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11029",
       "published_at": "2026-09-18T07:34:36Z",
       "body_excerpt": "vulkan: raise the hoisted row-id limit for mul_mat_id from 256 to 1024 experts (#28501) vulkan: raise the hoisted row-id limit for mul_mat_id to 512 experts The expert-count shader (count_experts.comp) sizes its shared arrays with BLOCK_SIZE, which is 256. Because of that, row-id hoisting is switched off for any model with more than 256 experts, and every mul_mat_id workgroup has to rescan the who",
-      "type": "tool"
-    },
-    {
-      "id": "localai-v4.10.0",
-      "project": "localai",
-      "version": "v4.10.0",
-      "url": "https://github.com/mudler/LocalAI/releases/tag/v4.10.0",
-      "published_at": "2026-09-17T19:46:38Z",
-      "body_excerpt": "🎉 LocalAI 4.10.0 Release! 🚀 LocalAI 4.10.0 is out! Twenty-eight days and 280 pull requests. The work landed on three fronts: operating a fleet, feeding it models from private sources, and fixing the backends you depend on. A fleet operations dashboard replaces the flat node list with cluster-wide health, capacity, running models, and bulk lifecycle actions. A credentials file lets one authenticate",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11028",
-      "project": "llama-cpp",
-      "version": "b11028",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11028",
-      "published_at": "2026-09-17T17:30:53Z",
-      "body_excerpt": "ci : add missing evict-old-files (#29041) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUD",
       "type": "tool"
     }
   ]
