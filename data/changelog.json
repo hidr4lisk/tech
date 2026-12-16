@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-16T05:45:13Z",
+  "updated_at": "2026-12-16T16:54:32Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13378",
+      "project": "llama-cpp",
+      "version": "b13378",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13378",
+      "published_at": "2026-12-16T16:34:33Z",
+      "body_excerpt": "tests: read the disk cache log as UTF-8 and order the files (#34907) open() uses cp1252 on the Windows runner, so test_cache_disk_ram_first fails with a UnicodeDecodeError on the server log. In test-server-component, two files written in a row can have the same mtime, so the oldest one depends on the directory order and the wrong file is evicted. Give the first file an older time. Website: Attesta",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13377",
+      "project": "llama-cpp",
+      "version": "b13377",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13377",
+      "published_at": "2026-12-16T16:19:27Z",
+      "body_excerpt": "server : fix stringop-overflow warning in d1_number_groups (#34908) toks holds exactly one token at this point, so build the group from it instead of copying the vector. GCC 13 and 14 also analyze the multi-element copy path and report a false overflow. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13375",
+      "project": "llama-cpp",
+      "version": "b13375",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13375",
+      "published_at": "2026-12-16T15:30:15Z",
+      "body_excerpt": "vulkan : keep copy sources valid across device transfers (#34489) Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer. Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DI",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13373",
+      "project": "llama-cpp",
+      "version": "b13373",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13373",
+      "published_at": "2026-12-16T13:15:57Z",
+      "body_excerpt": "tests: skip the non-host MoE cache when the device cannot run it (#34829) Experts outside host memory have no fallback without the MoE cache, so the context creation throws when the device rejects MUL_MAT_ID on a view of the cache bank, as Hexagon does. Report the config as SKIP instead. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DIS",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13372",
+      "project": "llama-cpp",
+      "version": "b13372",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13372",
+      "published_at": "2026-12-16T12:39:39Z",
+      "body_excerpt": "server: implement disk cache (#32303) server: implement disk cache server : skip short prompts and limit checkpoints in the disk cache Assisted-by: GPT-6.3 Astra server : validate disk cache files and count skipped saves server : separate disk cache entries by draft context server : evict disk cache entries only after a successful save server : skip disk cache operations if locking fails server : ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13370",
+      "project": "llama-cpp",
+      "version": "b13370",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13370",
+      "published_at": "2026-12-16T12:08:39Z",
+      "body_excerpt": "moe-cache : deduplicate physical expert banks across looped MoE layers (#33130) moe-cache : deduplicate physical expert banks across looped MoE layers Rebase of #33130 onto master after #33256 and #33963. The ggml-backend.cpp split-copy work and the test-backend-sched cases are upstream now, so they are gone from this change. A looped model runs the same physical experts from several logical layer",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13369",
+      "project": "llama-cpp",
+      "version": "b13369",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13369",
+      "published_at": "2026-12-16T11:31:48Z",
+      "body_excerpt": "vulkan: dispatch the fused snake over an element grid (#34678) vulkan: dispatch the fused snake over an element grid The fused snake kernel dispatched {ne0, ne1, 1} with a local size of 256 along x, which binds the channel count to maxComputeWorkGroupCount[1] and the row length to 256 times maxComputeWorkGroupCount[0]. A tensor past either bound hits the assert of ggml_vk_dispatch_pipeline. The sh",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13368",
+      "project": "llama-cpp",
+      "version": "b13368",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13368",
+      "published_at": "2026-12-16T10:53:23Z",
+      "body_excerpt": "llama.cpp : bump version to 1.2.0 (#34894) llama.cpp : bump version to 1.2.0 authors : update Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-v1.2.0",
+      "project": "llama-cpp",
+      "version": "v1.2.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0",
+      "published_at": "2026-12-16T10:52:54Z",
+      "body_excerpt": "Overview llama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during decode. It shares a draft context's compute buffers with its target, adds service mode with a control endpoint and ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13364",
+      "project": "llama-cpp",
+      "version": "b13364",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13364",
+      "published_at": "2026-12-16T10:19:24Z",
+      "body_excerpt": "vulkan : stage K/V in shared memory for scalar flash attention on Honeykrisp (#34428) Apple GPUs on Asahi Linux (Honeykrisp) only offer 8x8x8 cooperative matrices, so flash attention takes the scalar path. With row_split 4 (head size above 64, at least 4 rows) that path is limited by the K/V loads from the buffer. On Honeykrisp, stage K/V in shared memory in that case, and for full 16-row blocks u",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13363",
+      "project": "llama-cpp",
+      "version": "b13363",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13363",
+      "published_at": "2026-12-16T09:58:25Z",
+      "body_excerpt": "metal : support BF16 dst_type for im2col (#34283) Instantiate kernel_im2col/kernel_im2col_ext with bfloat (guarded by GGML_METAL_HAS_BF16) and accept GGML_TYPE_BF16 in supports_op and the pipeline assert. Add a CPU BF16 reference so test-backend-ops can compare, plus BF16 dst test cases covering both kernels. Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX 5090 32GB, DDR5 128GB) Websit",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13362",
+      "project": "llama-cpp",
+      "version": "b13362",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13362",
+      "published_at": "2026-12-16T09:44:04Z",
+      "body_excerpt": "ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) (#34215) ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check, asserts ggml : SSM_CONV result takes the type of sx for every type, GDN test casts q and k before the layouts Website: Attesta",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13361",
+      "project": "llama-cpp",
+      "version": "b13361",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13361",
+      "published_at": "2026-12-16T06:00:33Z",
+      "body_excerpt": "cuda : fuse a BF16 residual into MMVQ/MMVF (#33381) cuda : fuse a BF16 residual into MMVQ/MMVF cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ub",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13360",
       "project": "llama-cpp",
@@ -79,7 +196,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 12c6562e418057ce494478c34abe6540e6e5650a Date: 2026-12-16T02:15:41Z Subject: perf(llama-cpp): widen the MoE token range of few-row MMQ This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 8dbf18c4556567d958ec83500da795b521e92171 Date: 2026-12-16T16:15:43Z Subject: fix(addons): type and log install preview refusals (#13922) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -254,6 +371,15 @@
       "type": "tool"
     },
     {
+      "id": "ollama-v0.40.23-rc2",
+      "project": "ollama",
+      "version": "v0.40.23-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+      "published_at": "2026-12-14T20:48:44Z",
+      "body_excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in docs: adding Teams documentation by @anra8571 in docs: adding Audio capability page by @anra8571 in mlxrunner: Qwen MoE routed-expert Metal",
+      "type": "tool"
+    },
+    {
       "id": "hf-nvidia-Qwen4-35B-A3B-NVFP4",
       "project": "nvidia",
       "version": "Qwen4-35B-A3B-NVFP4",
@@ -342,6 +468,15 @@
       "published_at": "2026-12-12T11:04:01Z",
       "body_excerpt": "Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes. Qwen4 GGUF training now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs. Highlights Patch to fix some Qwen4 performance",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-molmoweb2_2B",
+      "project": "allenai",
+      "version": "molmoweb2_2B",
+      "url": "https://huggingface.co/allenai/molmoweb2_2B",
+      "published_at": "2026-12-12T00:01:43Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "hf-nvidia-EgoHand-v2-EA",
@@ -15407,132 +15542,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11028",
       "published_at": "2026-09-17T17:30:53Z",
       "body_excerpt": "ci : add missing evict-old-files (#29041) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUD",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11027",
-      "project": "llama-cpp",
-      "version": "b11027",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11027",
-      "published_at": "2026-09-17T16:03:09Z",
-      "body_excerpt": "rpc : skip ACCEL devices (#29020) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13) - ",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.810-beta",
-      "project": "unsloth",
-      "version": "v0.1.810-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.810-beta",
-      "published_at": "2026-09-17T14:37:04Z",
-      "body_excerpt": "We're releasing our new updated Docker image along with multi-user accounts, RDNA1+2, FP8/INT8 diffusion support, ARM64 CUDA Windows support and many training, GRPO and inference improvements Highlights: New Docker with NVIDIA & AMD support: Guide Multi user accounts with isolation Settings > Accounts INT8/FP8 Image Diffusion inference - 2x faster ARM64 Windows CUDA support for training, inference",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11026",
-      "project": "llama-cpp",
-      "version": "b11026",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11026",
-      "published_at": "2026-09-17T13:31:47Z",
-      "body_excerpt": "model : skip gate_up_exps if TENSOR_SKIP is set (#29014) required for qwen35moe if MTP tensors are fused but not loaded Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11025",
-      "project": "llama-cpp",
-      "version": "b11025",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11025",
-      "published_at": "2026-09-17T13:02:49Z",
-      "body_excerpt": "model : extend Nemotron MTP support (#29018) first fix removed unnecessary declarations Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11024",
-      "project": "llama-cpp",
-      "version": "b11024",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11024",
-      "published_at": "2026-09-17T12:30:00Z",
-      "body_excerpt": "openvino : Update OpenVINO to 2026.4;fix clangd,MSVC warnings; (#29009) Update to openvino-2026.4 Update OV docs ggml-openvino : fix clangd and MSVC warnings fix int to ptr cast, more internal linkage enforcement, and avoiding duplicate switch case --------- Co-authored-by: Mostafa Faheem Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DI",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11022",
-      "project": "llama-cpp",
-      "version": "b11022",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11022",
-      "published_at": "2026-09-17T11:36:08Z",
-      "body_excerpt": "vulkan: split buffers and debug code into separate files, add shared headers (#28732) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11020",
-      "project": "llama-cpp",
-      "version": "b11020",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11020",
-      "published_at": "2026-09-17T11:07:06Z",
-      "body_excerpt": "chat : add message delimiters to the DeepSeek V3.2/V4 parser (#29008) chat : add message delimiters to the DeepSeek V3.2/V4 parser Assisted-by: Claude Co-authored-by: Sigbjørn Skjæret Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11019",
-      "project": "llama-cpp",
-      "version": "b11019",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11019",
-      "published_at": "2026-09-17T10:35:36Z",
-      "body_excerpt": "gguf : align the data section relative to the GGUF start, not the file (#28993) gguf : align the data section relative to the GGUF start, not the file gguf_init_from_file_ptr reads a GGUF from the current file position, but padded the data section from file offset 0, so a GGUF embedded at an offset that is not a multiple of the alignment loaded without error and returned wrong tensor data. Also ad",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11018",
-      "project": "llama-cpp",
-      "version": "b11018",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11018",
-      "published_at": "2026-09-17T09:58:21Z",
-      "body_excerpt": "sycl : fix the B70 mem allocate error when >19.3GB (#28953) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11017",
-      "project": "llama-cpp",
-      "version": "b11017",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11017",
-      "published_at": "2026-09-17T09:27:56Z",
-      "body_excerpt": "vulkan: skip unneeded MoE work in mul_mm coopmat1 path (#25483) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libra",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11016",
-      "project": "llama-cpp",
-      "version": "b11016",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11016",
-      "published_at": "2026-09-17T08:58:59Z",
-      "body_excerpt": "sycl: ssm_conv: fuse the SiLU epilogue into the ssm_conv kernel (#28929) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 1",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11015",
-      "project": "llama-cpp",
-      "version": "b11015",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11015",
-      "published_at": "2026-09-17T08:29:59Z",
-      "body_excerpt": "opencl: fix various warnings (#28984) opencl: fix warnings opencl: fix warnings for non adreno Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11013",
-      "project": "llama-cpp",
-      "version": "b11013",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11013",
-      "published_at": "2026-09-17T07:50:01Z",
-      "body_excerpt": "vulkan: fix buffer_reference alignment in im2col shaders (#28996) Both im2col.comp and im2col_3d.comp declare D_ptr without an explicit buffer_reference_align, so glslang emits writes through it as Aligned 16. The shaders advance the pointer by D_SIZE, a per-variant define set to 4 for float and 2 for float16_t, so most write addresses are not 16-byte aligned. This triggers VUID-RuntimeSpirv-Physi",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11012",
-      "project": "llama-cpp",
-      "version": "b11012",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11012",
-      "published_at": "2026-09-17T06:27:01Z",
-      "body_excerpt": "vulkan: support qwen4exp hc ops (#28988) vulkan: support qwen4exp hc ops fix stale comment [no-ci] Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
       "type": "tool"
     }
   ]
