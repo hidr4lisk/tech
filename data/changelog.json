@@ -1,6 +1,213 @@
 {
-  "updated_at": "2026-12-15T09:50:29Z",
+  "updated_at": "2026-12-16T05:45:13Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13360",
+      "project": "llama-cpp",
+      "version": "b13360",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13360",
+      "published_at": "2026-12-16T04:34:03Z",
+      "body_excerpt": "sycl : share the ESIMD dequant GEMM k loop as grouped_gemm_core (#32733) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13359",
+      "project": "llama-cpp",
+      "version": "b13359",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13359",
+      "published_at": "2026-12-16T04:04:54Z",
+      "body_excerpt": "sycl: report per-tile memory on multi-tile PVC and refuse buffers that exceed VRAM. \\n\\nAssisted-by: Claude Fable 5.2 (#34435) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) U",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13358",
+      "project": "llama-cpp",
+      "version": "b13358",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13358",
+      "published_at": "2026-12-15T23:19:42Z",
+      "body_excerpt": "mtmd : cast F32 K/V to F16 before attention permutation (#34737) mtmd : cast F32 K/V to F16 before attention permutation Assisted-by: Codex mtmd : always cast before permute and skip cast when already F16 Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13357",
+      "project": "llama-cpp",
+      "version": "b13357",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13357",
+      "published_at": "2026-12-15T23:00:21Z",
+      "body_excerpt": "cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805) Signed-off-by: ynankani Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13356",
+      "project": "llama-cpp",
+      "version": "b13356",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13356",
+      "published_at": "2026-12-15T22:43:51Z",
+      "body_excerpt": "ci : split SpacemiT cross-build workflow and enable PR triggers (#34763) ci : split SpacemiT cross-build workflow and enable PR triggers Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does not enable GGML_CPU_RISCV64_SPACEMIT. Assisted",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13355",
+      "project": "llama-cpp",
+      "version": "b13355",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13355",
+      "published_at": "2026-12-15T22:25:14Z",
+      "body_excerpt": "ggml-cpu : support quantized and asymmetric KV in tiled flash attention (#33664) Assisted-by: Antigravity (Gemini) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13350",
+      "project": "llama-cpp",
+      "version": "b13350",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13350",
+      "published_at": "2026-12-15T21:54:37Z",
+      "body_excerpt": "rpc : erase the cached graphs on the server when a buffer is freed (#34669) rpc : erase the cached graphs on the server when a buffer is freed Since #34054 the client forgets its graph uids on FREE_BUFFER, but the server only set the graph pointers of its cached entries to nullptr and kept the entries. The server cache then reached GRAPH_CACHE_MAX (1024) long before the client cache, evicted every",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13346",
+      "project": "llama-cpp",
+      "version": "b13346",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13346",
+      "published_at": "2026-12-15T21:40:57Z",
+      "body_excerpt": "ggml-et : support arbitrary element counts in unary_f32 and drop % 16 restriction (#34571) Wrap all 13 vectorized helpers in unary_f32.c with ET_UNARY_VEC so full 8-float chunks run with m0 = 0xFF and any 1..7-float tail runs under a lane mask m0 = (1ul Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "localai-dev-master",
+      "project": "localai",
+      "version": "dev-master",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
+      "published_at": "2026-12-15T21:35:57Z",
+      "body_excerpt": "Commit: 12c6562e418057ce494478c34abe6540e6e5650a Date: 2026-12-16T02:15:41Z Subject: perf(llama-cpp): widen the MoE token range of few-row MMQ This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13345",
+      "project": "llama-cpp",
+      "version": "b13345",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13345",
+      "published_at": "2026-12-15T21:17:42Z",
+      "body_excerpt": "vulkan: add native fp8 matmul support (#33830) vulkan: add native fp8 cm1 matmul, with quantization pipeline and activation scale support support unaligned loads support MUL_MAT_ID add support for batched and broadcasted dense inputs, strided operands, arbitrary K tails, small token batches, oversized weights, shape-specific tiling, dense split-K, and Stream-K. code improvements add activation sca",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13344",
+      "project": "llama-cpp",
+      "version": "b13344",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13344",
+      "published_at": "2026-12-15T20:50:23Z",
+      "body_excerpt": "cuda : widen MoE MMQ tiles on Blackwell (#34769) Co-authored-by: Xuan Son Nguyen Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13343",
+      "project": "llama-cpp",
+      "version": "b13343",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13343",
+      "published_at": "2026-12-15T20:36:20Z",
+      "body_excerpt": "tests : check pre-tokenizer splits against HF tokenizers (#34636) tests : check pre-tokenizer splits against HF tokenizers tests : use logging, exclude texts.txt from editorconfig Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13342",
+      "project": "llama-cpp",
+      "version": "b13342",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13342",
+      "published_at": "2026-12-15T20:18:36Z",
+      "body_excerpt": "webgpu : fix ROPE src binding aliasing and BF16 src0 overflow in MUL_MAT_ID (#34265) add shmem f32 for mul-mat-id bf16 src0 address the src0 and src2 binding for rope shader Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13341",
+      "project": "llama-cpp",
+      "version": "b13341",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13341",
+      "published_at": "2026-12-15T19:58:54Z",
+      "body_excerpt": "gguf : always write all tensor dimensions (#31845) gguf : retain zero-sized dimensions while trimming trailing ones gguf: always write all tensor dimensions Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13340",
+      "project": "llama-cpp",
+      "version": "b13340",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13340",
+      "published_at": "2026-12-15T19:41:56Z",
+      "body_excerpt": "cuda : faster BF16 RMS_NORM for rows of 2049-4096 values (#33137) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librari",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13338",
+      "project": "llama-cpp",
+      "version": "b13338",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13338",
+      "published_at": "2026-12-15T19:24:58Z",
+      "body_excerpt": "llama : share the compute buffers of a draft context with its target (#34202) ggml : let backend schedulers share their compute buffers ggml_backend_sched_share_buffers() allocates the graphs of a scheduler in the compute buffers of another one. Each scheduler keeps its own graph splits and allocation plan, only the backend buffers are shared. They grow in place to fit the largest graph of the sch",
+      "type": "tool"
+    },
+    {
+      "id": "hf-EleutherAI-em-rerun-qwen2.5-3b-career-seed0",
+      "project": "EleutherAI",
+      "version": "em-rerun-qwen2.5-3b-career-seed0",
+      "url": "https://huggingface.co/EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
+      "published_at": "2026-12-15T16:44:54Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13335",
+      "project": "llama-cpp",
+      "version": "b13335",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13335",
+      "published_at": "2026-12-15T15:10:16Z",
+      "body_excerpt": "metal : fix the FA kv_rows gather for head sizes that are not multiples of 16 (#34789) The kv_rows gather kernel copied each K/V row in chunks of 4 x T4 over the flat (head, dim) space. A chunk that spanned a head boundary copied only the elements of the first head and the next chunk started past the boundary, so the leading elements of every head but the last were left uninitialized in the gather",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13334",
+      "project": "llama-cpp",
+      "version": "b13334",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13334",
+      "published_at": "2026-12-15T14:51:36Z",
+      "body_excerpt": "spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones (#34340) spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones spec : keep the sampled DSpark readback as on master --------- Co-authored-by: praneshgo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13333",
+      "project": "llama-cpp",
+      "version": "b13333",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13333",
+      "published_at": "2026-12-15T14:31:53Z",
+      "body_excerpt": "sycl : fix sigmoid, hardsigmoid, silu, hardswish in test-backend-ops (#34459) Eliminate excessive casting of types, and repeated rounding for sigmoid, hardsigmoid. Unify sigmoid, hardsigmoid, silu, and hardswish, consistent usage of rather than C-style casting Simplify expressions by using rather than nested fmin / fmax functions Improve numerical stability by splitting sigmoid and silu into two e",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13332",
+      "project": "llama-cpp",
+      "version": "b13332",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13332",
+      "published_at": "2026-12-15T14:15:34Z",
+      "body_excerpt": "cuda : fuse a BF16 rope with its F32 cast, BF16 input for rms_norm_mul_rope (#33356) cuda : fuse a BF16 rope with its F32 cast, BF16 input for rms_norm_mul_rope tests : cover freq factors in the fused rms_norm_mul_rope Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubunt",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.935-beta",
+      "project": "unsloth",
+      "version": "v0.1.935-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta",
+      "published_at": "2026-12-15T12:08:34Z",
+      "body_excerpt": "Unsloth now supports DeepSeek-V4.1-Flash-1214 fast inference with automatic MoE + engram offloading. We also have a redesigned composer menu with search, custom ordering, and in-chat image generation. Also new: Assistants, multi-model group chats, Ideogram 4.6 dev, QAT distillation, DSpark drafters, and faster FLUX.3 Klein and MiniMax-H3. Highlights DeepSeek-V4.1-Flash-1214: Run locally from 64 GB",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13331",
+      "project": "llama-cpp",
+      "version": "b13331",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13331",
+      "published_at": "2026-12-15T11:34:32Z",
+      "body_excerpt": "rpc : add a single-op SUPPORTS_OP command (#34414) rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the server only needs the op and its srcs. Rename the graph-based command to SUPPORTS_OP_BATCH; it is still used to prefetch the a",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13304",
       "project": "llama-cpp",
@@ -45,6 +252,15 @@
       "published_at": "2026-12-14T20:48:44Z",
       "body_excerpt": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in docs: adding Teams documentation by @anra8571 in docs: adding Audio capability page by @anra8571 in mlxrunner: Qwen MoE routed-expert Metal",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Qwen4-35B-A3B-NVFP4",
+      "project": "nvidia",
+      "version": "Qwen4-35B-A3B-NVFP4",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+      "published_at": "2026-12-14T20:00:33Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13269",
@@ -133,6 +349,15 @@
       "version": "EgoHand-v2-EA",
       "url": "https://huggingface.co/nvidia/EgoHand-v2-EA",
       "published_at": "2026-12-11T20:41:39Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-Amazon-FMR-Ergo-NVFP4",
+      "project": "nvidia",
+      "version": "Amazon-FMR-Ergo-NVFP4",
+      "url": "https://huggingface.co/nvidia/Amazon-FMR-Ergo-NVFP4",
+      "published_at": "2026-12-11T19:48:16Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -4967,15 +5192,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12407",
       "published_at": "2026-11-15T10:04:42Z",
       "body_excerpt": "model : metal : workaround fusion for LFM3 (#32296) lfm3 : put the normed tensor first in residual adds to enable norm fusion Assisted-by: Claude Opus 5.5 tests : update Metal fusion baseline for lfm3 Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (",
-      "type": "tool"
-    },
-    {
-      "id": "localai-dev-master",
-      "project": "localai",
-      "version": "dev-master",
-      "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
-      "published_at": "2026-11-15T09:42:50Z",
-      "body_excerpt": "Commit: 15c58474f25a24cf8bc32153b0b1236b4b082ea5 Date: 2026-11-26T06:39:45Z Subject: fix(transcription): close temporary audio uploads (#13445) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15317,141 +15533,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11012",
       "published_at": "2026-09-17T06:27:01Z",
       "body_excerpt": "vulkan: support qwen4exp hc ops (#28988) vulkan: support qwen4exp hc ops fix stale comment [no-ci] Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11011",
-      "project": "llama-cpp",
-      "version": "b11011",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11011",
-      "published_at": "2026-09-17T02:48:11Z",
-      "body_excerpt": "[SYCL] Fix function signature for (#28981) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "hf-microsoft-FrogNano-4B-2609",
-      "project": "microsoft",
-      "version": "FrogNano-4B-2609",
-      "url": "https://huggingface.co/microsoft/FrogNano-4B-2609",
-      "published_at": "2026-09-17T00:13:57Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11010",
-      "project": "llama-cpp",
-      "version": "b11010",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11010",
-      "published_at": "2026-09-17T00:01:04Z",
-      "body_excerpt": "vulkan: work around NV bug with argsort_large.comp (#28975) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries",
-      "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-DeepSeek-V4.1-Flash-NVFP4",
-      "project": "nvidia",
-      "version": "DeepSeek-V4.1-Flash-NVFP4",
-      "url": "https://huggingface.co/nvidia/DeepSeek-V4.1-Flash-NVFP4",
-      "published_at": "2026-09-16T20:37:42Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11009",
-      "project": "llama-cpp",
-      "version": "b11009",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11009",
-      "published_at": "2026-09-16T19:37:19Z",
-      "body_excerpt": "TP: fix split state and granularity for fused QKV gemma4, qwen35 (#28965) model: calculate split states for attn_qkv from n_head n_embd_head_k required for gemma4 with --fuse-qkv, where n_embd is 5376 but Q is 8192. model: handle fused full attention layers for qwen35/qwen35moe model: add TODO: [TAG_SPLIT_QGATE_QWEN] Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11007",
-      "project": "llama-cpp",
-      "version": "b11007",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11007",
-      "published_at": "2026-09-16T17:45:31Z",
-      "body_excerpt": "Enable CUDA graph for MTP draft (#28549) Improve CUDA graph usage for MTP Rename field Address review feedback Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11006",
-      "project": "llama-cpp",
-      "version": "b11006",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11006",
-      "published_at": "2026-09-16T17:20:22Z",
-      "body_excerpt": "hexagon: Support for K-Quants Q4_K and Q6_K (#28994) implement q6k/q4k kernels Squashed from: feat: implement q6k kernel hex-q6k: improve unpack accuracy hex-q4_k: add support for Q4_K kernels Co-authored-by: Max Krasnyansky Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11005",
-      "project": "llama-cpp",
-      "version": "b11005",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11005",
-      "published_at": "2026-09-16T16:49:27Z",
-      "body_excerpt": "hexagon: accept the zeroed rope probe in supports_op (#28995) llama probes weight placement with a rope where all params are 0, so rejecting n_dims == 0 or freq_base == 0 puts rope_freqs on the CPU. That splits the decode graph at every full-attention layer (gemma-4-E2B: 5 splits instead of 2). Assisted-by: Claude Opus 5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sil",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11003",
-      "project": "llama-cpp",
-      "version": "b11003",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11003",
-      "published_at": "2026-09-16T15:27:36Z",
-      "body_excerpt": "model : add support for HrmTextForCausalLM (DFM Mimir 1B) (#27625) model : add support for HrmTextForCausalLM (DFM Mimir 1B) HRM-Text runs two transformer stacks (low, high) in an alternating cycle over the same token stream. The low-cycle state z_l starts from a learned [n_embd] tensor and is broadcast over positions. conversion: new writer for the fused gqkv projection (order gate,q,k,v) remappe",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11002",
-      "project": "llama-cpp",
-      "version": "b11002",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11002",
-      "published_at": "2026-09-16T14:38:34Z",
-      "body_excerpt": "CUDA/HIP: improve access patterns in im2col (#28013) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11001",
-      "project": "llama-cpp",
-      "version": "b11001",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11001",
-      "published_at": "2026-09-16T14:01:29Z",
-      "body_excerpt": "spacemit : fix wrong transpose function for int16 data (#25161) The branch in calls instead of . This is a copy-paste bug from the branch above it. The s32 function uses 32-bit segment load/stores () on 16-bit data, reading 2x bytes per element and producing completely wrong transposition results -- 14 out of 16 positions are corrupted for a 4x4 int16 matrix. The correct function already exists (l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11000",
-      "project": "llama-cpp",
-      "version": "b11000",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11000",
-      "published_at": "2026-09-16T13:07:27Z",
-      "body_excerpt": "rpc : invalidate cached compute graph when a referenced buffer is freed (#24292) The server caches the most recent compute graph per device so that GRAPH_RECOMPUTE can re-execute it without resending tensor data. The cached graph nodes hold direct pointers to backend buffers that were live at graph_compute() time. If any of those buffers is later released via FREE_BUFFER, the next GRAPH_RECOMPUTE ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10999",
-      "project": "llama-cpp",
-      "version": "b10999",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10999",
-      "published_at": "2026-09-16T12:31:41Z",
-      "body_excerpt": "Change max context length for auto-fitting with unified KV (#28849) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b10998",
-      "project": "llama-cpp",
-      "version": "b10998",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b10998",
-      "published_at": "2026-09-16T11:47:10Z",
-      "body_excerpt": "qwen4exp: add hc ops (#28901) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13) - CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-Windows-ARM64",
-      "project": "unsloth",
-      "version": "Windows-ARM64",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/Windows-ARM64",
-      "published_at": "2026-09-16T11:26:07Z",
-      "body_excerpt": "",
       "type": "tool"
     }
   ]
