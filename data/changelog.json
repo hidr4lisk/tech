@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-17T05:17:56Z",
+  "updated_at": "2026-12-17T12:41:24Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13415",
+      "project": "llama-cpp",
+      "version": "b13415",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
+      "published_at": "2026-12-17T12:11:59Z",
+      "body_excerpt": "quantize : improve the automatic type allocation with degrade-one delta-KL (#33794) Automatically determine if bias error is significant Reduce compute time by parallelising tensor processing - courtesy of Add quant types Add --keep-bpw-state option Refactor signal handlers Update quant types Minor refactoring Add tensor type and depth heuristics Add option to override bpw state file name Minor re",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13414",
+      "project": "llama-cpp",
+      "version": "b13414",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13414",
+      "published_at": "2026-12-17T11:39:07Z",
+      "body_excerpt": "vulkan: compile shaderc with optimizations even in a debug build to avoid CI slowdown (#34988) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13413",
+      "project": "llama-cpp",
+      "version": "b13413",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13413",
+      "published_at": "2026-12-17T09:27:26Z",
+      "body_excerpt": "metal : touching memory ranges do not intersect (#34985) The concurrency check compares half-open p0, p1) ranges but used mr.p1 >= cmp.p0, so a range that ends exactly where another begins counted as overlapping and the node got a barrier it does not need. Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: [macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISAB",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13412",
+      "project": "llama-cpp",
+      "version": "b13412",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13412",
+      "published_at": "2026-12-17T08:26:09Z",
+      "body_excerpt": "Enable Gate/Up/Swiglu fusion (#34973) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13411",
+      "project": "llama-cpp",
+      "version": "b13411",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13411",
+      "published_at": "2026-12-17T08:04:13Z",
+      "body_excerpt": "ggml-alloc : don't insert zero-size blocks into the free list (#34898) Co-authored-by: praneshgo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13410",
+      "project": "llama-cpp",
+      "version": "b13410",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13410",
+      "published_at": "2026-12-17T07:43:54Z",
+      "body_excerpt": "ggml-cpu : ignore skipped nodes in ggml_graph_plan (#34957) Nodes without GGML_TENSOR_FLAG_COMPUTE are not computed, so they should not raise the thread count or the work size. Since #34579 the unselected mixed-embedding branch (DUP, SET_ROWS) stays in the CPU split with the token GET_ROWS, so every decode token woke the whole threadpool. Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/i",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13409",
+      "project": "llama-cpp",
+      "version": "b13409",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13409",
+      "published_at": "2026-12-17T05:23:33Z",
+      "body_excerpt": "sycl: bring scalar transpose to SYCL (#34236) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13408",
       "project": "llama-cpp",
@@ -236,6 +299,33 @@
       "type": "tool"
     },
     {
+      "id": "hf-google-gmr-v4",
+      "project": "google",
+      "version": "gmr-v4",
+      "url": "https://huggingface.co/google/gmr-v4",
+      "published_at": "2026-12-16T11:04:45Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-google-glr-v4",
+      "project": "google",
+      "version": "glr-v4",
+      "url": "https://huggingface.co/google/glr-v4",
+      "published_at": "2026-12-16T11:03:05Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-google-gnm-expression-mapper-v4",
+      "project": "google",
+      "version": "gnm-expression-mapper-v4",
+      "url": "https://huggingface.co/google/gnm-expression-mapper-v4",
+      "published_at": "2026-12-16T11:01:30Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b13368",
       "project": "llama-cpp",
       "version": "b13368",
@@ -367,7 +457,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: a0a46d5b745b0f57be506b511d4e0d4a5482a80a Date: 2026-12-17T01:31:17Z Subject: perf(llama-cpp): turn the int8, glue and NInfer GDN switches on for the RTX 5090 This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 5c5f992959e3225390c6fb6260b48f8b00e93f14 Date: 2026-12-17T09:42:35Z Subject: fix(chats): show a running tool call after a page reload This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -439,6 +529,15 @@
       "version": "em-rerun-qwen2.5-3b-career-seed0",
       "url": "https://huggingface.co/EleutherAI/em-rerun-qwen2.5-3b-career-seed0",
       "published_at": "2026-12-15T16:44:54Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-google-gnm-v4",
+      "project": "google",
+      "version": "gnm-v4",
+      "url": "https://huggingface.co/google/gnm-v4",
+      "published_at": "2026-12-15T15:45:16Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -1062,6 +1161,15 @@
       "published_at": "2026-12-09T00:56:00Z",
       "body_excerpt": "server: notify download progress for router clients (#33835) server: notify download progress for router clients In router mode, a model instance that downloads files while loading (e.g. a draft-mtp model) reported no progress, so from the outside it looks like nothing happens. Relay the download progress and result to the router so clients can display it via /models/sse. Assisted-by: Qwen 4 35b n",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-DenseReward",
+      "project": "nvidia",
+      "version": "DenseReward",
+      "url": "https://huggingface.co/nvidia/DenseReward",
+      "published_at": "2026-12-08T21:25:41Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13083",
@@ -15668,69 +15776,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11039",
       "published_at": "2026-09-18T14:10:21Z",
       "body_excerpt": "Model-Saver: Write the SWA pattern, 15 more architectures roundtrip (#29042) llama: read the SWA pattern as a period or a per-layer array Add llama_model_base::load_swa_pattern(), which reads sliding_window_pattern either as one flag per layer or as a period expanded by set_swa_pattern(), and use it in every loader that reads the key as a period. These loaders silently ignored an array and applied",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11037",
-      "project": "llama-cpp",
-      "version": "b11037",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11037",
-      "published_at": "2026-09-18T12:13:25Z",
-      "body_excerpt": "ggml-webgpu: fix supports_op condition for GET_ROWS (#28978) fix get_rows vec4 handling Add src strides checking to vec4_aligned of get_rows and the new test case. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11036",
-      "project": "llama-cpp",
-      "version": "b11036",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11036",
-      "published_at": "2026-09-18T11:32:57Z",
-      "body_excerpt": "ggml : handle graph buffer reservation failure (#26070) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11035",
-      "project": "llama-cpp",
-      "version": "b11035",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11035",
-      "published_at": "2026-09-18T11:04:14Z",
-      "body_excerpt": "vulkan: add IQ3_S MMQ matmul kernels (#28822) vulkan: add IQ3_S MMQ matmul kernels Make block_a_to_shmem do 2-byte loads (110 bytes is divisible by 2) Align the check, IQ3_S is also using K tile size Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11034",
-      "project": "llama-cpp",
-      "version": "b11034",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11034",
-      "published_at": "2026-09-18T10:37:22Z",
-      "body_excerpt": "vocab : add ufakzeka pre-tokenizer (#29033) vocab : add ufakzeka pre-tokenizer vocab : move ufakzeka to the models list and regenerate the hash mapping Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (V",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11033",
-      "project": "llama-cpp",
-      "version": "b11033",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11033",
-      "published_at": "2026-09-18T09:55:12Z",
-      "body_excerpt": "cmake : fix build when GGML_CPU=OFF and GGML_CUDA=ON (#29026) fix: build fails when GGML_CPU=OFF and GGML_CUDA=ON fix: eol in examples/convert-llama2c-to-ggml/CMakeLists.txt file Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11030",
-      "project": "llama-cpp",
-      "version": "b11030",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11030",
-      "published_at": "2026-09-18T08:13:40Z",
-      "body_excerpt": "ci : bump android-actions/setup-android to 4.0.4 (#29065) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11029",
-      "project": "llama-cpp",
-      "version": "b11029",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11029",
-      "published_at": "2026-09-18T07:34:36Z",
-      "body_excerpt": "vulkan: raise the hoisted row-id limit for mul_mat_id from 256 to 1024 experts (#28501) vulkan: raise the hoisted row-id limit for mul_mat_id to 512 experts The expert-count shader (count_experts.comp) sizes its shared arrays with BLOCK_SIZE, which is 256. Because of that, row-id hoisting is switched off for any model with more than 256 experts, and every mul_mat_id workgroup has to rescan the who",
       "type": "tool"
     }
   ]
