@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-17T12:41:24Z",
+  "updated_at": "2026-12-17T21:54:39Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13435",
+      "project": "llama-cpp",
+      "version": "b13435",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+      "published_at": "2026-12-17T19:03:14Z",
+      "body_excerpt": "common : add --moe-cache-fit to pick the MoE cache arguments (#34318) common : add --moe-cache-fit to pick the MoE cache arguments common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size it reads the m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13433",
+      "project": "llama-cpp",
+      "version": "b13433",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13433",
+      "published_at": "2026-12-17T18:46:39Z",
+      "body_excerpt": "models: add Aion Instruct support (#34205) Aion Instruct model conversion. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct model runtime. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f Aion Instruct architecture coverage tests. Assisted-by: MAI Code 2 Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f tests : add aion to",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13432",
+      "project": "llama-cpp",
+      "version": "b13432",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13432",
+      "published_at": "2026-12-17T18:27:43Z",
+      "body_excerpt": "cuda, ggml : fix compiler warnings (#34896) cuda : fix unused variable warnings fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage loading path, so declare it there instead of at function scope mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the BF16 path norm.cu: mark mul4 as maybe_unused, matching mulc/addc Assisted-by: dsh:llama.cpp/ggml-org/Qwen4-35B-A3B-GGUF (RTX",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13418",
+      "project": "llama-cpp",
+      "version": "b13418",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+      "published_at": "2026-12-17T14:19:32Z",
+      "body_excerpt": "CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751) hip : avoid RDNA3 MMQ spills in the J=32 kernel hip : use a constexpr unroll count for the J=32 MMQ loop Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13417",
+      "project": "llama-cpp",
+      "version": "b13417",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13417",
+      "published_at": "2026-12-17T12:52:12Z",
+      "body_excerpt": "cuda : support noncontiguous inputs for argmax and cross entropy loss (#34591) cuda : support noncontiguous inputs for argmax and cross entropy loss Assisted-by: Gemini 4 Hydrogen support non-contiguous inputs for CPU backend fix webgpu _supports_op Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.936-beta",
+      "project": "unsloth",
+      "version": "v0.1.936-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.936-beta",
+      "published_at": "2026-12-17T12:46:13Z",
+      "body_excerpt": "Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram. You can also @mention skills in chat and choose from 11 Christmas and Winter themes. Highlights Connect 26 apps and choose which tools your models can use Christmas and Winter themes with snow, lights and frost @Mention skills and features directly in chat 30% faster Qwen4 prompt processing on 32K",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13415",
       "project": "llama-cpp",
@@ -263,6 +317,24 @@
       "type": "tool"
     },
     {
+      "id": "hf-mistralai-NemoChonk-Nano-95B-A7B-Preview",
+      "project": "mistralai",
+      "version": "NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "published_at": "2026-12-16T13:29:19Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-mistralai-NemoChonk-Flash-422B-A24B-Preview",
+      "project": "mistralai",
+      "version": "NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "published_at": "2026-12-16T13:27:53Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b13373",
       "project": "llama-cpp",
       "version": "b13373",
@@ -457,7 +529,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 5c5f992959e3225390c6fb6260b48f8b00e93f14 Date: 2026-12-17T09:42:35Z Subject: fix(chats): show a running tool call after a page reload This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 72122a416fdb8314955ac271a82e92314d98892e Date: 2026-12-17T18:36:47Z Subject: test(chats): make one pass before a restart in the handover spec This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -684,6 +756,15 @@
       "published_at": "2026-12-14T18:29:05Z",
       "body_excerpt": "CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625) The implicit GEMM path of CONV_2D ran only on devices with MMA, on MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell, Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on real shapes. Take the SIMT tiling there too, with the same reduction threshold as AMD. Website: Attestations: macOS/iOS: macOS",
       "type": "tool"
+    },
+    {
+      "id": "hf-ibm-granite-granite-switch-4.2-preview",
+      "project": "ibm-granite",
+      "version": "granite-switch-4.2-preview",
+      "url": "https://huggingface.co/ibm-granite/granite-switch-4.2-preview",
+      "published_at": "2026-12-14T17:45:28Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13267",
@@ -4275,6 +4356,15 @@
       "published_at": "2026-11-20T23:53:26Z",
       "body_excerpt": "Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM. This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message. Highlights Inkling 2 Mini - less memory usage and faster. New 26B (5.4 active) 1M context - Guide MiniMax-H3-",
       "type": "tool"
+    },
+    {
+      "id": "hf-google-embeddinggemma-biomed",
+      "project": "google",
+      "version": "embeddinggemma-biomed",
+      "url": "https://huggingface.co/google/embeddinggemma-biomed",
+      "published_at": "2026-11-20T23:42:26Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b12600",
@@ -15722,60 +15812,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11045",
       "published_at": "2026-09-18T22:30:38Z",
       "body_excerpt": "hexagon: add ROLL op support (#29105) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11044",
-      "project": "llama-cpp",
-      "version": "b11044",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11044",
-      "published_at": "2026-09-18T21:52:43Z",
-      "body_excerpt": "hexagon: im2col update (#29103) ggml-hexagon: accept 1D and padded IM2COL ops ggml-hexagon: make pure-DDR IM2COL kernel is_2D-aware ggml-hexagon: extend IM2COL DMA patch-embed fast path to 1D ggml-hexagon: add blocked-staging general IM2COL DMA kernel Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramewo",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11043",
-      "project": "llama-cpp",
-      "version": "b11043",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11043",
-      "published_at": "2026-09-18T20:47:54Z",
-      "body_excerpt": "hexagon: HMX flash-attention head_dim padding (support DK=DV=72) (#26539) Allow HMX flash-attention to run with head_dim not a multiple of 64 (e.g. SigLIP head_dim=72), by operating on DK/DV rounded up to 64 with zero-filled tail lanes. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11042",
-      "project": "llama-cpp",
-      "version": "b11042",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11042",
-      "published_at": "2026-09-18T18:19:50Z",
-      "body_excerpt": "opencl: add bin kernel (#28678) opencl: add A8 Q6_K non-MoE binary kernel opencl: fix layout compatibility Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.811-beta",
-      "project": "unsloth",
-      "version": "v0.1.811-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.811-beta",
-      "published_at": "2026-09-18T16:11:15Z",
-      "body_excerpt": "We're releasing our new updated Docker image along with multi-user accounts, RDNA1+2, FP8/INT8 diffusion support, ARM64 CUDA Windows support and many training, GRPO and inference improvements. Also a Qwen3.8-Flash-Next 2x faster MTP hotfix. Highlights: Qwen3.8-Flash-Next MTP hotfix (2x faster) from v0.1.810-beta New Docker with NVIDIA & AMD support: Guide Multi user accounts with isolation Setting",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11040",
-      "project": "llama-cpp",
-      "version": "b11040",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11040",
-      "published_at": "2026-09-18T15:01:59Z",
-      "body_excerpt": "ggml : check for allocation failures to prevent crashes (#28149) ggml : check for allocation failures to prevent crashes wording Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11039",
-      "project": "llama-cpp",
-      "version": "b11039",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11039",
-      "published_at": "2026-09-18T14:10:21Z",
-      "body_excerpt": "Model-Saver: Write the SWA pattern, 15 more architectures roundtrip (#29042) llama: read the SWA pattern as a period or a per-layer array Add llama_model_base::load_swa_pattern(), which reads sliding_window_pattern either as one flag per layer or as a period expanded by set_swa_pattern(), and use it in every loader that reads the key as a period. These loaders silently ignored an array and applied",
       "type": "tool"
     }
   ]
