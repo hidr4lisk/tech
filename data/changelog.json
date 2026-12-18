@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-17T21:54:39Z",
+  "updated_at": "2026-12-18T04:44:51Z",
   "releases": [
+    {
+      "id": "ollama-v0.40.24-rc2",
+      "project": "ollama",
+      "version": "v0.40.24-rc2",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "published_at": "2026-12-17T22:05:01Z",
+      "body_excerpt": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 now sets up Pi through the O",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13435",
       "project": "llama-cpp",
@@ -529,7 +538,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 72122a416fdb8314955ac271a82e92314d98892e Date: 2026-12-17T18:36:47Z Subject: test(chats): make one pass before a restart in the handover spec This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 3a162f8dbcdb4a803a142a9c6d53e3192b73e439 Date: 2026-12-18T03:05:21Z Subject: fix(addons): do not call a busy add-on an invalid request This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15767,51 +15776,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11047",
       "published_at": "2026-09-19T07:24:38Z",
       "body_excerpt": "cuda : fix CUB argsort corruption caused by in-place keys (#28389) argsort_f32_i32_cuda_cub called the one-shot DeviceRadixSort::SortPairs API with d_keys_in == d_keys_out (temp_keys, temp_keys). CUB's internal double-buffer ping-pong requires distinct key buffers: with aliased buffers the sort partially overwrites its own input mid-pass and emits a corrupted permutation, surfacing as intermittent",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.3-rc1",
-      "project": "ollama",
-      "version": "v0.34.3-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.3-rc1",
-      "published_at": "2026-09-19T00:02:57Z",
-      "body_excerpt": "What's Changed now advertises each model's thinking controls and default: Nemotron H vision models are now supported on Apple Silicon with MLX Ollama's macOS app will now no longer reopen windows you've closed when activating it Fix for model pulls from HuggingFace Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.34.3",
-      "project": "ollama",
-      "version": "v0.34.3",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.3",
-      "published_at": "2026-09-19T00:02:57Z",
-      "body_excerpt": "What's Changed now advertises each model's thinking controls and default: Available in the CLI with: Available in the API with: Also available on ollama.com directly for cloud models. Nemotron H vision models are now supported on Apple Silicon with MLX Ollama's macOS app will now no longer reopen windows you've closed when activating it Fix for model pulls from HuggingFace Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11046",
-      "project": "llama-cpp",
-      "version": "b11046",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11046",
-      "published_at": "2026-09-18T23:56:03Z",
-      "body_excerpt": "opencl: add support for bin kernel (#29046) opencl: add opencl: guarded prefill fa Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13",
-      "type": "tool"
-    },
-    {
-      "id": "sglang-v0.5.20",
-      "project": "sglang",
-      "version": "v0.5.20",
-      "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.20",
-      "published_at": "2026-09-18T22:41:33Z",
-      "body_excerpt": "Highlights 713 PRs from 237 contributors. New models in this release (see the cookbook for all supported models): | Model | Type | PRs | Cookbook | |---|---|---|---| | GLM-5.3-Flash | Autoregressive | #36507, #38621 | link | | Hy4-Preview | Autoregressive | #36805 | link | | Qwen3.8-Flash-Next | Autoregressive | #37500 | link | | K2 Horizon | Autoregressive | #37654, #38033 | link | | Nanbeige4.2 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11045",
-      "project": "llama-cpp",
-      "version": "b11045",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11045",
-      "published_at": "2026-09-18T22:30:38Z",
-      "body_excerpt": "hexagon: add ROLL op support (#29105) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13",
       "type": "tool"
     }
   ]
