@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-18T04:44:51Z",
+  "updated_at": "2026-12-18T12:18:09Z",
   "releases": [
     {
       "id": "ollama-v0.40.24-rc2",
       "project": "ollama",
       "version": "v0.40.24-rc2",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+      "published_at": "2026-12-17T22:05:01Z",
+      "body_excerpt": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 now sets up Pi through the O",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.24",
+      "project": "ollama",
+      "version": "v0.40.24",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
       "published_at": "2026-12-17T22:05:01Z",
       "body_excerpt": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 now sets up Pi through the O",
       "type": "tool"
@@ -538,7 +547,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 3a162f8dbcdb4a803a142a9c6d53e3192b73e439 Date: 2026-12-18T03:05:21Z Subject: fix(addons): do not call a busy add-on an invalid request This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 32de10e4c907eaf59a0055b5d415334e1a7001b1 Date: 2026-12-18T09:34:50Z Subject: perf(llama-cpp): draft a fixed 2 tokens for MTP from two streams This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15740,42 +15749,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11052",
       "published_at": "2026-09-19T12:33:02Z",
       "body_excerpt": "json-schema : accept escaped hyphen in regex patterns (#29127) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 librar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11050",
-      "project": "llama-cpp",
-      "version": "b11050",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11050",
-      "published_at": "2026-09-19T10:07:14Z",
-      "body_excerpt": "metal : fix FA support checks (#29122) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 1",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11049",
-      "project": "llama-cpp",
-      "version": "b11049",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11049",
-      "published_at": "2026-09-19T09:38:18Z",
-      "body_excerpt": "test-llama-archs : generate dummy test vocab (#29084) Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 lib",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11048",
-      "project": "llama-cpp",
-      "version": "b11048",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11048",
-      "published_at": "2026-09-19T09:07:46Z",
-      "body_excerpt": "metal : support qwen4exp hc ops (#29000) Add support for the new DSV4 HC op variants used by qwen4exp: hc_pre with per-element sigmoid gate (gated variant) hc_post with identity mixing (comb == nullptr) Assisted-by: pi:llama.cpp/Qwen3.8-27B Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11047",
-      "project": "llama-cpp",
-      "version": "b11047",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11047",
-      "published_at": "2026-09-19T07:24:38Z",
-      "body_excerpt": "cuda : fix CUB argsort corruption caused by in-place keys (#28389) argsort_f32_i32_cuda_cub called the one-shot DeviceRadixSort::SortPairs API with d_keys_in == d_keys_out (temp_keys, temp_keys). CUB's internal double-buffer ping-pong requires distinct key buffers: with aliased buffers the sort partially overwrites its own input mid-pass and emits a corrupted permutation, surfacing as intermittent",
       "type": "tool"
     }
   ]
