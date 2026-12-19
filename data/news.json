@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18T12:18:04Z",
+  "updated_at": "2026-12-19T04:37:01Z",
   "items": [
+    {
+      "id": "simonw-2026-12-18-datasette-unsafe-root-for-all-01a0",
+      "source": "simonw",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published_at": "2026-12-18T15:33:37Z",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI fou",
+      "tags": [
+        "simonw"
+      ]
+    },
     {
       "id": "simonw-2026-12-18-quoting-hang-xu",
       "source": "simonw",
@@ -43,6 +54,17 @@
       "summary": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, th",
       "tags": [
         "simonw"
+      ]
+    },
+    {
+      "id": "huggingface-2026-12-18-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for",
+      "source": "huggingface",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "",
+      "tags": [
+        "huggingface"
       ]
     },
     {
@@ -211,17 +233,6 @@
       ]
     },
     {
-      "id": "huggingface-2026-12-15-introducing-diffusersjs-local-image-video-and-music-generati",
-      "source": "huggingface",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "",
-      "tags": [
-        "huggingface"
-      ]
-    },
-    {
       "id": "simonw-2026-12-14-sqlite-utils-44",
       "source": "simonw",
       "title": "sqlite-utils 4.4",
@@ -307,17 +318,6 @@
       "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the r",
       "tags": [
         "meta"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-10-quoting-claude-model-4",
-      "source": "simonw",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "published_at": "2026-12-10T07:35:15Z",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore ",
-      "tags": [
-        "simonw"
       ]
     },
     {
