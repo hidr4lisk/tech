@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-18T21:44:22Z",
+  "updated_at": "2026-12-19T04:37:08Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13494",
+      "project": "llama-cpp",
+      "version": "b13494",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13494",
+      "published_at": "2026-12-19T02:29:50Z",
+      "body_excerpt": "webgpu : enable tuning wg_size for MMVQ path (#33423) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13492",
+      "project": "llama-cpp",
+      "version": "b13492",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13492",
+      "published_at": "2026-12-19T01:50:11Z",
+      "body_excerpt": "sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 (#34671) Co-authored-by: Neo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulk",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13491",
+      "project": "llama-cpp",
+      "version": "b13491",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13491",
+      "published_at": "2026-12-19T01:35:21Z",
+      "body_excerpt": "add debug var GGML_SYCL_ENABLE_COMMU_FAST to disable commu_fast method in -sm tensor case (#33609) Co-authored-by: Neo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu ar",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13489",
+      "project": "llama-cpp",
+      "version": "b13489",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13489",
+      "published_at": "2026-12-19T01:04:03Z",
+      "body_excerpt": "model : support Glimmer 1.5 vision and video (mtmd + converter) (#35153) Adds the muse-glimmer-1.5 projector type: row-major ij position encoding for images, and video support with exact pt=2 temporal patch embedding (v.patch_embd.weight and v.patch_embd.weight.1) plus pre-shuffle average pooling for video_compression_ratio, along with the matching GGUF converter updates. Requires an mmproj GGUF w",
+      "type": "tool"
+    },
+    {
+      "id": "localai-v5.3.0",
+      "project": "localai",
+      "version": "v5.3.0",
+      "url": "https://github.com/mudler/LocalAI/releases/tag/v5.3.0",
+      "published_at": "2026-12-18T23:37:30Z",
+      "body_excerpt": "LocalAI 5.3.0 is out! llama.cpp reads prompts faster on supported hardware and now drafts in more situations without extra setup. Saved agents can take work from a chat, ask you a question, and wait for your answer, while the new Workers pages show what your machines are doing as they do it. Highlights: ⚡ Our own llama.cpp backend: upstream plus a patchset we maintain, with faster prompts, more dr",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13468",
+      "project": "llama-cpp",
+      "version": "b13468",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468",
+      "published_at": "2026-12-18T22:00:33Z",
+      "body_excerpt": "jinja : fix dictsort to return list of tuples (#35099) dictsort sanity test dictsort returns a list of tuples Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulk",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13467",
       "project": "llama-cpp",
@@ -27,6 +81,15 @@
       "published_at": "2026-12-18T12:21:22Z",
       "body_excerpt": "Connect 26 apps directly to Unsloth, including GitHub, Notion, Linear, Google Workspace and Telegram. You can also @mention skills in chat and choose from 11 Christmas and Winter themes. Highlights 100+ bug fixes training, UI, UX, reload, inference bug fixes Faster inference 1.3x DeepSeek V4, Qwen4 prompt processing Mistral NemoChonk Preliminary support + GGUFs Connect 26 apps and choose which too",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-Nemotron-Labs-Cascade-3-30B-A3B",
+      "project": "nvidia",
+      "version": "Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "published_at": "2026-12-18T05:31:50Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "ollama-v0.40.24-rc2",
@@ -574,7 +637,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 67aa2f31454af356e470d411fe5d56fa397aa1f5 Date: 2026-12-18T17:56:36Z Subject: perf(llama-cpp): fuse the long prefill convolution with MTP on This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 76522a5976c68f30c218b30e07a04e76e1835845 Date: 2026-12-19T02:24:54Z Subject: test(enginesettings): classify ban_scripts and logit_bias_file as config-only options This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -711,6 +774,15 @@
       "published_at": "2026-12-15T11:34:32Z",
       "body_excerpt": "rpc : add a single-op SUPPORTS_OP command (#34414) rpc : add a single-op SUPPORTS_OP command ggml_backend_rpc_device_supports_op used to wrap the op in a one-node graph and send it with the graph-based command. That serialized the whole dependency tree of the op, while the server only needs the op and its srcs. Rename the graph-based command to SUPPORTS_OP_BATCH; it is still used to prefetch the a",
       "type": "tool"
+    },
+    {
+      "id": "hf-allenai-Olmo-Research-Preview-72B-A4B-Base",
+      "project": "allenai",
+      "version": "Olmo-Research-Preview-72B-A4B-Base",
+      "url": "https://huggingface.co/allenai/Olmo-Research-Preview-72B-A4B-Base",
+      "published_at": "2026-12-15T00:58:46Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13304",
@@ -15722,15 +15794,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11059",
       "published_at": "2026-09-20T05:39:58Z",
       "body_excerpt": "metal: add F16 input to the FWHT (#29094) metal: add F16 input to the FWHT The Metal FWHT kernel accepts F32 input only. This change makes the source type a template parameter, so the kernel reads an F16 source directly instead of requiring a converted copy. The F32 instantiations are unchanged. The pipeline name now carries the source type, and supports_op accepts an F16 src1 for the Hadamard hin",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11057",
-      "project": "llama-cpp",
-      "version": "b11057",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11057",
-      "published_at": "2026-09-19T23:58:52Z",
-      "body_excerpt": "chat : add dedicated Ling 3.0 (Bailing V3) parser (#28682) chat: add dedicated Ling 3.0 (Bailing V3) parser Ling 3.0 Flash templates pre-open the think block in the generation prompt, so the model never emits an opening , and a tool call can arrive before any . The generated autoparser terminated reasoning only at the close tag, which classified such tool calls entirely as reasoning_content: clien",
       "type": "tool"
     }
   ]

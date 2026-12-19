@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18T21:44:15Z",
+  "updated_at": "2026-12-19T04:37:01Z",
   "items": [
+    {
+      "id": "simonw-2026-12-18-datasette-unsafe-root-for-all-01a0",
+      "source": "simonw",
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "published_at": "2026-12-18T15:33:37Z",
+      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI fou",
+      "tags": [
+        "simonw"
+      ]
+    },
     {
       "id": "simonw-2026-12-18-quoting-hang-xu",
       "source": "simonw",
@@ -307,17 +318,6 @@
       "summary": "As part of our ongoing commitment to enhancing privacy across our products and services, we use Oblivious HTTP (OHTTP) for select features in WhatsApp and Messenger. OHTTP is used to separate a user’s identity from the r",
       "tags": [
         "meta"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-10-quoting-claude-model-4",
-      "source": "simonw",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "published_at": "2026-12-10T07:35:15Z",
-      "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore ",
-      "tags": [
-        "simonw"
       ]
     },
     {
