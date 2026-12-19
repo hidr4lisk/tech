@@ -1,6 +1,141 @@
 {
-  "updated_at": "2026-12-19T11:43:44Z",
+  "updated_at": "2026-12-19T16:47:19Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13520",
+      "project": "llama-cpp",
+      "version": "b13520",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13520",
+      "published_at": "2026-12-19T16:43:39Z",
+      "body_excerpt": "Vulkan : Fails the graph when device is lost instead of aborting (#27183) Vulkan : Fails the graph when device is lost instead of aborting Assisted-by: Fable 5.2 on OpenCode vulkan : log the device loss only once Assisted-by: Fable 5.2 on OpenCode vulkan : handle device loss in the tensor-parallel all-reduce Assisted-by: Opus 5.5 on OpenCode Website: Attestations: macOS/iOS: macOS Apple Silicon (a",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13519",
+      "project": "llama-cpp",
+      "version": "b13519",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13519",
+      "published_at": "2026-12-19T16:27:45Z",
+      "body_excerpt": "model: avoid redundant SWA ggml_cont copies in inkling2 (#35177) Signed-off-by: (っ◔◡◔)っ ♥ VARIEN ♥ Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13518",
+      "project": "llama-cpp",
+      "version": "b13518",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13518",
+      "published_at": "2026-12-19T16:01:37Z",
+      "body_excerpt": "models : enable NemoChonk recurrent rollback (#35206) models : enable NemoChonk recurrent rollback Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) models : add rs_replay follow-up TODO Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13517",
+      "project": "llama-cpp",
+      "version": "b13517",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13517",
+      "published_at": "2026-12-19T14:58:26Z",
+      "body_excerpt": "server: drop u8path() (#35218) The app manifest selects UTF-8 as the process code page on Windows, so a std::string converts to a path directly, as in the rest of the server. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13516",
+      "project": "llama-cpp",
+      "version": "b13516",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13516",
+      "published_at": "2026-12-19T14:41:46Z",
+      "body_excerpt": "llama: re-create the KV cache when flash attention resolves to disabled (performance and layout bug) (#26460) context : recreate the memory with transposed V when auto flash attention resolves to disabled context : tie the memory recreate to the flash attention resolve resolve_fused_ops() now returns whether auto flash attention resolved to disabled, and sched_reserve() recreates the memory only t",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13515",
+      "project": "llama-cpp",
+      "version": "b13515",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13515",
+      "published_at": "2026-12-19T14:25:25Z",
+      "body_excerpt": "server : report allocated n_ctx as context_length in router /v1/models (#34276) server : report allocated n_ctx as context_length in router /v1/models In router mode, the top-level context_length of a loaded model was set to n_ctx_train (the trained maximum) instead of the allocated context, so OpenAI-compatible clients overestimated the usable window. Use the n_ctx reported by the running instanc",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13514",
+      "project": "llama-cpp",
+      "version": "b13514",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13514",
+      "published_at": "2026-12-19T13:54:20Z",
+      "body_excerpt": "mtmd : use BF16 accumulation in the muse-glimmer graph (#35195) Assisted-by: Claude Co-authored-by: WitcherWanderer Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13513",
+      "project": "llama-cpp",
+      "version": "b13513",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13513",
+      "published_at": "2026-12-19T13:33:28Z",
+      "body_excerpt": "vulkan: optimize scalar flash_attn for AMD RDNA (#34153) vulkan: optimize scalar flash_attn for discrete AMD RDNA Assisted-by: Gemini vulkan: drop !uma guard on RDNA scalar flash_attn tuning vulkan: run shmem check on RDNA scalar FA tuning and deduplicate V load Assisted-by: Gemini Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13512",
+      "project": "llama-cpp",
+      "version": "b13512",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13512",
+      "published_at": "2026-12-19T13:16:32Z",
+      "body_excerpt": "vulkan: keep Q2_K mul_mat_vecq on the per-column path (#34335) Assisted-by: Claude Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13511",
+      "project": "llama-cpp",
+      "version": "b13511",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13511",
+      "published_at": "2026-12-19T13:03:18Z",
+      "body_excerpt": "vulkan: optimize small im2col rows (#34171) vulkan: faster im2col for small ICKHKW When ICKH*KW Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13510",
+      "project": "llama-cpp",
+      "version": "b13510",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13510",
+      "published_at": "2026-12-19T12:51:23Z",
+      "body_excerpt": "vulkan: check batch offset alignment in the cm2 matmul fast path (#34424) The cm2 fast path uses 16-byte aligned loads for f16/f32 A and for B. It checks that the row strides are multiples of 8 elements, but not the batch offsets. A batched A view with an odd batch stride then loses the device when K is a multiple of the tile K. The existing test for this view uses K=80, which never takes the fast",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13509",
+      "project": "llama-cpp",
+      "version": "b13509",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
+      "published_at": "2026-12-19T12:38:19Z",
+      "body_excerpt": "mtmd : fix Muse Glimmer video frame sampling to match Transformers (#35170) Sample each half from its nearest endpoint in float32 and keep the last index exact. Clamp single-frame inputs after temporal rounding. Leave Qwen3VL and LFM3 rounding unchanged. Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iO",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13508",
+      "project": "llama-cpp",
+      "version": "b13508",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
+      "published_at": "2026-12-19T12:23:45Z",
+      "body_excerpt": "vulkan : add narrow-N tile configs (#34507) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13507",
+      "project": "llama-cpp",
+      "version": "b13507",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+      "published_at": "2026-12-19T12:03:49Z",
+      "body_excerpt": "vulkan: separate the codegen branch labels with semicolons (#35034) The label of a generated epilogue with branches listed the branches with commas, like MUL_MAT+RESHAPE+[CONT+ADD,CONT,x]. test-fusion writes these labels into its CSV baseline, and its reader splits each line at every comma, so it dropped those rows and --check reported them as failures even against a baseline just recorded by the ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13506",
+      "project": "llama-cpp",
+      "version": "b13506",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13506",
+      "published_at": "2026-12-19T11:47:44Z",
+      "body_excerpt": "vulkan: grow FA scratch buffer in larger steps (#34871) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13505",
       "project": "llama-cpp",
@@ -15785,24 +15920,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11065",
       "published_at": "2026-09-20T21:52:35Z",
       "body_excerpt": "CUDA: tune FA for Gemma 4 on Ampere or newer (#29152) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11064",
-      "project": "llama-cpp",
-      "version": "b11064",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11064",
-      "published_at": "2026-09-20T15:19:21Z",
-      "body_excerpt": "metal : support arbitrary hc in dsv4_hc_pre (#29169) the dsv4_hc_pre kernels hardcoded hc = 4 via a constexpr used with simd_shuffle, so the op was rejected by supports_op for any other hc and fell back to CPU. Kimi-K3 uses dsv4_hc_pre with hc equal to the number of banked checkpoints in the cross-layer residual stack, which grows with the layer index. pass n_hc as a function constant (FC_DSV4_HC)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11063",
-      "project": "llama-cpp",
-      "version": "b11063",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11063",
-      "published_at": "2026-09-20T12:28:06Z",
-      "body_excerpt": "common/peg : handle invalid utf-8 sequences in the AST (#29161) common/peg : handle invalid utf-8 sequences in the AST cont : return maximal subpart per Unicode recommendations cont : remove strict argument Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU)",
       "type": "tool"
     }
   ]
