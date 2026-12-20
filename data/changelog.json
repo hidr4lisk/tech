@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-20T17:03:27Z",
+  "updated_at": "2026-12-20T21:18:32Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13556",
+      "project": "llama-cpp",
+      "version": "b13556",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+      "published_at": "2026-12-20T21:11:42Z",
+      "body_excerpt": "opencl : use 32-bit transpose when restoring Q4_0 bin-kernel weights (#35298) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13555",
+      "project": "llama-cpp",
+      "version": "b13555",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13555",
+      "published_at": "2026-12-20T20:51:28Z",
+      "body_excerpt": "opencl: treat Adreno 850 with an unparsed compiler version as E17 (#30555) Newer Adreno 850 drivers report the compiler as a changelist (\"OpenCL 3.0 QUALCOMM build: 900.0 Compiler 7327125/3\") instead of \"E17.51.xx\". get_adreno_cl_compiler_version() cannot parse that, so the device falls back to E031 with an unknown version and every E17 code path is skipped. One consequence is that kernel_mul_mat_",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13554",
+      "project": "llama-cpp",
+      "version": "b13554",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13554",
+      "published_at": "2026-12-20T20:33:01Z",
+      "body_excerpt": "opencl: fuse the residual add into the following rms_norm w (#30184) Every pre-norm in a transformer block is add(residual) -> rms_norm -> mul(w), and the add ran as its own dispatch. Fold it into the norm: one kernel writes s = a + b (still the residual stream) and y = rmsnorm(s) w. The matcher requires the norm to feed only the mul and all operands contiguous f32 rows of one shape. GGML_OPENCL_F",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13552",
+      "project": "llama-cpp",
+      "version": "b13552",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13552",
+      "published_at": "2026-12-20T20:14:44Z",
+      "body_excerpt": "hexagon: utilize a ggml toolchain manifest (#34965) feat(hexagon): consume the ggml toolchain manifest Keep Hexagon SDK and Android container selection with the integrated ggml backend. Share metadata discovery and actual compiler validation between setup tooling, build scripts, and direct CMake builds. Android release build/install and shared manifest checks passed; HTP ADD correctness passed 31/",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13551",
+      "project": "llama-cpp",
+      "version": "b13551",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13551",
+      "published_at": "2026-12-20T19:56:37Z",
+      "body_excerpt": "CUDA: MMQ re-quant iq2_s to q8_0 on load (#35307) cuda: re-quantize IQ2_S to Q8_0 on load for MMQ MMA path cuda: use c=2 (exact max sub-block) for IQ2_S Q8_0 repacking Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13550",
+      "project": "llama-cpp",
+      "version": "b13550",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13550",
+      "published_at": "2026-12-20T18:16:26Z",
+      "body_excerpt": "ggml-cuda : simplify MMVQ kernel launches (#35142) Compute the grid and block dimensions once and pass the kernel arguments through a single launch site. Share the fusion check with the multi-token MoE path and keep the existing small-K and GB10 specializations. Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED i",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13549",
+      "project": "llama-cpp",
+      "version": "b13549",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13549",
+      "published_at": "2026-12-20T17:21:14Z",
+      "body_excerpt": "model : default GPT-NeoX to GELU_ERF and save/load hidden activation metadata (#33441) default gpt-neox to gelu_erf and save/load hidden activation metadata add warning Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubunt",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13548",
       "project": "llama-cpp",
@@ -16046,60 +16109,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11090",
       "published_at": "2026-09-21T23:29:59Z",
       "body_excerpt": "cuda: fix sm_70 tile compilation error (#29224) The 5-argument load_ldmatrix added in 1884824fd only defines tile , so the Volta tile does not match. See for details. Building on 1884824fd, generalize the tile shape of the 5-argument load_ldmatrix from to , so the non-swizzle branch forwards to the 3-argument loader for any shape. Local compilation and testing passed. Assisted-by: DeepSeek V4.1 Fl",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11081",
-      "project": "llama-cpp",
-      "version": "b11081",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11081",
-      "published_at": "2026-09-21T19:50:41Z",
-      "body_excerpt": "test-llama-archs : make tensor data stdev configurable and improve help (#29133) test-llama-archs : make tensor data stdev configurable Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp test-llama-archs : expand usage and add examples Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp test-llama-archs : fail on unknown args and log usage Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11080",
-      "project": "llama-cpp",
-      "version": "b11080",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11080",
-      "published_at": "2026-09-21T19:17:51Z",
-      "body_excerpt": "tests/test-backend-ops : allow regex entries in the -o filter (#29204) tests/test-backend-ops : allow regex entries in the -o filter so far -o only accepted a comma separated list of exact op names or full test case strings. entries that are not plain op names are now treated as regexes matched against the op name (e.g. \"MUL_MAT.\"), while plain names keep their exact-matching behavior so that \"-o ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-microsoft-rho-roboeval",
-      "project": "microsoft",
-      "version": "rho-roboeval",
-      "url": "https://huggingface.co/microsoft/rho-roboeval",
-      "published_at": "2026-09-21T19:13:53Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11078",
-      "project": "llama-cpp",
-      "version": "b11078",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11078",
-      "published_at": "2026-09-21T18:47:31Z",
-      "body_excerpt": "args: add env vars for temperature, top-p, min-p and penalties (#27380) Allow configuring --temp, --top-p, --min-p, --repeat-penalty, --presence-penalty and --frequency-penalty via LLAMA_ARG_* so llama-server can be fully controlled from an EnvironmentFile (e.g. systemd on Debian). Use to regenerate the readme files. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11077",
-      "project": "llama-cpp",
-      "version": "b11077",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11077",
-      "published_at": "2026-09-21T18:11:28Z",
-      "body_excerpt": "server : do not forward --api-key-file to router-spawned child instances (#28938) In router mode, authentication belongs to the router. unset_reserved_args() already unset LLAMA_API_KEY, but did not unset LLAMA_ARG_API_KEY_FILE. When --api-key-file was passed, children re-validated against file keys only, causing clients using --api-key to 401 on chat completions (#28820). In addition, router inte",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11076",
-      "project": "llama-cpp",
-      "version": "b11076",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11076",
-      "published_at": "2026-09-21T17:13:13Z",
-      "body_excerpt": "tests : remove stale comment (#29140) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CUDA 13",
       "type": "tool"
     }
   ]
