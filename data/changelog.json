@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-19T21:01:38Z",
+  "updated_at": "2026-12-20T04:24:55Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13526",
+      "project": "llama-cpp",
+      "version": "b13526",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+      "published_at": "2026-12-19T22:41:55Z",
+      "body_excerpt": "CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer (#33995) CUDA: group the Q heads for the indexed bias in the mma FA kernel on Turing and newer CUDA: wrap padded Q heads with fastmodulo instead of copying the bias and sinks CUDA: pass ne12 and gqa_ratio to all FA kernels Revert \"CUDA: pass ne12 and gqa_ratio to all FA kernels\" CUDA: group the Q heads for the in",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13525",
       "project": "llama-cpp",
@@ -880,7 +889,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: ad55176d6543b9dfdcb4383ffcc66ecf8ab5bdcf Date: 2026-12-19T18:07:25Z Subject: test(studio): set the settle hook before messages arrive This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: dbf7ef08fe4a71cd296bc87c557906aa36065e62 Date: 2026-12-20T03:33:10Z Subject: perf(llama-cpp): read the NVFP4 experts of one token with one warp per row This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15965,15 +15974,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11067",
       "published_at": "2026-09-21T08:15:18Z",
       "body_excerpt": "webgpu : add fused gdn + cpy (#28976) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11065",
-      "project": "llama-cpp",
-      "version": "b11065",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11065",
-      "published_at": "2026-09-20T21:52:35Z",
-      "body_excerpt": "CUDA: tune FA for Gemma 4 on Ampere or newer (#29152) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubunt",
       "type": "tool"
     }
   ]
