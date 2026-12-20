@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-20T11:51:09Z",
+  "updated_at": "2026-12-20T17:03:27Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13548",
+      "project": "llama-cpp",
+      "version": "b13548",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13548",
+      "published_at": "2026-12-20T14:22:49Z",
+      "body_excerpt": "CUDA: MMQ re-quant iq2_xs to q8_0 on load (#35243) cuda: re-quantize IQ2_XS to Q8_0 on load for MMQ MMA path cuda: document IQ2_XS byte permutation data layout in MMQ cuda: use c=2 (exact max sub-block) for IQ2_XS Q8_0 repacking Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13547",
+      "project": "llama-cpp",
+      "version": "b13547",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13547",
+      "published_at": "2026-12-20T12:57:58Z",
+      "body_excerpt": "CUDA: add __launch_bounds__ to rms_norm_f32 (#34667) CUDA: add __launch_bounds__ to rms_norm_f32 rms_norm_f32 is launched with up to 1024 threads per block, but without __launch_bounds__ the compiler does not limit register usage. On sm_50 some 1024-thread instantiations use 72 registers/thread (72 1024 = 73728 > 65536 registers per SM), so the launch fails with \"too many resources requested for l",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13546",
+      "project": "llama-cpp",
+      "version": "b13546",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+      "published_at": "2026-12-20T12:40:49Z",
+      "body_excerpt": "opencl: flash attention using on-chip global mem for Adreno (#34784) opencl: add flash attention prefill in on-chip global memory One kernel runs the whole prefill and keeps its state in on-chip global memory. It takes large F16 KV batches on Adreno A8X and X2E, other calls use the existing paths. The path is off by default, GGML_OPENCL_FA_GMEM=1 enables it. Assisted-by: Claude Opus 5.5 opencl: ad",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13545",
+      "project": "llama-cpp",
+      "version": "b13545",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+      "published_at": "2026-12-20T12:23:50Z",
+      "body_excerpt": "opencl: flash-attention optimization, using co-operative matrix engine with int8 for attention score for Adreno 850 (#35277) opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV and lost the fused gate/up/GLU GEMV: Llama-3.2-3B Q4_K_M tg was 6% slower with coopmat loaded. Bui",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13544",
+      "project": "llama-cpp",
+      "version": "b13544",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+      "published_at": "2026-12-20T12:10:15Z",
+      "body_excerpt": "opencl : fix unused ids_aligned warning when Adreno kernels are disabled (#35269) Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13543",
       "project": "llama-cpp",
@@ -16055,42 +16100,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11076",
       "published_at": "2026-09-21T17:13:13Z",
       "body_excerpt": "tests : remove stale comment (#29140) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CUDA 13",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11075",
-      "project": "llama-cpp",
-      "version": "b11075",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11075",
-      "published_at": "2026-09-21T16:43:39Z",
-      "body_excerpt": "ggml-metal : simplify fusion pattern op list declaration (#29206) ggml-metal : derive non-empty fusion ops from ops_all Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp ggml-metal : drop _all suffix from fusion op pattern vectors Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) D",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11074",
-      "project": "llama-cpp",
-      "version": "b11074",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11074",
-      "published_at": "2026-09-21T16:01:50Z",
-      "body_excerpt": "json: Fixed json enum handling (#28518) Fixed json enum handling Added common_json_value handling for enum values. Added tests/test-json.cpp to cover testing of some aspects of common_json. Removed tests as requested. Applied recommended style and simplification Simplified by delegating enum constructor to the constructor of the underlying type Matched style of surrounding templating code Website:",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11073",
-      "project": "llama-cpp",
-      "version": "b11073",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11073",
-      "published_at": "2026-09-21T15:30:06Z",
-      "body_excerpt": "sycl : coalesce MKL-FA softmax loads instead of one work-item per row (#28918) sycl : coalesce MKL-FA softmax loads instead of one work-item per row better human readable variable name Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ub",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11071",
-      "project": "llama-cpp",
-      "version": "b11071",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11071",
-      "published_at": "2026-09-21T14:12:33Z",
-      "body_excerpt": "ci : Upgrade CUDA to 13.4 for Ubuntu CUDA Release Builds (#29202) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 lib",
       "type": "tool"
     }
   ]
