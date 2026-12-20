@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-20T04:24:55Z",
+  "updated_at": "2026-12-20T11:51:09Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13543",
+      "project": "llama-cpp",
+      "version": "b13543",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13543",
+      "published_at": "2026-12-20T11:47:00Z",
+      "body_excerpt": "opencl: fix the IM2COL BF16 issue and a few others in the current test-backend-ops for OpenCL (#35265) opencl: decline IM2COL with a result type other than F16/F32 test-backend-ops now asks for a BF16 IM2COL result. supports_op took every IM2COL and the kernel asserted on the result type, which aborted the whole run. opencl: add f16 in f32 so an f32 operand is rounded once The f16 ADD kernels conv",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13542",
+      "project": "llama-cpp",
+      "version": "b13542",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13542",
+      "published_at": "2026-12-20T11:29:55Z",
+      "body_excerpt": "metal: add TQ1_0 ternary matmul support (#35093) Co-authored-by: staccDOTsol Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13541",
+      "project": "llama-cpp",
+      "version": "b13541",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13541",
+      "published_at": "2026-12-20T11:13:41Z",
+      "body_excerpt": "metal : copy transposed sources in tiles (#34426) metal : copy transposed sources in tiles A source that is contiguous along dim 1, as in ggml_cont(ggml_transpose(x)), goes through the regular copy kernel with strided reads. For f32/f16 sources and destinations, copy it through a 32x32 threadgroup tile instead, so both the reads and the writes are coalesced. A tile costs about the same however ful",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13540",
+      "project": "llama-cpp",
+      "version": "b13540",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13540",
+      "published_at": "2026-12-20T11:00:45Z",
+      "body_excerpt": "metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op (#35121) metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op The Metal CONV_TRANSPOSE_1D kernel asserts that both inputs are contiguous, but supports_op returned true for non-contiguous tensors, so the scheduler picked Metal and aborted. Apply the same checks as CONV_TRANSPOSE_2D so the operation falls back to ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13539",
+      "project": "llama-cpp",
+      "version": "b13539",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13539",
+      "published_at": "2026-12-20T10:44:28Z",
+      "body_excerpt": "opencl: speculative decoding verify path on X2 Elite and Adreno A8X (#35161) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13538",
+      "project": "llama-cpp",
+      "version": "b13538",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13538",
+      "published_at": "2026-12-20T10:24:56Z",
+      "body_excerpt": "llama : check draft devices for DFlash feature buffer access (#35226) Exclude backends added only for ctx_other from the row access check. Otherwise the scheduler can copy the full target feature buffer to the draft device before gathering the requested rows. Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABL",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13537",
+      "project": "llama-cpp",
+      "version": "b13537",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+      "published_at": "2026-12-20T10:09:20Z",
+      "body_excerpt": "sycl: add pragma to suppress compiler warning (#35186) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13536",
+      "project": "llama-cpp",
+      "version": "b13536",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13536",
+      "published_at": "2026-12-20T09:51:56Z",
+      "body_excerpt": "opencl: perf optimization for the decode GEMVs (q4_0 / q4_K split-K, tiled q4_K / q6_K heads, f16 GEMV for f32 weights) (#35166) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13535",
+      "project": "llama-cpp",
+      "version": "b13535",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13535",
+      "published_at": "2026-12-20T09:38:26Z",
+      "body_excerpt": "mtmd : transfer embeddings directly to llama_batch_ext (#35055) llama : allow adding embedding rows from a tensor to llama_batch_ext mtmd : transfer encoded embeddings directly to llama_batch_ext mtmd : avoid graph reallocations with device embeddings and pass decoded ranges to callback mtmd : reserve output buffer during warmup and reuse it across batches llama : simplify device embedding input h",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13534",
+      "project": "llama-cpp",
+      "version": "b13534",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13534",
+      "published_at": "2026-12-20T09:22:09Z",
+      "body_excerpt": "opencl: perf optimization for the multi-query flash-attention decode: GQA ratio 3 at head size 128, K through an image on the X2E (#34503) opencl: take the multi-query flash-attention decode for GQA ratio 3 at head size 128 Llama-3.2-3B (24 Q heads over 8 KV heads) fell through to the per-head q1 kernel, which reads the KV cache once per Q head. An odd ratio is not split across work-groups, so one",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13533",
+      "project": "llama-cpp",
+      "version": "b13533",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13533",
+      "published_at": "2026-12-20T09:06:10Z",
+      "body_excerpt": "opencl: coopmat based flash attention on Adreno 850 (#35149) opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV and lost the fused gate/up/GLU GEMV: Llama-3.2-3B Q4_K_M tg was 6% slower with coopmat loaded. Build the Q4_K coopmat kernel a second time reading the 16-bit tran",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13532",
+      "project": "llama-cpp",
+      "version": "b13532",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13532",
+      "published_at": "2026-12-20T08:50:40Z",
+      "body_excerpt": "opencl: improve coopmat GEMMs for Adreno 850 (Q4_K plain layout, attention KQ/KQV, faster MoE) (#35146) opencl: keep Q4_K in the plain layout when the coopmat GEMM is loaded Loading the Adreno 850 coopmat GEMM moved Q4_K weights to the binary layout, so decode ran the binary GEMV and lost the fused gate/up/GLU GEMV: Llama-3.2-3B Q4_K_M tg was 6% slower with coopmat loaded. Build the Q4_K coopmat k",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13531",
+      "project": "llama-cpp",
+      "version": "b13531",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13531",
+      "published_at": "2026-12-20T08:38:13Z",
+      "body_excerpt": "vocab : fix Unicode case splitting for GPT4O and TEKKEN (#35163) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librarie",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13530",
+      "project": "llama-cpp",
+      "version": "b13530",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13530",
+      "published_at": "2026-12-20T08:19:03Z",
+      "body_excerpt": "metal : add BF16 operator support (#33989) metal : add BF16 support to the unary ops (UNARY, SQR, SQRT, SIN, COS, LOG) The unary kernels are already templated on the element type and compute in F32, with bf16 instantiations in place since the SCALE BF16 work. Accept BF16 in supports_op for GGML_OP_UNARY (all ops except XIELU, matching CUDA) and for SQR, SQRT, SIN, COS and LOG (CUDA accepts any typ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13529",
+      "project": "llama-cpp",
+      "version": "b13529",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13529",
+      "published_at": "2026-12-20T08:03:38Z",
+      "body_excerpt": "cuda: upcast Q3_K to Q8_0 on load for MMQ MMA path (#35144) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13528",
+      "project": "llama-cpp",
+      "version": "b13528",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13528",
+      "published_at": "2026-12-20T07:02:44Z",
+      "body_excerpt": "llama : validate pooling_type read from GGUF (#35171) llama : validate pooling_type read from GGUF Assisted-by: Claude llama : do not save an unspecified pooling type Assisted-by: Claude Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13527",
+      "project": "llama-cpp",
+      "version": "b13527",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+      "published_at": "2026-12-20T06:37:34Z",
+      "body_excerpt": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple Qualcomm Adreno GPUs (#30821) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13526",
       "project": "llama-cpp",
@@ -889,7 +1042,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: dbf7ef08fe4a71cd296bc87c557906aa36065e62 Date: 2026-12-20T03:33:10Z Subject: perf(llama-cpp): read the NVFP4 experts of one token with one warp per row This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: e49d174b9bd23b442717cec9be197ac8e6b74c71 Date: 2026-12-20T09:09:51Z Subject: refactor(colibri): move the child server and OpenAI translation to pkg (#14023) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15938,42 +16091,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11071",
       "published_at": "2026-09-21T14:12:33Z",
       "body_excerpt": "ci : Upgrade CUDA to 13.4 for Ubuntu CUDA Release Builds (#29202) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 lib",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11070",
-      "project": "llama-cpp",
-      "version": "b11070",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11070",
-      "published_at": "2026-09-21T10:49:21Z",
-      "body_excerpt": "hexagon: overhaul of buffer and DMA handling to support 64bit mappings + improvements (#29197) hex-dma64: enable support extended buffer mappings and 64bit dma hex-dma64: expand binary ops to support more DMA scenarios hex-dma64: add binary-ops.h hex-dma64: add --hex-dma64 to run.py and fix minor issues hex-dma64: update SSM_CONV to use dma with proper support for 64bit hex-ops: remove obsolete ga",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11069",
-      "project": "llama-cpp",
-      "version": "b11069",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11069",
-      "published_at": "2026-09-21T10:14:56Z",
-      "body_excerpt": "cuda : tune MMVQ to MMQ crossover for SM70 (Volta) (#28912) tune MMVQ to MMQ crossover for SM70 (Volta) Signed-off-by: Yangyu Chen Apply suggestion from @JohannesGaessler Apply suggestion from @JohannesGaessler Apply suggestion from @JohannesGaessler --------- Signed-off-by: Yangyu Chen Co-authored-by: Johannes Gäßler Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silico",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11068",
-      "project": "llama-cpp",
-      "version": "b11068",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11068",
-      "published_at": "2026-09-21T09:40:53Z",
-      "body_excerpt": "metal : fix deprecation warnings from macOS 27 SDK (#29136) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11067",
-      "project": "llama-cpp",
-      "version": "b11067",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11067",
-      "published_at": "2026-09-21T08:15:18Z",
-      "body_excerpt": "webgpu : add fused gdn + cpy (#28976) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.3 libraries Ubuntu arm64 (CUDA 13",
       "type": "tool"
     }
   ]
