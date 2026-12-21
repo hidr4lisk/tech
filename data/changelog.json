@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-20T21:18:32Z",
+  "updated_at": "2026-12-21T04:51:42Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13559",
+      "project": "llama-cpp",
+      "version": "b13559",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+      "published_at": "2026-12-20T22:18:50Z",
+      "body_excerpt": "model : add Quark (QuarkForCausalLM) (#34041) model : add Quark (QuarkForCausalLM) Quark is a 16-layer hybrid: 12 local layers that blend sliding-window attention (window 256, per-head sinks) with a gated short convolution, and 4 global GQA layers. Values of every layer get a gated residual from the values of layer 0. The global layers of the 1M-context checkpoints use YaRN, stored as rope_freqs b",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13558",
+      "project": "llama-cpp",
+      "version": "b13558",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+      "published_at": "2026-12-20T21:47:30Z",
+      "body_excerpt": "opencl: perf optimization, int8 attention scores for head 512, shared score work at head 256 on Adreno 850 (#35324) opencl: int8 attention scores for head 512 in the coopmat flash-attention prefill Head 512 with f16 K/V (the global layers of gemma-4 E4B) stayed on the generic flash-attention kernels on the Adreno 850, because the f16 coopmat build is slower there. Add an int8 score build for DK 51",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13557",
+      "project": "llama-cpp",
+      "version": "b13557",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+      "published_at": "2026-12-20T21:32:07Z",
+      "body_excerpt": "opencl: gated delta net chunked prefill and recurrent-cache fusions, mamba2 ssm_scan row fold (#30183) opencl: chunkwise gated delta net prefill and mamba2 ssm_scan row fold opencl: write the gated_delta_net state snapshots straight into the recurrent cache opencl: read the gated_delta_net input state straight from the recurrent cache Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) m",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13556",
       "project": "llama-cpp",
@@ -16073,42 +16100,6 @@
       "url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
       "published_at": "2026-09-22T05:20:54Z",
       "body_excerpt": "v0.30.0 Highlights This release features 762 commits from 315 contributors (104 new)! New models: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram DP sharding (#56512); DeepSeek-V4-Flash-Vision-Exp (#54566), also on ROCm (#55107) and with LoRA (#55897)",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11095",
-      "project": "llama-cpp",
-      "version": "b11095",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11095",
-      "published_at": "2026-09-22T01:35:10Z",
-      "body_excerpt": "hexagon: new HMX-optimized GATED_DELTA_NET (#29199) hex-gdn: start putting together HMX support for GDN hex-gdn: working hmx but not-pipelined and slow for now hex-gdn: re-write vtcm layout handling and prep for pipelining hex-gdn: starting to pipeline hmx and dmas hex-gdn: add hvx threading for most pipeline stages hex-gdb: add detailed trace events hex-gdn: vectorize expfs and use aligned hvx re",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11094",
-      "project": "llama-cpp",
-      "version": "b11094",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11094",
-      "published_at": "2026-09-22T01:04:38Z",
-      "body_excerpt": "vendor : update cpp-httplib to 0.57.1 (#29239) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - C",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11093",
-      "project": "llama-cpp",
-      "version": "b11093",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11093",
-      "published_at": "2026-09-22T00:31:41Z",
-      "body_excerpt": "metal : fix mask bounds in flash attention block pre-pass (#29220) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 li",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11090",
-      "project": "llama-cpp",
-      "version": "b11090",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11090",
-      "published_at": "2026-09-21T23:29:59Z",
-      "body_excerpt": "cuda: fix sm_70 tile compilation error (#29224) The 5-argument load_ldmatrix added in 1884824fd only defines tile , so the Volta tile does not match. See for details. Building on 1884824fd, generalize the tile shape of the 5-argument load_ldmatrix from to , so the non-swizzle branch forwards to the 3-argument loader for any shape. Local compilation and testing passed. Assisted-by: DeepSeek V4.1 Fl",
       "type": "tool"
     }
   ]
