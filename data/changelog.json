@@ -1,6 +1,105 @@
 {
-  "updated_at": "2026-12-21T04:51:42Z",
+  "updated_at": "2026-12-21T14:41:45Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13572",
+      "project": "llama-cpp",
+      "version": "b13572",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13572",
+      "published_at": "2026-12-21T14:14:47Z",
+      "body_excerpt": "vocab : fix AFMOE, SUPERBPE, TINY_AYA and LAGUNA pre-tokenization (Laguna based on #30996 by @tkran2) (#35303) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vul",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13571",
+      "project": "llama-cpp",
+      "version": "b13571",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13571",
+      "published_at": "2026-12-21T14:01:37Z",
+      "body_excerpt": "server : guard router requests against eviction and separate child cleanup from model status (#35268) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13569",
+      "project": "llama-cpp",
+      "version": "b13569",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13569",
+      "published_at": "2026-12-21T13:10:16Z",
+      "body_excerpt": "cuda : fix nvcc build with GCC AMX intrinsics (#34991) Assisted-by: Codex Co-authored-by: Christoph Schmidt-Hieber Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 ",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.940-beta",
+      "project": "unsloth",
+      "version": "v0.1.940-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.940-beta",
+      "published_at": "2026-12-21T13:07:47Z",
+      "body_excerpt": "You can now choose auto-compaction thresholds, and compaction has greately improved allowing graceful recovery across running tool calls, file edits and reasoning,. Also connect Claude Desktop and Claude CLI to your local model via Unsloth Highlights More accurate + adjustable Auto-compact: tools, writes, reasoning resumes smoothly + set manually Claude Desktop: Settings > Agents or Muse Glimmer 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13568",
+      "project": "llama-cpp",
+      "version": "b13568",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13568",
+      "published_at": "2026-12-21T12:54:48Z",
+      "body_excerpt": "ggml : forward graph_optimize through meta backend (#35367) ggml : forward graph_optimize through meta backend Forward graph_optimize from ggml_backend_meta to the underlying simple backend when all wrapped simple backends share the same implementation. Two supporting changes in ggml-backend-meta.cpp: Handle GGML_OP_NONE before inspecting src[] in ggml_backend_meta_get_split_state so scheduler-ins",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13566",
+      "project": "llama-cpp",
+      "version": "b13566",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13566",
+      "published_at": "2026-12-21T12:42:00Z",
+      "body_excerpt": "CUDA : fix internal ops crash on older drivers, unify runtime and version handling (#35378) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13565",
+      "project": "llama-cpp",
+      "version": "b13565",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13565",
+      "published_at": "2026-12-21T09:43:39Z",
+      "body_excerpt": "CUDA: add a mul_mat path for very small K (#35314) CUDA: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 CUDA: small-K mul_mat review nits test-backend-ops ran n = 100003 for every weight type, K and M. These 45 cases took most of the time of the new cases. One such case per weight type is kept. ggml_cuda_op_mul_mat applies the weight scale after every path that does not fold it, ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13563",
+      "project": "llama-cpp",
+      "version": "b13563",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13563",
+      "published_at": "2026-12-21T08:15:59Z",
+      "body_excerpt": "Add MoE Cache Warmup (#35301) Adds a warmup to populate the MoE cache during model load. Enabled by default, disabled with Prevents first requests from prompt processing with empty cache, improving E2E TTFT significantly with longer prompts. Assisted-by: Glimmer 1.5 30b Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramew",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13562",
+      "project": "llama-cpp",
+      "version": "b13562",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13562",
+      "published_at": "2026-12-21T06:56:56Z",
+      "body_excerpt": "opencl: spread the decode GEMV workgroups over the resident slots (#35326) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13561",
+      "project": "llama-cpp",
+      "version": "b13561",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13561",
+      "published_at": "2026-12-21T06:40:53Z",
+      "body_excerpt": "opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefill GEMM for iq4_xs (#34622) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13560",
+      "project": "llama-cpp",
+      "version": "b13560",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+      "published_at": "2026-12-21T06:18:50Z",
+      "body_excerpt": "opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278) Pass the destination buffer and byte offset to the Q5_0 and Q5_1 GEMMs. This lets each broadcast batch write to its own view, even when the view starts between valid OpenCL sub-buffer origins. Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iO",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13559",
       "project": "llama-cpp",
@@ -16046,60 +16145,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11103",
       "published_at": "2026-09-22T14:52:43Z",
       "body_excerpt": "spec : support DFlash for HunyuanOCR (#28890) model : add DFlash layer-input taps for HunyuanVL DFlash speculative decoding needs the target graph to expose the residual stream entering each layer (res->t_layer_inp[il]) - the draft model reads those tensors to build its cross-context. Qwen3 and the other DFlash-capable targets register them, but the Hunyuan graphs do not, so serving a DFlash draft",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11102",
-      "project": "llama-cpp",
-      "version": "b11102",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11102",
-      "published_at": "2026-09-22T13:23:34Z",
-      "body_excerpt": "convert: add MiMo-V2.6 support (#29257) convert: add MiMo-V2.6 support Hoist the K3 mxfp4 conversion repack into base.py so it can be reused Remove decoder from mmproj convert Update conversion/mimo.py fix: use autoparser --------- Co-authored-by: Sigbjørn Skjæret Co-authored-by: Piotr Wilkin Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11101",
-      "project": "llama-cpp",
-      "version": "b11101",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11101",
-      "published_at": "2026-09-22T12:25:53Z",
-      "body_excerpt": "cmake : allow repeated find_package calls for llama (#29228) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 librarie",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11100",
-      "project": "llama-cpp",
-      "version": "b11100",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11100",
-      "published_at": "2026-09-22T08:29:36Z",
-      "body_excerpt": "chat : Fix Muse Glimmer tool-call first parser error (#29242) Fix Muse Glimmer tool-call first parser error Add test to verify Condense patterns remove test for trigger patterns Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11099",
-      "project": "llama-cpp",
-      "version": "b11099",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11099",
-      "published_at": "2026-09-22T07:59:05Z",
-      "body_excerpt": "ci : publish snapdragon builds in release workflow (#29007) The snapdragon CI builds packages only to feed the QDC device tests, so Hexagon NPU binaries never reached the releases page. Build both targets in release.yml and attach them as release assets. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFram",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11097",
-      "project": "llama-cpp",
-      "version": "b11097",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11097",
-      "published_at": "2026-09-22T07:06:53Z",
-      "body_excerpt": "opencl: add A8 Q4_0 non-MoE dp4a binary kernel (#29055) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "vllm-v0.30.0",
-      "project": "vllm",
-      "version": "v0.30.0",
-      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.30.0",
-      "published_at": "2026-09-22T05:20:54Z",
-      "body_excerpt": "v0.30.0 Highlights This release features 762 commits from 315 contributors (104 new)! New models: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram DP sharding (#56512); DeepSeek-V4-Flash-Vision-Exp (#54566), also on ROCm (#55107) and with LoRA (#55897)",
       "type": "tool"
     }
   ]
