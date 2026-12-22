@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-21T14:41:45Z",
+  "updated_at": "2026-12-22T00:15:11Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13586",
+      "project": "llama-cpp",
+      "version": "b13586",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
+      "published_at": "2026-12-22T00:05:45Z",
+      "body_excerpt": "chat : refactor chat parsers into with reasoning effort caps (#35332) chat : allow dialects to define supported reasoning effort levels chat : hoist static dialect structs and clean up caps ordering chat : convert common_chat_dialect to OOP base class chat : set reasoning effort levels for gpt-oss, llm-jp-harmony, and olala chat : set reasoning effort levels unconditionally in dialect adjust_caps ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13584",
+      "project": "llama-cpp",
+      "version": "b13584",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13584",
+      "published_at": "2026-12-21T21:23:16Z",
+      "body_excerpt": "ggml: name split host weight copies # #s (#34482) Since #33256 the per-split copies of host weights are named s # # . Eval callbacks that read the weight name between the first two '#' get the backend name instead: llama-imatrix with --cpu-moe collects every host expert weight under CUDA0 and stops on an inconsistent size. Move the split index to the suffix, so all the scheduler copies share the #",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13583",
+      "project": "llama-cpp",
+      "version": "b13583",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13583",
+      "published_at": "2026-12-21T20:42:59Z",
+      "body_excerpt": "moe-cache : avoid double-counting speculative pages on Apple (#34961) llama : avoid double-counting speculative pages in Apple MoE cache memory check On macOS and iOS, vm_statistics64.free_count already includes vm_statistics64.speculative_count (see ). Summing both overestimates available memory and delays the 1.2x direct I/O threshold. Assisted-by: Antigravity moe-cache : subtract speculative_co",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13581",
+      "project": "llama-cpp",
+      "version": "b13581",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13581",
+      "published_at": "2026-12-21T17:59:56Z",
+      "body_excerpt": "server : use the language of /v1/audio/transcriptions for Qwen3-ASR (#34309) server : use the language of /v1/audio/transcriptions for Qwen3-ASR Assisted-by: Claude server : always continue the Qwen3-ASR language prefix Assisted-by: Claude server : do not force the Qwen3-ASR language with --skip-chat-parsing Assisted-by: Claude Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Ap",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13580",
+      "project": "llama-cpp",
+      "version": "b13580",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13580",
+      "published_at": "2026-12-21T17:23:50Z",
+      "body_excerpt": "chat : token aware muse glimmer/spark parser (#35283) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13579",
+      "project": "llama-cpp",
+      "version": "b13579",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13579",
+      "published_at": "2026-12-21T17:09:49Z",
+      "body_excerpt": "vulkan: fix BF16 matmul CI regressions (#35244) vulkan: fix BF16 matmul CI regressions Restrict fused MoE chains to F32 intermediates and output. Brace the matmul push-constant union initializers for Clang. Assisted-by: Codex vulkan: check batch alignment for F16 and BF16 matmul Assisted-by: Codex vulkan: check both batch strides against matmul load widths Use the vector width of each operand when",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13578",
+      "project": "llama-cpp",
+      "version": "b13578",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13578",
+      "published_at": "2026-12-21T16:12:26Z",
+      "body_excerpt": "llama : remove redundant DFlash2 copies and repeats (#35371) Replace temporary contiguous copies with strided tensor views in DFlash2 convolution. Use GGML broadcasting for selector operations instead of explicitly repeating tensors, reducing temporary allocations, memory traffic, and GPU kernel launches. Correctness and performance validation pending. Website: Attestations: macOS/iOS: macOS Apple",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13576",
+      "project": "llama-cpp",
+      "version": "b13576",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576",
+      "published_at": "2026-12-21T15:47:44Z",
+      "body_excerpt": "llama : keep the K/V of sparse attention layers in a mapped file (--kv-offload-dir) (#34174) llama : generalize --kv-offload-dir to sparse attention via kv_rows Rebase onto master and move the CPU raw-byte row gather out of qwen4exp into the common kv_rows path in build_attn_mha: llama_kv_cache: replace the hardcoded qwen4exp layer check with a layer_filter_cb filter_mmap callback, threaded throug",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13574",
+      "project": "llama-cpp",
+      "version": "b13574",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574",
+      "published_at": "2026-12-21T15:24:57Z",
+      "body_excerpt": "vocab : split digits individually for DeepSeek LLM (#35304) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubu",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13572",
       "project": "llama-cpp",
@@ -1217,6 +1298,15 @@
       "type": "tool"
     },
     {
+      "id": "hf-nvidia-Qwen4-35B-A3B-FP4-Local",
+      "project": "nvidia",
+      "version": "Qwen4-35B-A3B-FP4-Local",
+      "url": "https://huggingface.co/nvidia/Qwen4-35B-A3B-FP4-Local",
+      "published_at": "2026-12-16T03:50:17Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
       "id": "llama-cpp-b13358",
       "project": "llama-cpp",
       "version": "b13358",
@@ -1276,7 +1366,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: e49d174b9bd23b442717cec9be197ac8e6b74c71 Date: 2026-12-20T09:09:51Z Subject: refactor(colibri): move the child server and OpenAI translation to pkg (#14023) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 2d512e29740bbc6aece559f789193bc82622d138 Date: 2026-12-21T13:31:19Z Subject: fix(collections): let the caller bound the rerank and score the opening of each passage (#14053) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16019,132 +16109,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11117",
       "published_at": "2026-09-23T01:43:14Z",
       "body_excerpt": "HIP : optimize IQ2/IQ3 ( ) using SWAR (#27962) HIP : use bit manipulation for __vcmpne4 HIP : use bit manipulation for __vsub4 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 1",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.814-beta",
-      "project": "unsloth",
-      "version": "v0.1.814-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.814-beta",
-      "published_at": "2026-09-22T23:18:24Z",
-      "body_excerpt": "You can now run Qwen-Image-2.1 locally with Unsloth! This release also includes custom Agent Skills, and easier chat/project management. It also brings 2x faster reasoning blocks (60 FPS vs 30 FPS), more reliable training, and improved Linux installs and updates. Qwen Image 2.1 Guide Highlights Qwen-Image-2.1 fixes - diffusers update + GGUF fix Qwen-Image-2.1 works for image editing and image gen!",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11115",
-      "project": "llama-cpp",
-      "version": "b11115",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11115",
-      "published_at": "2026-09-22T21:50:01Z",
-      "body_excerpt": "opencl: add bin kernel (#29056) opencl: add A8 Q4_K non-MoE dp4a binary kernel opencl: rename binary kernel selection helpers Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11114",
-      "project": "llama-cpp",
-      "version": "b11114",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11114",
-      "published_at": "2026-09-22T21:11:34Z",
-      "body_excerpt": "server: fix router eviction races with the existing queue (#29217) server: route every model load through the queue A model loaded by the fast path has no queue entry, so tick() evicts it at its LOADED transition before its own request is proxied. Every load now joins the queue, whose entry protects the model until its waiters leave. server: do not admit requests into a stopping model A request fo",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11113",
-      "project": "llama-cpp",
-      "version": "b11113",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11113",
-      "published_at": "2026-09-22T20:41:21Z",
-      "body_excerpt": "server: do not pass log file to children (#29212) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu ar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11112",
-      "project": "llama-cpp",
-      "version": "b11112",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11112",
-      "published_at": "2026-09-22T19:42:19Z",
-      "body_excerpt": "server: support input_image in function_call_output (#20663) (#22575) server: support input_image in function_call_output (#20663) server: fix if statement spacing server: avoid repeated type lookup Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11111",
-      "project": "llama-cpp",
-      "version": "b11111",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11111",
-      "published_at": "2026-09-22T18:38:54Z",
-      "body_excerpt": "vulkan: add Intel Xe flash attention optimization kernels (2/3, Xe-LPG Plus/Xe2/Xe3) (#24406) vulkan : Intel FA kernel optimization for split k path vulkan : Host code update for Intel split k FA kernel path selection, fix A770 Linux op test failures vulkan : use symmetric coopMatMulAdd() in flash_attn_decode_phase_1 shader to resolve test op failre on A770 Linux with 26.2.3 mesa driver vulkan : f",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11110",
-      "project": "llama-cpp",
-      "version": "b11110",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11110",
-      "published_at": "2026-09-22T18:12:45Z",
-      "body_excerpt": "mtmd: add various sanity checks (#29276) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.813-beta",
-      "project": "unsloth",
-      "version": "v0.1.813-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.813-beta",
-      "published_at": "2026-09-22T17:46:50Z",
-      "body_excerpt": "You can now run Qwen-Image-2.1 locally with Unsloth! This release also includes custom Agent Skills, and easier chat/project management. It also brings 2x faster reasoning blocks (60 FPS vs 30 FPS), more reliable training, and improved Linux installs and updates. Qwen Image 2.1 Guide Highlights Qwen-Image-2.1 support for image gen + more (Another update coming today for fixes!) Add custom Agent Sk",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11109",
-      "project": "llama-cpp",
-      "version": "b11109",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11109",
-      "published_at": "2026-09-22T17:45:29Z",
-      "body_excerpt": "metal : gate mul_mm_id src1 rescale behind ggml_prec (#29029) metal : gate mul_mm_id src1 rescale behind ggml_prec Assisted-by: Claude Fable 5.1 ggml-webgpu: reject MUL_MAT_ID when src1 precision is F32 cuda/vulkan: reject MUL_MAT_ID in supports_op when src1 prec is F32 fix to return false for failing backends when the specified src1 precision is f32 Assisted-by: Claude Fable 5.1 --------- Co-auth",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11108",
-      "project": "llama-cpp",
-      "version": "b11108",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11108",
-      "published_at": "2026-09-22T17:15:33Z",
-      "body_excerpt": "ggml : IQ1_M build prefix sums once per block (#28706) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11105",
-      "project": "llama-cpp",
-      "version": "b11105",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11105",
-      "published_at": "2026-09-22T16:19:40Z",
-      "body_excerpt": "jinja: use const for statement::execute and ::visit (#29271) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 librarie",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.812-beta",
-      "project": "unsloth",
-      "version": "v0.1.812-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.812-beta",
-      "published_at": "2026-09-22T15:46:04Z",
-      "body_excerpt": "We're releasing support for Qwen-Image-2.1, custom Agent Skills, and easier chat/project management. It also brings 2x faster reasoning blocks (60 FPS vs 30 FPS), more reliable training, and improved Linux installs and updates. Qwen Image 2.1 Guide Highlights Qwen-Image-2.1 support for image generation and more Add custom skills to guide models through specific tasks. 2x faster long reasoning bloc",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11104",
-      "project": "llama-cpp",
-      "version": "b11104",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11104",
-      "published_at": "2026-09-22T15:32:57Z",
-      "body_excerpt": "server: Add support for binding to multiple addresses (#28690) Add support for binding llama-server to multiple addresses Assisted-by: Codex remove redundant thread handler make it clear about overlapping addr reject --port 0 with multiple tcp addr improve arg handler nits fix test nits 2 nits nits 2 --------- Co-authored-by: Xuan Son Nguyen Website: Attestations: macOS/iOS: macOS Apple Silicon (a",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11103",
-      "project": "llama-cpp",
-      "version": "b11103",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11103",
-      "published_at": "2026-09-22T14:52:43Z",
-      "body_excerpt": "spec : support DFlash for HunyuanOCR (#28890) model : add DFlash layer-input taps for HunyuanVL DFlash speculative decoding needs the target graph to expose the residual stream entering each layer (res->t_layer_inp[il]) - the draft model reads those tensors to build its cross-context. Qwen3 and the other DFlash-capable targets register them, but the Hunyuan graphs do not, so serving a DFlash draft",
       "type": "tool"
     }
   ]
