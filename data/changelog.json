@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-22T13:44:31Z",
+  "updated_at": "2026-12-22T22:51:44Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13638",
+      "project": "llama-cpp",
+      "version": "b13638",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
+      "published_at": "2026-12-22T21:04:11Z",
+      "body_excerpt": "inkling: use OUT_PROD for depth mix (#35255) ggml-cuda, ggml-sycl : out_prod with a transposed src1 of one column A transposed src1 with one column (k = 1) has nb0 == nb1, so ggml_is_transposed() is false and the leading dimension of src1 comes from nb1, which is 1. cuBLAS and oneMKL reject an ldb below the number of rows. With one column or one row the stride in that dimension is never used, so l",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13637",
+      "project": "llama-cpp",
+      "version": "b13637",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
+      "published_at": "2026-12-22T20:47:53Z",
+      "body_excerpt": "vulkan: add a mul_mat path for very small K (#35102) vulkan: add a mul_mat path for very small K Assisted-by: Claude Opus 5.5 vulkan: small-K review fixes Keep shapes with at most mul_mat_vec_max_cols columns on their current path on every device, require aligned tensors (supports_op already rejects misaligned src0/src1, so the offset push constants were dead), pass MAX_K as a specialization const",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13636",
+      "project": "llama-cpp",
+      "version": "b13636",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13636",
+      "published_at": "2026-12-22T19:54:02Z",
+      "body_excerpt": "vulkan: Add support for FP8 KV Flash Attention, including native fp8 matrix acceleration if supported (#35377) vulkan: support fp8 kv code improvements and fixes support native fp8 FA support native fp8 in FA flip shader enable flip generally on fp8 AMD, relax precision for FP8 native in test-backend-ops add kv_rows support for fp8 FA add cm2 support adapt test-fp8 kv error threshold for native fp",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13633",
+      "project": "llama-cpp",
+      "version": "b13633",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13633",
+      "published_at": "2026-12-22T18:51:06Z",
+      "body_excerpt": "CUDA: group MMVQ mat-vecs that share src1 (#34307) Co-authored-by: praneshgo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13630",
+      "project": "llama-cpp",
+      "version": "b13630",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13630",
+      "published_at": "2026-12-22T18:32:05Z",
+      "body_excerpt": "ui: keep Llama Chat's settings in ~/.config/llama/ui.json (#34711) ui: keep Llama Chat's settings in ~/.config/llama/ui.json llama-server reads and writes the settings file at /storage/settings, only behind the CSRF guard and on a loopback address or with an API key. The settings store reads it at start and on focus, and writes it shortly after a setting changes; the first time, the file starts wi",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13628",
+      "project": "llama-cpp",
+      "version": "b13628",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13628",
+      "published_at": "2026-12-22T18:17:24Z",
+      "body_excerpt": "vulkan : use density gate for MUL_MAT_VEC_ID on non-coopmat2 devices (#27332) Replace the fixed 8-token cutoff with the #25356 density gate (n_tokens * experts_per_token Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13627",
+      "project": "llama-cpp",
+      "version": "b13627",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13627",
+      "published_at": "2026-12-22T17:59:38Z",
+      "body_excerpt": "HIP: batch small rows into staged upload chunks (#35322) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13623",
+      "project": "llama-cpp",
+      "version": "b13623",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13623",
+      "published_at": "2026-12-22T17:35:53Z",
+      "body_excerpt": "vulkan: optimize FA for Linux Intel B70 (#35083) vulkan: optimize Flash Attention for Intel B70 on linux fix spill from small matmul tile fix further spills, cleanup debug flags fix xe condition fix shmem checks fix small tile condition unify shader paths remove unnecessary comment add TODO for ANV workaround Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64,",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13614",
+      "project": "llama-cpp",
+      "version": "b13614",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13614",
+      "published_at": "2026-12-22T17:12:58Z",
+      "body_excerpt": "opencl: look for the Adreno kernel library next to the backend first (#35471) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13611",
+      "project": "llama-cpp",
+      "version": "b13611",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13611",
+      "published_at": "2026-12-22T16:59:33Z",
+      "body_excerpt": "CUDA: allow non contiguous src0 in IM2COL (#35469) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13608",
+      "project": "llama-cpp",
+      "version": "b13608",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13608",
+      "published_at": "2026-12-22T16:40:26Z",
+      "body_excerpt": "fit : measure DFlash draft contexts, keep the draft ubatch in --moe-cache-fit (#35189) fit : measure a paired draft context with the context of its target --fit and --moe-cache-fit measure the draft context by creating it alone, without allocating. The context of a draft model that reads the token embeddings and the features of its target (DFlash, EAGLE3, the Gemma 4 assistant) cannot be created w",
+      "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "published_at": "2026-12-22T16:14:25Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13605",
+      "project": "llama-cpp",
+      "version": "b13605",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13605",
+      "published_at": "2026-12-22T15:58:37Z",
+      "body_excerpt": "CUDA: use mma data layout for dp4a MMQ (#35431) CUDA: use mma data layout for dp4a MMQ unify mma + dp4a functions refactor remove D2S6 MMQ src1 layout Use GCN on CDNA if GGML_HIP_NO_MMQ_MFMA Remove GGML_HIP_NO_MFMA Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13604",
       "project": "llama-cpp",
@@ -594,6 +711,24 @@
       "published_at": "2026-12-20T06:37:34Z",
       "body_excerpt": "vulkan: avoid 8-bit vector pack/unpack, which miscompiles on multiple Qualcomm Adreno GPUs (#30821) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4",
+      "published_at": "2026-12-20T00:57:35Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+      "published_at": "2026-12-20T00:56:37Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13526",
@@ -1492,7 +1627,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 69dd0fcf3dc9fe643536a5ae51282de519a9040a Date: 2026-12-22T09:04:12Z Subject: fix(addons): let go of the decoded data of a PDF page out of view This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: e34a41955f506aeb1190dd3972f54bd480cdf969 Date: 2026-12-22T14:56:13Z Subject: chore(deps): tidy go.mod after the module bumps This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16001,105 +16136,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11153",
       "published_at": "2026-09-24T06:13:45Z",
       "body_excerpt": "hexagon: reject MUL_MAT_ID when src1 precision is F32 (#29348) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 librar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11149",
-      "project": "llama-cpp",
-      "version": "b11149",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11149",
-      "published_at": "2026-09-23T20:56:21Z",
-      "body_excerpt": "tests: add option to test-llama-archs for testing a specific backend (#27372) tests: add backend option to test-llama-archs Update tests/test-llama-archs.cpp Co-authored-by: Johannes Gäßler remove extra space --------- Co-authored-by: Johannes Gäßler Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramewor",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-v0.5.0",
-      "project": "llama-cpp",
-      "version": "v0.5.0",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v0.5.0",
-      "published_at": "2026-09-23T20:50:06Z",
-      "body_excerpt": "Overview This release focuses on backend performance and correctness, broader model coverage, and more robust server/router operation. It adds HRM-Text (DFM Mimir 1B) support, MiMo-V2.6 and HunyuanOCR conversion support, ggml 0.25.0 backend improvements, multi-address HTTP binding, image outputs from function calls, and several chat parser/UI fixes. Highlights Accelerate CUDA with implicit GEMM (#",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11147",
-      "project": "llama-cpp",
-      "version": "b11147",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11147",
-      "published_at": "2026-09-23T19:03:52Z",
-      "body_excerpt": "opencl: add A8 Q6_K non-MoE dp4a binary kernel (#29057) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11146",
-      "project": "llama-cpp",
-      "version": "b11146",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11146",
-      "published_at": "2026-09-23T18:36:37Z",
-      "body_excerpt": "llama.cpp : bump version to 0.5.0 (#29333) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11140",
-      "project": "llama-cpp",
-      "version": "b11140",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11140",
-      "published_at": "2026-09-23T17:39:43Z",
-      "body_excerpt": "CUDA: enable sparse-fa for dsv4 prefill (again) (#29298) CUDA: enable sparse-fa for dsv4 prefill (again) CUDA: unroll the query loop of the sparse mask scan The query loop of flash_attn_mask_to_sparse_indices has a runtime trip count, which keeps the unrolled scan over the values of a lane from issuing its loads together. Template the kernel on ncols1 so the loop is bounded at compile time: batch ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-ibm-granite-granite-timeseries-ensemble-r1",
-      "project": "ibm-granite",
-      "version": "granite-timeseries-ensemble-r1",
-      "url": "https://huggingface.co/ibm-granite/granite-timeseries-ensemble-r1",
-      "published_at": "2026-09-23T17:01:59Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11139",
-      "project": "llama-cpp",
-      "version": "b11139",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11139",
-      "published_at": "2026-09-23T16:11:10Z",
-      "body_excerpt": "server: fix token counting API crash on sleep (#29309) server: wake up sleeping server correctly server: wake up sleeping server correctly (local aliases removed) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11138",
-      "project": "llama-cpp",
-      "version": "b11138",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11138",
-      "published_at": "2026-09-23T15:35:39Z",
-      "body_excerpt": "jinja : parse unary +/- before variables (#29244) jinja : parse unary +/- before variables Lexer already emits unary_operator for -n / +n, and runtime executes unary -. Parse them at multiplicative precedence so slices like items[:-n] and GigaChat indent[:-indent_factor] work. jinja : keep filters/tests outside unary operands Unary +/- must bind only the primary/postfix operand so -n|abs is (-n)|a",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.815-beta",
-      "project": "unsloth",
-      "version": "v0.1.815-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.815-beta",
-      "published_at": "2026-09-23T14:51:56Z",
-      "body_excerpt": "You can now run Qwen-Image-2.1 locally with Unsloth! This release also includes custom Agent Skills, and easier chat/project management. It also brings 2x faster reasoning blocks (60 FPS vs 30 FPS), more reliable training, and improved Linux installs and updates. Qwen Image 2.1 Guide Highlights Fast FP8 Qwen-Image-2.1 + diffusers update + GGUF fixes Qwen-Image-2.1 works for image editing and image",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11136",
-      "project": "llama-cpp",
-      "version": "b11136",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11136",
-      "published_at": "2026-09-23T14:42:03Z",
-      "body_excerpt": "server: accept OpenAI video_url content type and data: video URIs (#27921) The OpenAI chat completions API specifies content part type \"video_url\" with a {\"url\": ...} object, and clients typically send data: URIs (e.g. data:video/mp4;base64,...). The llama-server only accepted the non-standard \"input_video\" type and rejected data: URIs for video (accept_base64_uri=false), so any OpenAI-conformant ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11135",
-      "project": "llama-cpp",
-      "version": "b11135",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11135",
-      "published_at": "2026-09-23T14:05:30Z",
-      "body_excerpt": "server: Dedup the draft HF model via dedup-cache-models (#27934) server: Dedup the draft HF model via dedup-cache-models Fixes #27846 server: avoid capturing structured binding in lambda Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) ",
       "type": "tool"
     }
   ]
