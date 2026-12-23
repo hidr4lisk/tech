@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-22T22:51:38Z",
+  "updated_at": "2026-12-23T05:29:51Z",
   "items": [
+    {
+      "id": "simonw-2026-12-22-using-opentelemetry-traces-in-datasette-to-fix-slow-sql-data",
+      "source": "simonw",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "published_at": "2026-12-22T23:58:27Z",
+      "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow ",
+      "tags": [
+        "simonw"
+      ]
+    },
+    {
+      "id": "simonw-2026-12-22-datasette-export-database-03a3",
+      "source": "simonw",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "published_at": "2026-12-22T23:57:20Z",
+      "summary": "Release: datasette-export-database 0.3a3\n        \n\nFixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into a",
+      "tags": [
+        "simonw"
+      ]
+    },
+    {
+      "id": "simonw-2026-12-22-llm-anthropic-032",
+      "source": "simonw",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "published_at": "2026-12-22T23:53:09Z",
+      "summary": "Release: llm-anthropic 0.32\n        \n\nAdded models claude-opus-5.6 and claude-sonnet-5.6 #110\n\n\n    \n    \n        Tags: llm, anthropic, claude",
+      "tags": [
+        "simonw"
+      ]
+    },
     {
       "id": "simonw-2026-12-21-quoting-artificial-analysis",
       "source": "simonw",
@@ -54,6 +87,17 @@
       "summary": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption",
       "tags": [
         "meta"
+      ]
+    },
+    {
+      "id": "simonw-2026-12-21-fetching-and-streaming-user-provided-urls-with-safehttpx",
+      "source": "simonw",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "published_at": "2026-12-21T04:55:00Z",
+      "summary": "Research: Fetching and streaming user-provided URLs with safehttpx\n        Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.\nYou need to consider attacks like Server-side",
+      "tags": [
+        "simonw"
       ]
     },
     {
@@ -156,17 +200,6 @@
       ]
     },
     {
-      "id": "simonw-2026-12-17-uk-mountains-in-the-grand-canyon",
-      "source": "simonw",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "published_at": "2026-12-17T22:32:19Z",
-      "summary": "Tool: UK mountains in the Grand Canyon\n        When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the lar",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
       "id": "huggingface-2026-12-17-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo",
       "source": "huggingface",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -222,28 +255,6 @@
       ]
     },
     {
-      "id": "simonw-2026-12-16-xkcd-3338-internet-friends",
-      "source": "simonw",
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "published_at": "2026-12-16T22:17:40Z",
-      "summary": "xkcd 3338: Internet Friends\nToday's xkcd is beautiful, and worth spending some time with (it's a long one).\n\n    Via Lobste.rs\n\n\n    Tags: internet-history, xkcd, ai, generative-ai, llms",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-16-california-brown-pelican",
-      "source": "simonw",
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "published_at": "2026-12-16T16:35:00Z",
-      "summary": "California Brown Pelican, in Pillar Point Harbor, CA, USIt's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should hav",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
       "id": "google-2026-12-16-advancing-frontier-cyber-defense-with-gemini-titanium",
       "source": "google",
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -285,17 +296,6 @@
       "summary": "",
       "tags": [
         "huggingface"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-14-sqlite-utils-44",
-      "source": "simonw",
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "published_at": "2026-12-14T22:41:58Z",
-      "summary": "Release: sqlite-utils 4.4\n        \ntable.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes",
-      "tags": [
-        "simonw"
       ]
     },
     {

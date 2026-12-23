@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-22T22:51:44Z",
+  "updated_at": "2026-12-23T05:29:57Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13642",
+      "project": "llama-cpp",
+      "version": "b13642",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
+      "published_at": "2026-12-23T04:23:49Z",
+      "body_excerpt": "opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift, and 32-bit row index math in kernel_fwht (#35030) opencl: add CPY f32 -> q8_0/q4_0 for the KV cache shift Assisted-by: Claude Code opencl: use 32-bit row index math in kernel_fwht Assisted-by: Claude Code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13641",
+      "project": "llama-cpp",
+      "version": "b13641",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+      "published_at": "2026-12-23T04:09:08Z",
+      "body_excerpt": "opencl : make build_program_from_source_ex internal and cache remaining ops (#35535) opencl : cache leftover flash-attention programs on disk Assisted-by: Grok 4.7 opencl : make build_program_from_source_ex internal and cache remaining ops Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Li",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13640",
+      "project": "llama-cpp",
+      "version": "b13640",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
+      "published_at": "2026-12-23T03:50:39Z",
+      "body_excerpt": "opencl: support COL2IM_1D (#35542) Assisted-by: ChatGPT Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13639",
+      "project": "llama-cpp",
+      "version": "b13639",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+      "published_at": "2026-12-23T03:35:42Z",
+      "body_excerpt": "CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149) CUDA: decode UE4M3 and F8_E4M3 to fp32 without ldexpf The software fallback in ggml_cuda_ue4m3_to_fp32 and ggml_cuda_f8_e4m3_to_fp32 calls ldexpf with branches per value. Building the fp32 bits directly matches the CPU helpers bit-for-bit on all 256 inputs and speeds up MUL_MAT on RX 7800 XT by 11-22% for NVFP4 and 20-93% for",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13638",
       "project": "llama-cpp",
@@ -1627,7 +1663,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: e34a41955f506aeb1190dd3972f54bd480cdf969 Date: 2026-12-22T14:56:13Z Subject: chore(deps): tidy go.mod after the module bumps This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 187a274d4878ba43e06b7ee6343ed3a43d5152be Date: 2026-12-23T03:46:23Z Subject: fix(ci): install Python for the Windows llama.cpp build This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
