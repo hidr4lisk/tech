@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-23T05:29:57Z",
+  "updated_at": "2026-12-23T13:25:32Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13656",
+      "project": "llama-cpp",
+      "version": "b13656",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+      "published_at": "2026-12-23T12:29:34Z",
+      "body_excerpt": "webgpu: fix CI, destroy the device before the driver cleans up at exit (#35135) webgpu: fix CI, destroy the device before the driver cleans up at exit The device was never destroyed, so it was still alive when the driver cleaned up at exit. Since the NVIDIA 620 driver, programs often crash there after their work is done. Destroy it from an atexit handler. It is registered once the driver is loaded",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13655",
+      "project": "llama-cpp",
+      "version": "b13655",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
+      "published_at": "2026-12-23T11:38:22Z",
+      "body_excerpt": "jinja : implement str.isalnum() (#35654) jinja : implement str.isalnum() The Relic-Y2K-20B-Chat chat template calls it on tool schema keys, so a request with an array or object tool parameter failed with HTTP 500. ASCII only, like the byte-based string iteration. Assisted-by: Claude jinja : move isalnum check into jinja::string Add string::is_alphanumeric() next to is_uppercase() and is_lowercase(",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13654",
+      "project": "llama-cpp",
+      "version": "b13654",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654",
+      "published_at": "2026-12-23T11:21:19Z",
+      "body_excerpt": "imatrix : guard collect_imatrix against ops without sources (#35666) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13649",
+      "project": "llama-cpp",
+      "version": "b13649",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13649",
+      "published_at": "2026-12-23T09:33:38Z",
+      "body_excerpt": "metal: fix misaligned matrix loads in mul_mm (#35659) The mul_mm kernels load src0 and src1 through matrix types, which need 16-byte aligned addresses for float and 8-byte for half and bfloat. Use the existing element-wise path when an address or a stride is not aligned, for MUL_MAT and MUL_MAT_ID. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI e",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13648",
+      "project": "llama-cpp",
+      "version": "b13648",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13648",
+      "published_at": "2026-12-23T08:54:38Z",
+      "body_excerpt": "CUDA: avoid cublasSgemmBatched on misaligned OUT_PROD matrices (#35572) cublasSgemmBatched gets its matrix pointers from device memory, so it can not check their alignment on the host. A src0 view that is not 16-byte aligned, with a broadcast, aborts with \"misaligned address\". Run one cublasSgemm per matrix when a pointer or a batch stride is not 16-byte aligned. The same loop handles the single m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13647",
+      "project": "llama-cpp",
+      "version": "b13647",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13647",
+      "published_at": "2026-12-23T08:38:39Z",
+      "body_excerpt": "CUDA: avoid cublasGemmBatchedEx when batch pointers are not 16-byte aligned (#35567) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13646",
+      "project": "llama-cpp",
+      "version": "b13646",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13646",
+      "published_at": "2026-12-23T08:16:46Z",
+      "body_excerpt": "openvino: CI fixes, multimodal, MoE and recurrent model updates. (#35655) openvino: optionally run the GPU lookup of weight tables in host memory, such as token_embd, on the CPU openvino: add GGML_OPENVINO_NPU_DECODE_CONFIG for NPU decode-only properties Assisted-by: Claude Opus 5.5 openvino: take the NPU decode hint from GGML_OPENVINO_NPU_CONFIG docs : note the NPU decode hint side effects openvi",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13645",
+      "project": "llama-cpp",
+      "version": "b13645",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13645",
+      "published_at": "2026-12-23T07:58:55Z",
+      "body_excerpt": "vulkan: one-warp mul_mat_id tiles for Adreno with cooperative matrix (#35601) With cooperative matrix enabled on Adreno, the medium mul_mat_id tiles still use two 64x64 warps, which need more than the 32 KB of shared memory the device has. The shared memory check then disables mul_mat_id and the MoE expert matmuls fall back to the CPU. Use the same one-warp tile the dense path already uses for mul",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13644",
+      "project": "llama-cpp",
+      "version": "b13644",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13644",
+      "published_at": "2026-12-23T07:44:39Z",
+      "body_excerpt": "vulkan: submit more often on Qualcomm to stay under the GPU timeout (#35596) A pp512 graph was batched into submissions of 100-800 GFLOP, which take several seconds on Adreno. The GPU is reset (device lost) once one submission runs for about two seconds, so prompts of 128+ tokens crashed on the 840 and hung on X1. Cap the work per submission like the weaker AMD GPUs. Website: Attestations: macOS/i",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13643",
+      "project": "llama-cpp",
+      "version": "b13643",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13643",
+      "published_at": "2026-12-23T07:30:47Z",
+      "body_excerpt": "server : reject out-of-range id_slot in slot actions (#34510) (#34531) server : reject out-of-range id_slot in slot actions (#34510) Assisted-by: Claude Opus 5.5 server : fold invalid slot id check into test_slot_erase Assisted-by: Claude Opus 5.5 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13642",
       "project": "llama-cpp",
@@ -1663,7 +1753,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 187a274d4878ba43e06b7ee6343ed3a43d5152be Date: 2026-12-23T03:46:23Z Subject: fix(ci): install Python for the Windows llama.cpp build This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: fa2383f929bf361797c7ce0aa6681e62cda891e5 Date: 2026-12-23T11:03:42Z Subject: fix(router): count the global quota once for a routed request This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -4536,6 +4626,15 @@
       "published_at": "2026-11-26T11:48:37Z",
       "body_excerpt": "CUDA: fix ROCm CI, do not pick the tile FA kernel for DKQ 576 with a GQA ratio not divisible by 4 (#33045) CUDA: flash attention tile kernel for DKQ 576 with a GQA ratio of 2 The tile kernel for 576/512 only had variants for GQA ratios that are multiples of 4, while the kernel selection accepts any ratio from 2, so an MLA attention with a ratio of 2 aborted on GPUs that use the tile kernel, such a",
       "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-ADEPT",
+      "project": "nvidia",
+      "version": "ADEPT",
+      "url": "https://huggingface.co/nvidia/ADEPT",
+      "published_at": "2026-11-26T09:54:50Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-v1.1.0",
@@ -16109,69 +16208,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11160",
       "published_at": "2026-09-24T13:50:41Z",
       "body_excerpt": "vulkan: int8 coopmat1 matmul implementation for AMD RDNA3 and RDNA4 (#27952) vulkan: add int8 coopmat quantized matmul shader apply scales inline use scalar sums probe and directly access coopmat values instead of going through shmem add q8_0 support add BK_STEP to shader, default to 2 use larger workgroups double buffering preload scales coopmat load first, then wmma use float for scales add fast",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11159",
-      "project": "llama-cpp",
-      "version": "b11159",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11159",
-      "published_at": "2026-09-24T12:37:51Z",
-      "body_excerpt": "vulkan: handle misalignment in conv_2d and conv_3d (#29365) vulkan: handle misalignment in conv_2d and conv_3d fix test-backend-ops print Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11158",
-      "project": "llama-cpp",
-      "version": "b11158",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11158",
-      "published_at": "2026-09-24T11:40:07Z",
-      "body_excerpt": "vulkan: tune KHR cooperative matrix support for Adreno GPUs (#29328) Enable coopmat support for Vulkan backend Fixed the mul_mat_s Removed the debug statement Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu a",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11157",
-      "project": "llama-cpp",
-      "version": "b11157",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11157",
-      "published_at": "2026-09-24T08:45:04Z",
-      "body_excerpt": "cuda : add conv3d with implicit GEMM (#29137) cuda : add conv3d with implicit GEMM cuda : refine conv3d implicit GEMM and handle empty kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ub",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11156",
-      "project": "llama-cpp",
-      "version": "b11156",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11156",
-      "published_at": "2026-09-24T08:08:15Z",
-      "body_excerpt": "model : add Ling 3.0 VL support (#29151) model : fold Ling 3.0 VL into the BailingMoeV3 architecture Assisted-by: Scout model : keep shared NORM rope list intact when gating bailingmoe3 on mrope sections --------- Co-authored-by: aetherbird Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11155",
-      "project": "llama-cpp",
-      "version": "b11155",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11155",
-      "published_at": "2026-09-24T07:39:41Z",
-      "body_excerpt": "server,common : fix the GCC 12 stringop-overread false positive (again) (#29325) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11154",
-      "project": "llama-cpp",
-      "version": "b11154",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11154",
-      "published_at": "2026-09-24T06:48:25Z",
-      "body_excerpt": "test-save-load-state : print a per-model results table in --models mode (#29316) test-save-load-state : print a per-model results table in --models mode in --models mode the output was very heavy: every model printed its token dumps, per-test headers and PASS lines. instead, silence all logging except the table itself (common_log_set_verbosity_thold(0) leaves only LOG / LOG_LEVEL_OUTPUT) and print",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11153",
-      "project": "llama-cpp",
-      "version": "b11153",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11153",
-      "published_at": "2026-09-24T06:13:45Z",
-      "body_excerpt": "hexagon: reject MUL_MAT_ID when src1 precision is F32 (#29348) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 librar",
       "type": "tool"
     }
   ]
