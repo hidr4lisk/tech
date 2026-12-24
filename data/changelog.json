@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-23T22:42:52Z",
+  "updated_at": "2026-12-24T05:33:03Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13683",
+      "project": "llama-cpp",
+      "version": "b13683",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
+      "published_at": "2026-12-24T05:27:49Z",
+      "body_excerpt": "opencl : fix remaining warm program cache misses (#35699) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubunt",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13682",
+      "project": "llama-cpp",
+      "version": "b13682",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
+      "published_at": "2026-12-24T05:12:11Z",
+      "body_excerpt": "opencl : fix Adreno 830 invalid work-group size in q6_K tiled GEMM (#31485) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
+      "type": "tool"
+    },
+    {
+      "id": "ollama-v0.40.26-rc1",
+      "project": "ollama",
+      "version": "v0.40.26-rc1",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+      "published_at": "2026-12-24T04:43:37Z",
+      "body_excerpt": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in openai: buffer streamed Responses API text and reasoning by item by @jmorganca in parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in openai: accept blank tool call arguments by @milennalim in docs: clarify cloud model authentication by @ParthSareen in nemochonk: ad",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13681",
+      "project": "llama-cpp",
+      "version": "b13681",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+      "published_at": "2026-12-24T02:35:47Z",
+      "body_excerpt": "llama : gather DFlash target features on the target device (#35642) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13680",
+      "project": "llama-cpp",
+      "version": "b13680",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13680",
+      "published_at": "2026-12-24T02:15:04Z",
+      "body_excerpt": "hex-gdn: use widening multiply on qf16 add result in f16 output path (#34902) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13679",
+      "project": "llama-cpp",
+      "version": "b13679",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13679",
+      "published_at": "2026-12-24T01:57:36Z",
+      "body_excerpt": "CUDA: trim unused ncols2 FA instantiations (#35697) Skip compiling unused ncols2 variants for niche head sizes: DKQ=40, 72, 112: keep ncols2=1 only (MHA/vision/audio towers) DKQ=80: keep ncols2=1, 4, 8 (Pythia/vision/wav2vec2, EXAONE/Danube2, Borealis) DKQ=96: keep ncols2=1, 2 (Phi-3/GPT-NeoX/vision, Danube3) Reduces generated fattn-mma-f16 instantiations by 48 and guards ggml_cuda_flash_attn_ext_",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13678",
+      "project": "llama-cpp",
+      "version": "b13678",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13678",
+      "published_at": "2026-12-23T23:47:59Z",
+      "body_excerpt": "opencl: support PAD_REFLECT_1D (#35692) Keep contiguous F32 reflection padding on OpenCL. Preserve regular PAD when an older external pad.cl lacks the reflection kernel. Assisted-by: Dot Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.0",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13677",
+      "project": "llama-cpp",
+      "version": "b13677",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+      "published_at": "2026-12-23T23:29:57Z",
+      "body_excerpt": "opencl : fix startup with older Android drivers (#35515) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13676",
+      "project": "llama-cpp",
+      "version": "b13676",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+      "published_at": "2026-12-23T23:09:24Z",
+      "body_excerpt": "vulkan: keep unused FA shared arrays 16-byte aligned (#35717) kvsh and Qf shrink to a single 8-byte element when they are unused, which can leave the shared arrays declared after them misaligned for coopmat loads and stores. Keep two elements, as the flip shader does. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramewor",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13675",
+      "project": "llama-cpp",
+      "version": "b13675",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+      "published_at": "2026-12-23T22:50:30Z",
+      "body_excerpt": "jinja : support count argument in string replace (#35652) jinja : support count argument in string replace Assisted-by: Claude Opus 5.6 jinja : keep negative replace count and reserve exact length Assisted-by: Claude Opus 5.6 --------- Co-authored-by: Arnav123-s Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linu",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13673",
       "project": "llama-cpp",
@@ -133,7 +223,7 @@
       "version": "v0.1.941-beta",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.941-beta",
       "published_at": "2026-12-23T14:12:48Z",
-      "body_excerpt": "You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming! Highlights Git in chat lets you commit, push, switch branches and browse the commit history 2.8x Faster Muse Glim",
+      "body_excerpt": "You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming! Highlights Git in chat lets you commit, push, switch branches & browse commit histories 2.8x Faster Muse Glimmer ",
       "type": "tool"
     },
     {
@@ -1888,7 +1978,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 776697ba60ec2479ce2036627f113fc9f4cfb20c Date: 2026-12-23T18:29:47Z Subject: feat(llama-cpp): optimize MXFP4 expert decoding on NVIDIA GB10 (#14115) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 9d4d8204ae1c6baebeecacc59ad74d4e0404a4da Date: 2026-12-24T03:13:55Z Subject: test(llama-cpp): point the 0240 test overlay at the fusion test file This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16181,96 +16271,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11177",
       "published_at": "2026-09-25T05:54:17Z",
       "body_excerpt": "CUDA: fuse RMS_NORM + SCALE into one kernel (#29393) #28068 builds the GDN q/k l2norm as ggml_scale(ggml_rms_norm(x, eps/n), 1/sqrt(n)). This adds 2 SCALE nodes per GDN layer, 96 extra kernel launches per ubatch on Qwen3.8-27B (48 GDN layers). The extra kernels take no measurable GPU time, but each launch has a host/driver cost. It is small with plain batch processing and about 10x larger with dra",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.40.0-rc0",
-      "project": "ollama",
-      "version": "v0.40.0-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0-rc0",
-      "published_at": "2026-09-25T03:31:52Z",
-      "body_excerpt": "What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. During the pre-release we will be testing and enabling additional models. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.40.0-rc2",
-      "project": "ollama",
-      "version": "v0.40.0-rc2",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0-rc2",
-      "published_at": "2026-09-25T03:31:52Z",
-      "body_excerpt": "What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. During the pre-release we will be testing and enabling additional models. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.40.0-rc3",
-      "project": "ollama",
-      "version": "v0.40.0-rc3",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0-rc3",
-      "published_at": "2026-09-25T03:31:52Z",
-      "body_excerpt": "What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. Additional models include gemma4, qwen3.6 and qwen3.5 Decision models are now available on MLX as well: Nimble tev1 clef clef-flash We will continue testing and enabling additional models. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.40.0-rc5",
-      "project": "ollama",
-      "version": "v0.40.0-rc5",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0-rc5",
-      "published_at": "2026-09-25T03:31:52Z",
-      "body_excerpt": "What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. Additional models include gemma4, qwen3.6 and qwen3.5 Decision models are now available on MLX as well: Nimble tev1 clef clef-flash We will continue testing and enabling additional models. Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.40.0",
-      "project": "ollama",
-      "version": "v0.40.0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.0",
-      "published_at": "2026-09-25T03:31:52Z",
-      "body_excerpt": "What's Changed Models run on MLX on Apple Silicon by default In this release, on Apple Silicon devices, model architectures supported by the MLX runtime will automatically run on MLX. Additional models include gemma4, qwen3.6 and qwen3.5 Decision models are now available on MLX as well: Nimble tev1 clef clef-flash MLX now has support for an embedding model: embeddinggemma-2 We will continue testin",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11175",
-      "project": "llama-cpp",
-      "version": "b11175",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11175",
-      "published_at": "2026-09-25T03:04:33Z",
-      "body_excerpt": "hexagon: add q5_k quant type support (#29123) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11174",
-      "project": "llama-cpp",
-      "version": "b11174",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11174",
-      "published_at": "2026-09-25T02:40:13Z",
-      "body_excerpt": "hexagon: use DMA for contiguous dim1 CONCAT (#29404) hexagon: use DMA for contiguous dim1 CONCAT Assisted-by: OpenCode hexagon: update CONCAT DMA for DMA64 Assisted-by: OpenCode Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11173",
-      "project": "llama-cpp",
-      "version": "b11173",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11173",
-      "published_at": "2026-09-25T00:06:07Z",
-      "body_excerpt": "metal : fix graph capture and handle empty graphs (#29390) return early when the graph has no nodes drop the redundant reset of capture_compute: the decrement at the top of the function already transitions the counter from 0 to -1, so a capture happens exactly once hint at METAL_CAPTURE_ENABLED=1 in the capture error message pass capture_compute == 0 (not the raw counter) as use_capture to ggml_me",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11172",
-      "project": "llama-cpp",
-      "version": "b11172",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11172",
-      "published_at": "2026-09-24T23:35:07Z",
-      "body_excerpt": "metal : optimize sparse FA + clean-up (#29377) metal : cache sparse FA indices in shared memory Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp metal : simplify shared memory size calculation Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp pi : update general metal : unroll sparse index load Assisted-by: pi:llama.cpp/DeepSeek-V4-Flash-Vision-Exp Website: Attestations: macOS/iOS: macO",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11171",
-      "project": "llama-cpp",
-      "version": "b11171",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11171",
-      "published_at": "2026-09-24T23:07:28Z",
-      "body_excerpt": "sync : ggml (#29396) ggml : bump version to 0.25.2 (ggml/1642) ggml : fix ubsan error in (ggml/1644) ggml : bump version to 0.25.3 (ggml/1645) sync : ggml Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64",
       "type": "tool"
     }
   ]
