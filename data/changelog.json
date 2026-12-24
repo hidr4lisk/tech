@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-24T05:33:03Z",
+  "updated_at": "2026-12-24T13:32:21Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13689",
+      "project": "llama-cpp",
+      "version": "b13689",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689",
+      "published_at": "2026-12-24T13:19:40Z",
+      "body_excerpt": "model : set n_rot for plamo2 (#35789) The first layer of PLaMo 2 has no attention heads, so the loader leaves n_rot at 0, RoPE is skipped and the first decode aborts on the unused position input. Set n_rot from the head size next to the key and value lengths, and put the recurrent layer first in the test model so that test-llama-archs covers this layout. Assisted-by: Claude Website: Attestations: ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13688",
+      "project": "llama-cpp",
+      "version": "b13688",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688",
+      "published_at": "2026-12-24T13:02:10Z",
+      "body_excerpt": "models : add GLM-5.4 text support (#35707) models : add GLM-5.4 text support Assisted-by: Codex glm-loop : place shared layers once and gather selected keys on decode Use the physical layer count for GPU placement and fitting. Keep the second pass on its source device with the same RoPE scaling. Gather packed keys before appending the window for single-token decode and bound the sparse attention m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13687",
+      "project": "llama-cpp",
+      "version": "b13687",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+      "published_at": "2026-12-24T12:48:01Z",
+      "body_excerpt": "vulkan: add Intel Xe2 int8 coopmat matmul support (#35560) vulkan: add Intel B70 int8 cm1 matmul support code improvements code improvements Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13685",
+      "project": "llama-cpp",
+      "version": "b13685",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13685",
+      "published_at": "2026-12-24T12:27:17Z",
+      "body_excerpt": "ggml : add HGGC backend (#34899) ggml : add PPU backend Enable PPU inference through the HGGC runtime and ACBLAS. Reuse CUDA kernels with backend registration, build support and fallbacks for NVIDIA-only paths. Assisted-by: Qoder ggml : rename PPU backend to HGGC Name the backend after the HGGC runtime rather than the PPU hardware. Update build options, vendor guards and backend discovery without ",
+      "type": "tool"
+    },
+    {
+      "id": "unsloth-v0.1.942-beta",
+      "project": "unsloth",
+      "version": "v0.1.942-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.942-beta",
+      "published_at": "2026-12-24T11:42:49Z",
+      "body_excerpt": "You can now work in your own folders, then commit, push and browse your Git history without leaving the chat. A new side panel keeps your files, changes and side chats next to the conversation, and Activity brings everything about a chat together in one place. There's lots more coming! Highlights Git in chat lets you commit, push, switch branches & browse commit histories 2.8x Faster Muse Glimmer ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13683",
       "project": "llama-cpp",
@@ -1978,7 +2023,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 9d4d8204ae1c6baebeecacc59ad74d4e0404a4da Date: 2026-12-24T03:13:55Z Subject: test(llama-cpp): point the 0240 test overlay at the fusion test file This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 9c619d099ca7e665ea942c1aae99c8e721e3354f Date: 2026-12-24T10:24:56Z Subject: test(addons): list the new path specs in the inventory This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16253,24 +16298,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11179",
       "published_at": "2026-09-25T13:41:37Z",
       "body_excerpt": "[SYCL] support sparse FA (#28796) fix conflict fix format issue rm unused code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11178",
-      "project": "llama-cpp",
-      "version": "b11178",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11178",
-      "published_at": "2026-09-25T11:16:00Z",
-      "body_excerpt": "musa: fix PH1 (MTT S5000) operator failures and build issues (#29193) musa: use 16-byte copies for MUSA like sm_70+ ggml_cuda_get_max_cpy_bytes() derives the copy width from __CUDA_ARCH__. mcc never defines it, so MUSA fell into the generic branch and returned 8 bytes instead of the 16 bytes that every sm_70+ target gets. The value sizes the per-thread copy unit of the FlashAttention K/V staging c",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11177",
-      "project": "llama-cpp",
-      "version": "b11177",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11177",
-      "published_at": "2026-09-25T05:54:17Z",
-      "body_excerpt": "CUDA: fuse RMS_NORM + SCALE into one kernel (#29393) #28068 builds the GDN q/k l2norm as ggml_scale(ggml_rms_norm(x, eps/n), 1/sqrt(n)). This adds 2 SCALE nodes per GDN layer, 96 extra kernel launches per ubatch on Qwen3.8-27B (48 GDN layers). The extra kernels take no measurable GPU time, but each launch has a host/driver cost. It is small with plain batch processing and about 10x larger with dra",
       "type": "tool"
     }
   ]
