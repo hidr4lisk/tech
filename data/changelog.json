@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T05:20:09Z",
+  "updated_at": "2026-12-25T13:23:34Z",
   "releases": [
+    {
+      "id": "vllm-v0.36.0",
+      "project": "vllm",
+      "version": "v0.36.0",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+      "published_at": "2026-12-25T10:21:27Z",
+      "body_excerpt": "v0.36.0 Highlights This release features 1,055 commits from 427 contributors (107 new)! New models & multimodal support: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVFP4 and DGX Spark recipes (#71659, #71866, #60650, #74366); Amazon-FMR Ergo on NVIDIA and AMD MI350X/MI355X with Hopper Humming MXFP4xBlockFP8, fused QK-norm/RoPE/KV-insert, and specialized decode (#71117, #71232, #7",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13710",
+      "project": "llama-cpp",
+      "version": "b13710",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
+      "published_at": "2026-12-25T05:44:15Z",
+      "body_excerpt": "opencl : add CONV_3D GMEM bin kernel (#32269) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13709",
       "project": "llama-cpp",
@@ -2203,7 +2221,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 61751207d9feb5e7a9d685f9f1a14ee1e62dce0e Date: 2026-12-25T01:59:34Z Subject: test(ui): count the 43 switches in the speed row specs This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 4e185baf41f04fd0fe72ec7981de5c278b7452ef Date: 2026-12-25T12:14:28Z Subject: fix(llama-cpp): give the huge-page hint of a state save only when huge pages are free This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16325,42 +16343,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11201",
       "published_at": "2026-09-26T16:39:56Z",
       "body_excerpt": "Revert \"Change max context length for auto-fitting with unified KV (#28849)\" (#29437) This reverts commit b04d4e567cd2fb8d2ded6e17d38dbbcfafe29063. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulka",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11200",
-      "project": "llama-cpp",
-      "version": "b11200",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11200",
-      "published_at": "2026-09-26T10:24:41Z",
-      "body_excerpt": "jinja : implement sameas test (#29448) implement sameas test add tests Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11199",
-      "project": "llama-cpp",
-      "version": "b11199",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11199",
-      "published_at": "2026-09-26T10:00:00Z",
-      "body_excerpt": "jinja : fix compile error (#29468) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CUDA 13) -",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11195",
-      "project": "llama-cpp",
-      "version": "b11195",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11195",
-      "published_at": "2026-09-26T08:27:10Z",
-      "body_excerpt": "ggml-cpu: tiled mul_mat for k-quants (#27851) Added tiled mul_mat. For each mul_mat_one_chunk, quants are unpacked into (max) 256x256 tiles of int8, one routine per quent. Then microkernel computes 16x16 tiles before writing out 256x256 float reults to main memory. Tests/benches in tests/test-tiled-mulmat.cpp. 3-6x speed improvement for large matmul, break even at 4096x64 64x4096, 80% performance ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11194",
-      "project": "llama-cpp",
-      "version": "b11194",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11194",
-      "published_at": "2026-09-26T07:39:57Z",
-      "body_excerpt": "opencl: add A8 Q8_0 non-MoE dp4a binary kernel (#29439) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubu",
       "type": "tool"
     }
   ]
