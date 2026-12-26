@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26T05:16:56Z",
+  "updated_at": "2026-12-26T12:42:01Z",
   "items": [
+    {
+      "id": "simonw-2026-12-26-quoting-sholto-douglas-anthropic",
+      "source": "simonw",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "published_at": "2026-12-26T05:10:47Z",
+      "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are mak",
+      "tags": [
+        "simonw"
+      ]
+    },
     {
       "id": "simonw-2026-12-25-pelican-brass-band-christmas-carols",
       "source": "simonw",
@@ -151,17 +162,6 @@
       "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "published_at": "2026-12-19T21:53:24Z",
       "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded",
-      "tags": [
-        "simonw"
-      ]
-    },
-    {
-      "id": "simonw-2026-12-18-datasette-unsafe-root-for-all-01a0",
-      "source": "simonw",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "published_at": "2026-12-18T15:33:37Z",
-      "summary": "Release: datasette-unsafe-root-for-all 0.1a0\n        A really simple Datasette plugin - here's the full implementation:\nfrom datasette import hookimpl\n\n@hookimpl\ndef actor_from_request():\n    return {\"id\": \"root\"}\n\nI fou",
       "tags": [
         "simonw"
       ]

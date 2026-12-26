@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-26T05:17:02Z",
+  "updated_at": "2026-12-26T12:42:09Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13721",
+      "project": "llama-cpp",
+      "version": "b13721",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+      "published_at": "2026-12-26T09:58:49Z",
+      "body_excerpt": "sycl: enable XMX ESIMD kernels on Panther Lake and Wildcat Lake (#35073) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13718",
       "project": "llama-cpp",
@@ -2275,7 +2284,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 30f41f7019e3c77fa746f8ba1fa3e912db2a3bbe Date: 2026-12-25T22:15:41Z Subject: docs(llama-cpp): add the GB10 numbers of 0146 and 0327 This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 88a76c144ed74e7277d3d3b990f806209bc965d5 Date: 2026-12-26T11:23:49Z Subject: fix(ui): keep the fallback for a settings group the server lacks This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16289,60 +16298,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11214",
       "published_at": "2026-09-27T12:45:21Z",
       "body_excerpt": "HIP: Enable fattn-mma kernel on cdna for dkq > 256 for large batch sizes (#28907) HIP: Enable fattn-mma kernel on cdna for dkq > 256 for large batch sizes CI: hip-quality-check: ignore spills for very large mfma mma kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) U",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11213",
-      "project": "llama-cpp",
-      "version": "b11213",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11213",
-      "published_at": "2026-09-27T11:50:08Z",
-      "body_excerpt": "vulkan: fix argsort kernel selection for Adreno (#29469) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ub",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11212",
-      "project": "llama-cpp",
-      "version": "b11212",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11212",
-      "published_at": "2026-09-27T11:20:48Z",
-      "body_excerpt": "common : throw instead of abort on grammar without llguidance (#29516) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11211",
-      "project": "llama-cpp",
-      "version": "b11211",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11211",
-      "published_at": "2026-09-27T10:04:33Z",
-      "body_excerpt": "RPC: use RDMA completion channel to not spin (#29440) RPC: use RDMA completion queue to not spin add TODO for apple RDMA Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11209",
-      "project": "llama-cpp",
-      "version": "b11209",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11209",
-      "published_at": "2026-09-27T08:59:09Z",
-      "body_excerpt": "llama-bench : fix OOB access of hf_file (#29515) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) -",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11208",
-      "project": "llama-cpp",
-      "version": "b11208",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11208",
-      "published_at": "2026-09-27T07:56:00Z",
-      "body_excerpt": "hrm : fix layer placement of weight (#29512) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11207",
-      "project": "llama-cpp",
-      "version": "b11207",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11207",
-      "published_at": "2026-09-27T06:30:27Z",
-      "body_excerpt": "hexagon: support tiled Q4_0 and Q8_0 GET_ROWS (#29511) hexagon: support tiled Q4_0 and Q8_0 GET_ROWS hex-get-rows: fix macros hex-get-rows: use tiled HVX dequantization Assisted-by: OpenCode hex-get-rows: fix register spills and clean up checks for unsupported ops hex-get-rows: improve dma pipeline hex-get-rows: improve/simplify kernel selection logic hex-build: reenable vectorizer, didnt notice t",
       "type": "tool"
     }
   ]
