@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-25T22:38:08Z",
+  "updated_at": "2026-12-26T05:17:02Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13718",
+      "project": "llama-cpp",
+      "version": "b13718",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+      "published_at": "2026-12-26T01:58:01Z",
+      "body_excerpt": "sycl: Add kv_rows support for GGML_OP_FLASH_ATTN_EXT on SYCL (#33487) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 lib",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13717",
+      "project": "llama-cpp",
+      "version": "b13717",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+      "published_at": "2026-12-26T01:35:25Z",
+      "body_excerpt": "sycl: XMX enablement 4/4 - Dense enablement for on-line dequant (#32750) Co-authored-by: cwriter Co-authored-by: Titaniumtown Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ub",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13716",
+      "project": "llama-cpp",
+      "version": "b13716",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13716",
+      "published_at": "2026-12-26T00:26:01Z",
+      "body_excerpt": "sycl: pack short rows into one work-group for contiguous CONCAT along dimension 0 (#35253) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUD",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13714",
       "project": "llama-cpp",
@@ -2248,7 +2275,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 0042c8b9746d92ac164f378b5397ab09f3b4ce7b Date: 2026-12-25T19:13:44Z Subject: perf(llama-cpp): fuse the GDN close when attn_gate is its own tensor (0327) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 30f41f7019e3c77fa746f8ba1fa3e912db2a3bbe Date: 2026-12-25T22:15:41Z Subject: docs(llama-cpp): add the GB10 numbers of 0146 and 0327 This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16316,24 +16343,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11207",
       "published_at": "2026-09-27T06:30:27Z",
       "body_excerpt": "hexagon: support tiled Q4_0 and Q8_0 GET_ROWS (#29511) hexagon: support tiled Q4_0 and Q8_0 GET_ROWS hex-get-rows: fix macros hex-get-rows: use tiled HVX dequantization Assisted-by: OpenCode hex-get-rows: fix register spills and clean up checks for unsupported ops hex-get-rows: improve dma pipeline hex-get-rows: improve/simplify kernel selection logic hex-build: reenable vectorizer, didnt notice t",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11206",
-      "project": "llama-cpp",
-      "version": "b11206",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11206",
-      "published_at": "2026-09-27T03:58:12Z",
-      "body_excerpt": "hexagon: support for backend sampler (#29502) hex-topk: trying to improve/cleanup the pipeline hex-sampling: add STEP op hex-sampler: add SUM op hex-sampler: update CPY to support sampling cases hex-binary: add support for chunking to handle large logits hex-argmax: super basic version of ARGMAX hex-binary: support for scalars in extended buffers hex-binary: fix wrong indexing for dim 1 broadcasts",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-prebuilt-wheels-cu13",
-      "project": "unsloth",
-      "version": "prebuilt-wheels-cu13",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/prebuilt-wheels-cu13",
-      "published_at": "2026-09-27T03:16:14Z",
-      "body_excerpt": "Prebuilt CUDA 13 wheels. Linux x86_64: flash-attn 2.8.4, built for PyTorch 2.13 and 2.14 on Python 3.13; causal-conv1d 1.7.0 and mamba-ssm 2.3.2.post1, built for PyTorch 2.10, 2.11 and 2.12 on Python 3.11, 3.12 and 3.13; 2.13 and 2.14 on Python 3.13. Windows x86_64: flash-attn 2.8.4, causal-conv1d 1.7.0 and mamba-ssm 2.3.2.post1, built for PyTorch 2.10, 2.11 and 2.12 on Python 3.11, 3.12 and 3.13;",
       "type": "tool"
     }
   ]
