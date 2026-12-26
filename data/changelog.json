@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-26T12:42:09Z",
+  "updated_at": "2026-12-26T21:34:07Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13723",
+      "project": "llama-cpp",
+      "version": "b13723",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+      "published_at": "2026-12-26T18:47:06Z",
+      "body_excerpt": "vulkan: use one subgroup reduction per token in GATED_DELTA_NET (#35618) The state update of a token is s' = gs + kdelta, where delta needs sum(gsk), and the attention output is sum(qs'). The shader reduced the two sums one after the other. Since sum(qs') = sum(gsq) + deltasum(kq), all sums can go through one vec3 reduction before delta is known. This also avoids a perf issue in the NVIDIA compile",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13722",
+      "project": "llama-cpp",
+      "version": "b13722",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+      "published_at": "2026-12-26T17:25:41Z",
+      "body_excerpt": "models(granite): skip residual scale = 1.0f (#35790) models(granite): skip residual scale = 1.0f Signed-off-by: Aaron Teo models(granite-switch): skip residual scale = 1.0f Signed-off-by: Aaron Teo models(granite): skip embedding scale = 1.0f Signed-off-by: Aaron Teo --------- Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiA",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13721",
       "project": "llama-cpp",
@@ -2284,7 +2302,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 88a76c144ed74e7277d3d3b990f806209bc965d5 Date: 2026-12-26T11:23:49Z Subject: fix(ui): keep the fallback for a settings group the server lacks This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: cbac2cce20b8fb25c3c112b4b830fe919b9a0ff8 Date: 2026-12-26T18:37:39Z Subject: perf(llama-cpp): run the down and inject rows of the Qwen4 mix in one launch This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16235,69 +16253,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11223",
       "published_at": "2026-09-27T22:03:23Z",
       "body_excerpt": "server : allow RANK pooling batch splitting for causal LLM rerankers (ie. Qwen3 and Qwen3-VL) (#28876) server : allow splitting RANK pooling for causal LLM rerankers Rerank models fall into two categories: bidirectional cross-encoders (BERT, etc.) that require all tokens in a single physical batch, and causal LLMs repurposed as rerankers (Qwen3, Qwen3-VL) that can use chunked prefill like any othe",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11222",
-      "project": "llama-cpp",
-      "version": "b11222",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11222",
-      "published_at": "2026-09-27T17:43:57Z",
-      "body_excerpt": "common : avoid side effects around params parsing (#29537) register --rpc unconditionally and call llama_supports_rpc() only from its handler print server \"initialization ...\" log after args are parsed Assisted-by: pi:llama.cpp/MiMo-V2.6-Flash-RL Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Li",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11221",
-      "project": "llama-cpp",
-      "version": "b11221",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11221",
-      "published_at": "2026-09-27T16:35:15Z",
-      "body_excerpt": "common : make string_split throw on invalid values (#29518) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11218",
-      "project": "llama-cpp",
-      "version": "b11218",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11218",
-      "published_at": "2026-09-27T14:58:46Z",
-      "body_excerpt": "jinja : add support for dict builtin (#29477) add support for dict builtin add tests Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11217",
-      "project": "llama-cpp",
-      "version": "b11217",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11217",
-      "published_at": "2026-09-27T14:33:56Z",
-      "body_excerpt": "opencl: refine bin kernel loading condition (#29503) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11216",
-      "project": "llama-cpp",
-      "version": "b11216",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11216",
-      "published_at": "2026-09-27T14:06:35Z",
-      "body_excerpt": "sycl: FWHT kernels for block widths above 512 (#29243) The SYCL FWHT covers 64 to 512 via the standard butterfly network, plus 384/640/768/1280 via the Kronecker/Paley construction added separately in Hadamard hint can produce (1024, 2048, 4096, 8192); those still fall through to the default case and run as a dense GEMM against the materialized rotation tensor, correct but O(n^2) instead of O(n lo",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11215",
-      "project": "llama-cpp",
-      "version": "b11215",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11215",
-      "published_at": "2026-09-27T13:33:13Z",
-      "body_excerpt": "CUDA: tune fp16 tile FlashAttention configs for head sizes 40-112 (#26289) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11214",
-      "project": "llama-cpp",
-      "version": "b11214",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11214",
-      "published_at": "2026-09-27T12:45:21Z",
-      "body_excerpt": "HIP: Enable fattn-mma kernel on cdna for dkq > 256 for large batch sizes (#28907) HIP: Enable fattn-mma kernel on cdna for dkq > 256 for large batch sizes CI: hip-quality-check: ignore spills for very large mfma mma kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) U",
       "type": "tool"
     }
   ]
