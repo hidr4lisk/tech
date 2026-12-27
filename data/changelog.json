@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-27T05:02:47Z",
+  "updated_at": "2026-12-27T12:54:00Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13731",
+      "project": "llama-cpp",
+      "version": "b13731",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731",
+      "published_at": "2026-12-27T12:22:19Z",
+      "body_excerpt": "CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 (#35989) CUDA: use strided batched GEMM for MUL_MAT broadcast across dim 3 When the batch pointers are not 16-byte aligned, a batched MUL_MAT with broadcast runs one cublasGemmEx per matrix (#35567). With src0 broadcast across dim 3 only, each dim 3 index is a plain strided batch, so it now takes one cublasGemmStridedBatchedEx per i",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13729",
+      "project": "llama-cpp",
+      "version": "b13729",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+      "published_at": "2026-12-27T06:10:55Z",
+      "body_excerpt": "vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl (#34121) vulkan: implement mmvq for iq2_xxs, iq2_xs, iq2_s, iq3_xxs, iq3_s and iq4_nl Assisted-by: Claude Opus 5.5 Assisted-by: OpenAI Codex (GPT-6) vulkan: keep single-token IQ2 and IQ3 mat-vec on the dequant path on AMD The IQ2/IQ3 mix in Qwen3.8-27B UD-IQ3_XXS regressed on an RX 6800 XT (RDNA2, RADV). Losses on ffn_dow",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13728",
       "project": "llama-cpp",
@@ -2347,7 +2365,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 497b46182b660e2d394f5ced5788373cd98fdb10 Date: 2026-12-27T04:23:21Z Subject: fix(ui): do not read the summary before the cluster mode is known This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: ec3609765570ea2440f965750009f5f36f098224 Date: 2026-12-27T11:49:12Z Subject: perf(llama-cpp): measure the MTP draft length on NVIDIA cards with their own memory This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16235,60 +16253,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11232",
       "published_at": "2026-09-28T14:22:18Z",
       "body_excerpt": "ggml-cpu: enable tiled flash attention for non-vector-multiple head dims on x86 (#29423) ggml-cpu: enable tiled flash attention for non-vector-multiple head dims on x86 add AVX2 support for masked loading and storing in simd_gemm_ukernel_tail ggml-cpu: fix FA softcap handling for padded KV tiles Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enab",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11229",
-      "project": "llama-cpp",
-      "version": "b11229",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11229",
-      "published_at": "2026-09-28T12:43:28Z",
-      "body_excerpt": "HIP: fix template skip for DKQ > 256 mfma kernels (#29559) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11228",
-      "project": "llama-cpp",
-      "version": "b11228",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11228",
-      "published_at": "2026-09-28T11:06:50Z",
-      "body_excerpt": "metal: support left and circular padding in GGML_OP_PAD (#29561) metal: support left and circular padding in GGML_OP_PAD Align Metal with CPU, CUDA and Vulkan: shift the source coordinates by the left paddings, wrap them around with the same wrap_around when circular, and read the source through nb00, which also fixes a right padding of a permuted source. A test case covers it. Drop the f32_4 kern",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11227",
-      "project": "llama-cpp",
-      "version": "b11227",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11227",
-      "published_at": "2026-09-28T09:29:57Z",
-      "body_excerpt": "context : do not re-reserve the scheduler when toggling causal_attn (#28751) context : do not re-reserve the scheduler when toggling causal_attn marks the scheduler to do a full re-reserve on every change of the flag. For vision inputs, this flag is flipped twice around each non-causal image chunk for Gemma models, resulting in two expensive passes per image. This is especially slow for multi-imag",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11226",
-      "project": "llama-cpp",
-      "version": "b11226",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11226",
-      "published_at": "2026-09-28T08:45:12Z",
-      "body_excerpt": "Enables Windows ARM64 build with MSVC cl.exe (#28362) can reproduce the issue vlad sees fix fma issue drop volatile fix volatile runtime task add arm flag if needed fix hsum compile error fix syntax in quants strengthen sve probing make the syntax fixes one liners remove debug code formatting remove macro for float drive down gcc instruction count support armec fix CI comments address CI comments ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11225",
-      "project": "llama-cpp",
-      "version": "b11225",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11225",
-      "published_at": "2026-09-28T08:11:09Z",
-      "body_excerpt": "tests : fix ggml init (#29554) tests : init ggml for test-recurrent-state-rollback cont : same for test-save-load-state cont : add to test-state-restore-fragmented + add TODOs Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11224",
-      "project": "llama-cpp",
-      "version": "b11224",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11224",
-      "published_at": "2026-09-28T07:06:08Z",
-      "body_excerpt": "vulkan: fix wrong results when a mul_mat reads a slice of a larger cache (#28956) vulkan: read the batch stride of an in place src0 from nb[2] A dim01 contiguous tensor can still be a view whose batches are strided by more than ne[1] rows, the first rows of a KV cache for example. Both the mat-vec and the matrix paths read such a tensor in place but passed ne00ne01 as the batch stride, so every he",
       "type": "tool"
     }
   ]
