@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-26T21:34:07Z",
+  "updated_at": "2026-12-27T05:02:47Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13728",
+      "project": "llama-cpp",
+      "version": "b13728",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
+      "published_at": "2026-12-27T04:13:34Z",
+      "body_excerpt": "SYCL: copy same-device tensors with a plain memcpy (#35865) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13727",
+      "project": "llama-cpp",
+      "version": "b13727",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
+      "published_at": "2026-12-27T03:34:04Z",
+      "body_excerpt": "sycl: decode IQ4_NL/IQ4_XS codes with bit logic instead of a table (#35201) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13726",
+      "project": "llama-cpp",
+      "version": "b13726",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13726",
+      "published_at": "2026-12-27T01:32:09Z",
+      "body_excerpt": "opencl : avoid direct clCreateBufferWithProperties call in Conv3D_GMEM (#35899) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUD",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13725",
+      "project": "llama-cpp",
+      "version": "b13725",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13725",
+      "published_at": "2026-12-27T00:00:06Z",
+      "body_excerpt": "common : fix --moe-cache-fit giving up early (#35961) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13724",
+      "project": "llama-cpp",
+      "version": "b13724",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13724",
+      "published_at": "2026-12-26T23:30:14Z",
+      "body_excerpt": "sycl: use DPAS for F16 KV decode on Xe2 at head size 128 (#35447) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librari",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13723",
       "project": "llama-cpp",
@@ -2302,7 +2347,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: cbac2cce20b8fb25c3c112b4b830fe919b9a0ff8 Date: 2026-12-26T18:37:39Z Subject: perf(llama-cpp): run the down and inject rows of the Qwen4 mix in one launch This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 497b46182b660e2d394f5ced5788373cd98fdb10 Date: 2026-12-27T04:23:21Z Subject: fix(ui): do not read the summary before the cluster mode is known This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16244,15 +16289,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11224",
       "published_at": "2026-09-28T07:06:08Z",
       "body_excerpt": "vulkan: fix wrong results when a mul_mat reads a slice of a larger cache (#28956) vulkan: read the batch stride of an in place src0 from nb[2] A dim01 contiguous tensor can still be a view whose batches are strided by more than ne[1] rows, the first rows of a KV cache for example. Both the mat-vec and the matrix paths read such a tensor in place but passed ne00ne01 as the batch stride, so every he",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11223",
-      "project": "llama-cpp",
-      "version": "b11223",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11223",
-      "published_at": "2026-09-27T22:03:23Z",
-      "body_excerpt": "server : allow RANK pooling batch splitting for causal LLM rerankers (ie. Qwen3 and Qwen3-VL) (#28876) server : allow splitting RANK pooling for causal LLM rerankers Rerank models fall into two categories: bidirectional cross-encoders (BERT, etc.) that require all tokens in a single physical batch, and causal LLMs repurposed as rerankers (Qwen3, Qwen3-VL) that can use chunked prefill like any othe",
       "type": "tool"
     }
   ]
