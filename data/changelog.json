@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-27T12:54:00Z",
+  "updated_at": "2026-12-27T21:59:27Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13735",
+      "project": "llama-cpp",
+      "version": "b13735",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+      "published_at": "2026-12-27T17:59:20Z",
+      "body_excerpt": "sampling: take top-k candidates straight from the logits when possible (#32458) sampling: take top-k candidates straight from the logits when possible sampling: pass k to set_logits at both call sites sampling: keep tied logits on the top-k fast path gemma-3-270m logits rounded to f16, k = 40: 486 -> 105 us per position, 283 us without the fast path Website: Attestations: macOS/iOS: macOS Apple Si",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13734",
+      "project": "llama-cpp",
+      "version": "b13734",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+      "published_at": "2026-12-27T17:43:45Z",
+      "body_excerpt": "CUDA: workaround for unroll bug in nvcc Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13733",
+      "project": "llama-cpp",
+      "version": "b13733",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+      "published_at": "2026-12-27T14:53:51Z",
+      "body_excerpt": "llama : opt-in BF16 activations () (#33975) llama : build the reserve graph in graph_build_reserve, without the scheduler llama : add type_act for BF16 activations, used for llama when the devices support it llama : BF16 activations for qwen35 and qwen35moe, with the gated delta net in F32 common : add --act-type llama-bench : add -at, --act-type llama : qwen35 MTP head in F32 with d2t, BF16 + F32",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13732",
+      "project": "llama-cpp",
+      "version": "b13732",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13732",
+      "published_at": "2026-12-27T14:31:58Z",
+      "body_excerpt": "CUDA: add mul_mat kernels for skinny matrices at few columns (#36014) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. gemv16: one src1 column with BF16 weights, 16",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13731",
       "project": "llama-cpp",
@@ -2365,7 +2401,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: ec3609765570ea2440f965750009f5f36f098224 Date: 2026-12-27T11:49:12Z Subject: perf(llama-cpp): measure the MTP draft length on NVIDIA cards with their own memory This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 71dc5905e3367d3bd307dac1c67fbde2161c8b53 Date: 2026-12-27T15:52:06Z Subject: docs(llama-cpp): list each Faster replies switch once in the engine settings table This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16154,105 +16190,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11240",
       "published_at": "2026-09-28T22:26:20Z",
       "body_excerpt": "server : support typed content (vision/audio/video) input for /v1/embeddings endpoint (#29556) server : support multimodal input for /v1/embeddings (Qwen3-VL-Embedding) Accept the OpenAI-style wrapped content array format for multimodal embedding requests. Each {\"content\": [...]} object is one input that produces one embedding; text parts are concatenated and image_url parts are decoded via handle",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11239",
-      "project": "llama-cpp",
-      "version": "b11239",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11239",
-      "published_at": "2026-09-28T21:57:57Z",
-      "body_excerpt": "vulkan: include functional header (#29597) Fixes the compile error: Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11238",
-      "project": "llama-cpp",
-      "version": "b11238",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11238",
-      "published_at": "2026-09-28T21:28:01Z",
-      "body_excerpt": "models: pad on the left with ggml_pad_ext (#29567) models: pad on the left with ggml_pad_ext The Parakeet, LFM2-Audio, Granite Speech and Gemma 4 audio encoders build a left padding as a right pad followed by a roll, and DFlash2 concatenates a zero filled block in front of the previous tokens. ggml_pad_ext does both in one node now that every backend supports a left padding. The Gemma 4 audio embe",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.35.0-rc1",
-      "project": "ollama",
-      "version": "v0.35.0-rc1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.35.0-rc1",
-      "published_at": "2026-09-28T21:23:22Z",
-      "body_excerpt": "What's Changed app: sync macOS update menu and icon at startup by @hoyyeva in app: defer Settings model discovery by @ParthSareen in app: isolate cloud-setting tests from Windows user config by @drifkin in api: deprecate typical_p by @dhiltgen in bench: use HumanEval patch prompts by @dhiltgen in feat: add System One scoring API by @ParthSareen in mlx: bound pull stall retries and let the watchdog",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.35.0",
-      "project": "ollama",
-      "version": "v0.35.0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.35.0",
-      "published_at": "2026-09-28T21:23:22Z",
-      "body_excerpt": "Decision models Ollama now supports decision models through , based on TypeSafe’s Jev API. Decision models return choices, probabilities, and scores instead of text. Use them for tasks such as ticket triage, model routing, and content classification. Available models: Nimble from Bespoke Labs Tev1 from Together AI Send context and one or more questions: Example response: The API supports three que",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11237",
-      "project": "llama-cpp",
-      "version": "b11237",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11237",
-      "published_at": "2026-09-28T20:51:03Z",
-      "body_excerpt": "ggml-openvino: mark unaligned batch-stride views unsupported (#29603) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11236",
-      "project": "llama-cpp",
-      "version": "b11236",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11236",
-      "published_at": "2026-09-28T18:31:25Z",
-      "body_excerpt": "batch: migrate speculative, mtmd and server to batch_ext (#29385) adapt common add common_batch wip wip: spec cont common_speculative_process server_batch to use common_batch rm some stale calls Assisted-by: Claude Fable 5.1 migrate mtmd handle imrope, handle return val of add()/add_embd() add spec zeros vector add warning on zero fill path Website: Attestations: macOS/iOS: macOS Apple Silicon (ar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11235",
-      "project": "llama-cpp",
-      "version": "b11235",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11235",
-      "published_at": "2026-09-28T16:46:17Z",
-      "body_excerpt": "common : fix HF cache paths on Windows (#29475) Supersedes #29158 Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11234",
-      "project": "llama-cpp",
-      "version": "b11234",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11234",
-      "published_at": "2026-09-28T16:13:15Z",
-      "body_excerpt": "webgpu: Handle unaligned writes in ggml_backend_webgpu_buffer_set_tensor (#29471) Fix: Handle unaligned writes in ggml_backend_webgpu_buffer_set_tensor Clang formatting Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11233",
-      "project": "llama-cpp",
-      "version": "b11233",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11233",
-      "published_at": "2026-09-28T15:34:33Z",
-      "body_excerpt": "tests : refactor test-recurrent-state-rollback (#29426) tests : use llama_context_ptr in test-recurrent-state-rollback Replace raw llama_context pointers with llama_context_ptr and drop the manual llama_free calls and cleanup lambda. Assisted-by: pi:llama.cpp/MiMo-V2.6-Flash-RL tests : run test-recurrent-state-rollback over all dummy models Add a --models DIR mode that mirrors test-save-load-state",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.900-beta",
-      "project": "unsloth",
-      "version": "v0.1.900-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.900-beta",
-      "published_at": "2026-09-28T14:33:35Z",
-      "body_excerpt": "We're adding support for decision models, a unified Library for docs and media, document viewer, many Apple Silicon improvements, creation of Skills, and ~4.5× faster image and video generation. Run and serve Decision Models like Laya (open-source Jev) locally Skills Editor to create, edit, and delete Skills directly in Desktop ModelScope model downloading is now here for users who can't use HF Li",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11232",
-      "project": "llama-cpp",
-      "version": "b11232",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11232",
-      "published_at": "2026-09-28T14:22:18Z",
-      "body_excerpt": "ggml-cpu: enable tiled flash attention for non-vector-multiple head dims on x86 (#29423) ggml-cpu: enable tiled flash attention for non-vector-multiple head dims on x86 add AVX2 support for masked loading and storing in simd_gemm_ukernel_tail ggml-cpu: fix FA softcap handling for padded KV tiles Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enab",
       "type": "tool"
     }
   ]
