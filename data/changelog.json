@@ -1,6 +1,123 @@
 {
-  "updated_at": "2026-12-28T05:36:43Z",
+  "updated_at": "2026-12-28T15:58:15Z",
   "releases": [
+    {
+      "id": "unsloth-v0.1.943-beta",
+      "project": "unsloth",
+      "version": "v0.1.943-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
+      "published_at": "2026-12-28T15:48:55Z",
+      "body_excerpt": "Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming! Highlights 1,000+ improvements and fixes across reliability, UI, speed, training and install",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13758",
+      "project": "llama-cpp",
+      "version": "b13758",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13758",
+      "published_at": "2026-12-28T15:04:56Z",
+      "body_excerpt": "llama_moe_cache: add disk-backed host cache (#33248) llama: add llama_file::read_at llama: add infrastructure for file-backed moe cache llama: add disk-backed host cache for moe llama: add moe-cache-host-mib parameter and docs llama: preserve expert placement with disk-backed moe cache llama: abort on moe host cache read failure llama: fill moe host cache through direct io llama: optimize moe host",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13755",
+      "project": "llama-cpp",
+      "version": "b13755",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13755",
+      "published_at": "2026-12-28T14:35:56Z",
+      "body_excerpt": "model : scale the input of ssm_out in plamo2 (#35798) model : scale the input of ssm_out in plamo2 The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN on CUDA, and with Q8_0 on the CPU too. The projection is linear, so divide each token by its mean magnitude before it and multiply",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13754",
+      "project": "llama-cpp",
+      "version": "b13754",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13754",
+      "published_at": "2026-12-28T14:20:01Z",
+      "body_excerpt": "CUDA: refactor MMVQ kernel configuration (#36068) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13753",
+      "project": "llama-cpp",
+      "version": "b13753",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13753",
+      "published_at": "2026-12-28T13:41:55Z",
+      "body_excerpt": "convert : use ReLU for DistilBERT classification (#35946) convert : use ReLU for DistilBERT classification Record the activation for checkpoints with a pre-classifier and load it for rank pooling. Preserve explicit overrides and the fallback for older GGUF files. Assisted-by: OpenAI Codex tests : drop the DistilBERT conversion test Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13752",
+      "project": "llama-cpp",
+      "version": "b13752",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13752",
+      "published_at": "2026-12-28T13:23:58Z",
+      "body_excerpt": "convert, quantize : force plamo2 ssm_out to BF16/F32 (#36123) The input of the Mamba output projection of PLaMo 2 grows past 1e10, which the matmul cannot take as a half float: with F16 or quantized ssm_out weights the output is NaN. Store ssm_out as BF16 when the output type is BF16 and as F32 otherwise, and do not quantize it in llama-quantize. Assisted-by: Claude Website: Attestations: macOS/iO",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13751",
+      "project": "llama-cpp",
+      "version": "b13751",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13751",
+      "published_at": "2026-12-28T12:59:41Z",
+      "body_excerpt": "jinja : support dotted attribute paths in filters (#36069) Assisted-by: Claude Opus 5.6 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13749",
+      "project": "llama-cpp",
+      "version": "b13749",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13749",
+      "published_at": "2026-12-28T12:39:06Z",
+      "body_excerpt": "jinja : fix capitalize and title across string parts (#36066) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13748",
+      "project": "llama-cpp",
+      "version": "b13748",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13748",
+      "published_at": "2026-12-28T12:18:02Z",
+      "body_excerpt": "models : fix M3.1 GGUF compatibility when indexer metadata is absent (#36061) MiniMax-M3.1 GGUFs can contain indexer tensors in leading dense layers without explicit indexer.types metadata. The existing fallback assumes these layers have no indexers, resulting in a tensor count mismatch during model loading. Detect indexer tensors in leading dense layers when metadata is absent. Preserve explicit ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13747",
+      "project": "llama-cpp",
+      "version": "b13747",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13747",
+      "published_at": "2026-12-28T09:49:47Z",
+      "body_excerpt": "jinja : parse float filter strings like jinja2 (#35831) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13745",
+      "project": "llama-cpp",
+      "version": "b13745",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13745",
+      "published_at": "2026-12-28T09:28:28Z",
+      "body_excerpt": "llama : restore the scheduler reservation after decoding device embeddings (#36083) Request a new reservation on the next decode so that text prefill does not keep reallocating buffers after an image. Fix suggested by @karypid in Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13744",
+      "project": "llama-cpp",
+      "version": "b13744",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13744",
+      "published_at": "2026-12-28T09:13:23Z",
+      "body_excerpt": "server: save the outgoing conversation to the prompt cache (#35898) A slot selected by similarity was saved only when less than half of its tokens were kept. Two conversations sharing a long system prompt stay above that, so each one overwrote the other without saving it. Save the slot when the new prompt does not contain its last user message and at least 256 tokens would be lost. Website: Attest",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13743",
+      "project": "llama-cpp",
+      "version": "b13743",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
+      "published_at": "2026-12-28T06:31:57Z",
+      "body_excerpt": "CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions (#35361) CUDA: BF16 for the Inkling 2 SiTU and depth mix fusions model : BF16 activations for Inkling 2 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13742",
       "project": "llama-cpp",
@@ -2464,7 +2581,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: df87d34a1a0b2401082c44e8521d2398ffce91da Date: 2026-12-27T20:36:08Z Subject: perf(llama-cpp): bound GB10 radix Top-K chunks (#14291) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: e557c8bb8b94a161d05725e58f7e0302b09450af Date: 2026-12-28T15:01:25Z Subject: feat(backends): record process crashes and keep backend logs on disk (#14305) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16145,87 +16262,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11257",
       "published_at": "2026-09-29T15:59:25Z",
       "body_excerpt": "common : use fs::path for config dir (#29649) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11256",
-      "project": "llama-cpp",
-      "version": "b11256",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11256",
-      "published_at": "2026-09-29T13:06:43Z",
-      "body_excerpt": "tests : adjust server string regex to also match m2 utlra results (#29648) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA",
-      "type": "tool"
-    },
-    {
-      "id": "hf-microsoft-AesCode-32B",
-      "project": "microsoft",
-      "version": "AesCode-32B",
-      "url": "https://huggingface.co/microsoft/AesCode-32B",
-      "published_at": "2026-09-29T13:05:36Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-microsoft-AesCode-8B",
-      "project": "microsoft",
-      "version": "AesCode-8B",
-      "url": "https://huggingface.co/microsoft/AesCode-8B",
-      "published_at": "2026-09-29T13:04:44Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11255",
-      "project": "llama-cpp",
-      "version": "b11255",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11255",
-      "published_at": "2026-09-29T12:28:33Z",
-      "body_excerpt": "common : add fs_write_atomic() (#29642) Check for buffered write errors when closing downloaded files. Use UTF-8 paths when writing ETag files on Windows. Write in binary mode on Windows. Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11254",
-      "project": "llama-cpp",
-      "version": "b11254",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11254",
-      "published_at": "2026-09-29T11:18:44Z",
-      "body_excerpt": "ggml : collect all input tensors into graph_inputs (#29634) graph_inputs was populated while splitting the graph, so it only contained the inputs that are used as srcs of some node. With pipeline parallelism (n_copies > 1), each graph input contributes n_copies leafs to graph_copy, so switching between batches that consume different inputs (e.g. token batches that do not use the embeddings input v",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11249",
-      "project": "llama-cpp",
-      "version": "b11249",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11249",
-      "published_at": "2026-09-29T09:36:15Z",
-      "body_excerpt": "llama : fix init in several tools/examples (#29632) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11247",
-      "project": "llama-cpp",
-      "version": "b11247",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11247",
-      "published_at": "2026-09-29T07:28:33Z",
-      "body_excerpt": "vulkan : reuse descriptor sets when bindings are constant (#29280) vulkan : reuse descriptor sets when bindings are constant vulkan : bump buffer_destroy_count before destroying the buffer Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11246",
-      "project": "llama-cpp",
-      "version": "b11246",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11246",
-      "published_at": "2026-09-29T06:46:36Z",
-      "body_excerpt": "chat : fix Muse Glimmer ignoring response_format json_schema with --jinja (#29615) chat : fix Muse Glimmer ignoring response_format json_schema with --jinja Fixes #29613 chat : accept json fences and clean up chat : fix choice parenthesis --------- Co-authored-by: Alde Rojas Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS I",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11245",
-      "project": "llama-cpp",
-      "version": "b11245",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11245",
-      "published_at": "2026-09-29T06:13:38Z",
-      "body_excerpt": "common : use fs::path for cache dirs (#29595) Avoid useless string conversions on Windows. No need for BSD or emscripten special cases. Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) ",
       "type": "tool"
     }
   ]
