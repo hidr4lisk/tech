@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-27T21:59:27Z",
+  "updated_at": "2026-12-28T05:36:43Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13742",
+      "project": "llama-cpp",
+      "version": "b13742",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742",
+      "published_at": "2026-12-28T05:31:18Z",
+      "body_excerpt": "sycl: fix TIMESTEP_EMBEDDING padding for an odd dim (#35998) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ub",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13741",
+      "project": "llama-cpp",
+      "version": "b13741",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741",
+      "published_at": "2026-12-28T03:20:47Z",
+      "body_excerpt": "opencl : fix build with GGML_OPENCL_USE_ADRENO_KERNELS=OFF (#36000) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13740",
+      "project": "llama-cpp",
+      "version": "b13740",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13740",
+      "published_at": "2026-12-28T03:06:04Z",
+      "body_excerpt": "sycl: add GGML_SYCL_DNN_DETERMINISTIC to request oneDNN deterministic matmul (#35259) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13739",
+      "project": "llama-cpp",
+      "version": "b13739",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13739",
+      "published_at": "2026-12-28T02:51:06Z",
+      "body_excerpt": "sycl: gdn fused prefill optimization (#35005) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 lib",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13738",
+      "project": "llama-cpp",
+      "version": "b13738",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13738",
+      "published_at": "2026-12-28T02:11:38Z",
+      "body_excerpt": "sycl: zero tensors without GGML_TENSOR_FLAG_COMPUTE in comm_allreduce_tensor (#35716) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13737",
+      "project": "llama-cpp",
+      "version": "b13737",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13737",
+      "published_at": "2026-12-28T01:52:29Z",
+      "body_excerpt": "sycl: fuse the conv window when the state is read from the cache (#35866) Co-authored-by: cwriter Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13736",
+      "project": "llama-cpp",
+      "version": "b13736",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13736",
+      "published_at": "2026-12-28T01:34:08Z",
+      "body_excerpt": "sycl: support non-contiguous inputs in ARGMAX, CROSS_ENTROPY_LOSS and unary ops (#35770) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA ",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13735",
       "project": "llama-cpp",
@@ -2401,7 +2464,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 71dc5905e3367d3bd307dac1c67fbde2161c8b53 Date: 2026-12-27T15:52:06Z Subject: docs(llama-cpp): list each Faster replies switch once in the engine settings table This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: df87d34a1a0b2401082c44e8521d2398ffce91da Date: 2026-12-27T20:36:08Z Subject: perf(llama-cpp): bound GB10 radix Top-K chunks (#14291) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16163,33 +16226,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11245",
       "published_at": "2026-09-29T06:13:38Z",
       "body_excerpt": "common : use fs::path for cache dirs (#29595) Avoid useless string conversions on Windows. No need for BSD or emscripten special cases. Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11243",
-      "project": "llama-cpp",
-      "version": "b11243",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11243",
-      "published_at": "2026-09-29T02:56:25Z",
-      "body_excerpt": "ci : update the oneAPI toolkit to 2026.1 (#29273) ci : update the oneAPI toolkit to 2026.1 oneDNN is removed from Intel Deep Learning Essentials in 2026.0, so staying on the deep-learning-essentials path would silently lose oneDNN support when the toolkit version is updated. Switch both the Ubuntu and Windows CI jobs to the new unified Intel oneAPI Toolkit installer, which still includes oneDNN (u",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11242",
-      "project": "llama-cpp",
-      "version": "b11242",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11242",
-      "published_at": "2026-09-28T23:49:37Z",
-      "body_excerpt": "mtmd: fix GCC 15 stringop-overflow in decode_embd_batch (#29607) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11240",
-      "project": "llama-cpp",
-      "version": "b11240",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11240",
-      "published_at": "2026-09-28T22:26:20Z",
-      "body_excerpt": "server : support typed content (vision/audio/video) input for /v1/embeddings endpoint (#29556) server : support multimodal input for /v1/embeddings (Qwen3-VL-Embedding) Accept the OpenAI-style wrapped content array format for multimodal embedding requests. Each {\"content\": [...]} object is one input that produces one embedding; text parts are concatenated and image_url parts are decoded via handle",
       "type": "tool"
     }
   ]
