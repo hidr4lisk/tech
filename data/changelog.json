@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-29T01:37:38Z",
+  "updated_at": "2026-12-29T14:46:25Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13801",
+      "project": "llama-cpp",
+      "version": "b13801",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13801",
+      "published_at": "2026-12-29T13:35:55Z",
+      "body_excerpt": "spark : add Spark2.6 chat template and 4B type label (#35863) Spark-X2.6 shares the spark2_5 architecture but ships an updated chat template with reasoning_effort (high/low) instructions and compact tool JSON. Add the X2.6 template with PEG parser, effort caps and generation prompt tests, and label the 36-layer 4B checkpoints instead of unknown. Assisted-by: Claude Code Signed-off-by: dongjiang198",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13800",
+      "project": "llama-cpp",
+      "version": "b13800",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13800",
+      "published_at": "2026-12-29T12:18:43Z",
+      "body_excerpt": "ggml-cpu : free AMX buffer with ggml_aligned_free (#34909) Co-authored-by: Pascal Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13799",
+      "project": "llama-cpp",
+      "version": "b13799",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13799",
+      "published_at": "2026-12-29T11:36:00Z",
+      "body_excerpt": "model : support MTP for K-EXAONE (#36005) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13797",
+      "project": "llama-cpp",
+      "version": "b13797",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13797",
+      "published_at": "2026-12-29T10:59:05Z",
+      "body_excerpt": "jinja : support items of any type in join (#36141) jinja : support none and boolean items in join Assisted-by: Claude Code jinja : support items of any type in join Assisted-by: Claude Code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13795",
+      "project": "llama-cpp",
+      "version": "b13795",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13795",
+      "published_at": "2026-12-29T10:14:14Z",
+      "body_excerpt": "model : bitnet : support Microsoft BitNet b1.58 2B4T (#36177) Assisted-by: Claude Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13793",
+      "project": "llama-cpp",
+      "version": "b13793",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13793",
+      "published_at": "2026-12-29T07:26:41Z",
+      "body_excerpt": "CUDA: 16-byte vector paths for the DSV4_HC_PRE and DSV4_HC_POST prompt kernels (#36036) The scalar kernels give each thread one element, with 64-bit index math per element. For BF16 streams that is a 2-byte load per thread. Add vector kernels in which each thread handles 16 bytes of a row: 8 BF16 or 4 F32 values. They cover the identity comb of DSV4_HC_POST and the plain and gated DSV4_HC_PRE, whe",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13792",
       "project": "llama-cpp",
@@ -2662,7 +2716,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 1b54971866cfa1ca58e9576ff651e84d3a89fe52 Date: 2026-12-28T23:20:27Z Subject: test(enginesettings): list the test variable of patch 0352 This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 642b287d66f9861789d86814b449c7316f2ca049 Date: 2026-12-29T10:16:04Z Subject: fix(ui): wrap the text of the summary boxes instead of cutting it This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16083,123 +16137,6 @@
       "published_at": "2026-09-30T16:18:25Z",
       "body_excerpt": "cpu: accept BF16 in src1 of mul_mat (#28937) cpu: accept BF16 in src1 of mul_mat ggml_conv_1d_dw builds its im2col in F32 when the kernel is BF16, then calls ggml_mul_mat(im2col, kernel), which puts F32 in src0 and BF16 in src1. The CPU backend refused that combination, so it was reported as unsupported on every backend and never compared against anything. Widen BF16 into the F32 work buffer, next",
       "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11284",
-      "project": "llama-cpp",
-      "version": "b11284",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11284",
-      "published_at": "2026-09-30T12:35:27Z",
-      "body_excerpt": "openvino: serve GET_ROWS on a weight view from the base Constant (#28381) openvino: serve GET_ROWS on a weight view from the base Constant Resolve view_src when collecting weight Constants so a view over a quantized weight no longer becomes a dynamic typed Parameter, and fold the row offset of the view into the gather indices instead of slicing the dequantization subgraph. openvino: lift the quant",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11282",
-      "project": "llama-cpp",
-      "version": "b11282",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11282",
-      "published_at": "2026-09-30T11:56:30Z",
-      "body_excerpt": "musa : define __CUDA_ARCH__ for device passes (#29508) The MUSA vendor header never defined __CUDA_ARCH__, so every architecture test in the shared ggml-cuda sources evaluated to 0. Kernel bodies gated on the architecture therefore compiled to nothing, for example the q8_0 -> f16 dequantization kernel in convert.cu, whose NO_DEVICE_CODE fallback expands to an empty body in host code. Report the ne",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11280",
-      "project": "llama-cpp",
-      "version": "b11280",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11280",
-      "published_at": "2026-09-30T11:27:48Z",
-      "body_excerpt": "SYCL: reduce tensor allreduce sync with pinned host buffers (#29604) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11279",
-      "project": "llama-cpp",
-      "version": "b11279",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11279",
-      "published_at": "2026-09-30T10:58:45Z",
-      "body_excerpt": "add GLM-5.3-Flash (GLM5-Next) support (#27773) Rebase GLM-Next support onto master, and migrate to llama-memory-hybrid-idx Add initial MTP support Merge branch optimizations. Reduce allocated compute buffer size, speed up long context decode, fla, and slight MTP improvements. Review driven changes, remove env vars, protect tensors Strip MTP for initial PR Clean up after mtp strip Clean up after mt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11278",
-      "project": "llama-cpp",
-      "version": "b11278",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11278",
-      "published_at": "2026-09-30T10:32:14Z",
-      "body_excerpt": "vendor: update BoringSSL to 0.20260929.0 (#29669) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu ar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11277",
-      "project": "llama-cpp",
-      "version": "b11277",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11277",
-      "published_at": "2026-09-30T09:26:58Z",
-      "body_excerpt": "ggml-zdnn: impl buffer reset, fix memory leaks (#29637) cont: fix code style Signed-off-by: Aaron Teo Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11276",
-      "project": "llama-cpp",
-      "version": "b11276",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11276",
-      "published_at": "2026-09-30T08:58:39Z",
-      "body_excerpt": "Hexagon f16 activation ops (#29209) hexagon: add F16 support for activation ops (SILU/GELU/GELU_QUICK/GEGLU/SWIGLU) Widens ggml_hexagon_supported_activations() to accept F16 (src0/dst/src1 must agree on type), and adds F16 per-thread worker functions in act-ops.c mirroring the existing F32 workers, backed by new HVX f16 kernels (hvx_sigmoid_f16_aa, hvx_tanh_f16_aa, hvx_mul_mul_f16_aa, hvx_min_scal",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11275",
-      "project": "llama-cpp",
-      "version": "b11275",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11275",
-      "published_at": "2026-09-30T08:29:14Z",
-      "body_excerpt": "gguf : reject tensor size that wraps after padding (#26979) GGML_PAD(nbytes, alignment) wraps to 0 when nbytes is within (alignment - 1) of SIZE_MAX, which silently bypassed the size overflow guard in gguf_init_from_reader. Reject the tensor before padding when nbytes + (alignment - 1) would overflow. Adds a test-gguf handcrafted case (F32, ne = [4, 2^30-1, 2^30+1, 1]) whose ggml_nbytes = 2^64 - 1",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11274",
-      "project": "llama-cpp",
-      "version": "b11274",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11274",
-      "published_at": "2026-09-30T07:55:21Z",
-      "body_excerpt": "ggml : check row bounds in get_rows_back (#29575) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11273",
-      "project": "llama-cpp",
-      "version": "b11273",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11273",
-      "published_at": "2026-09-30T07:22:39Z",
-      "body_excerpt": "model : support classifier_pooling for rerankers (#29627) model : support classifier_pooling for ModernBERT rerankers Assisted-by: Claude Opus 5.5 model : read classifier pooling type in load_hparams Write classifier.pooling_type from _try_set_pooling_type whenever the config has classifier_pooling, and read it in llama_model_base::load_hparams. ModernBERT falls back to mean when it is unspecified",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11272",
-      "project": "llama-cpp",
-      "version": "b11272",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11272",
-      "published_at": "2026-09-30T06:10:15Z",
-      "body_excerpt": "hexagon: optimize concat op (#29673) hex-concat: reduce pkts in gather/transpose hot loop gather directly into dst buffer, use special instruction for gather sync hex-concat: use fastdiv replace calls to sw divide with fastpath hex-concat: optimize DMA-HVX pipeline and add transpose helpers Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11270",
-      "project": "llama-cpp",
-      "version": "b11270",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11270",
-      "published_at": "2026-09-30T03:52:21Z",
-      "body_excerpt": "ggml-cuda: HIP: optimize packed byte subtraction ( -> ) (#29478) ggml-cuda: HIP: optimize non-saturating packed byte subtraction () CI: ignore 1 spilled vgpr in fattn_vec --------- Co-authored-by: Carl Philipp Klemm Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu ar",
-      "type": "tool"
-    },
-    {
-      "id": "hf-microsoft-OptiMind-RL",
-      "project": "microsoft",
-      "version": "OptiMind-RL",
-      "url": "https://huggingface.co/microsoft/OptiMind-RL",
-      "published_at": "2026-09-30T01:52:25Z",
-      "body_excerpt": "",
-      "type": "model"
     }
   ]
 }
