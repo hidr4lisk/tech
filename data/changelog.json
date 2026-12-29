@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-29T14:46:25Z",
+  "updated_at": "2026-12-29T23:17:14Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13808",
+      "project": "llama-cpp",
+      "version": "b13808",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+      "published_at": "2026-12-29T22:25:08Z",
+      "body_excerpt": "server : create the disk prompt cache files with mode 0600 (#35700) server : create the disk prompt cache files with mode 0600 Assisted-by: Claude Code server : write the disk prompt cache through a unique temporary file Assisted-by: Claude Code Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CP",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13807",
+      "project": "llama-cpp",
+      "version": "b13807",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13807",
+      "published_at": "2026-12-29T22:04:01Z",
+      "body_excerpt": "ggml-hrx : enable Windows CI on Strix Halo and Radeon R9700 (#35735) Overview This PR enables Windows self hosted CI for hrx backend. A few fixes were required for the hrx windows build: The kernel inventory generator failed linking due to a symbol visibility issue -> rearranged the build so that the docs generator pulls in object files built when creating hrx library created with . Doing it this ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13806",
+      "project": "llama-cpp",
+      "version": "b13806",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+      "published_at": "2026-12-29T21:25:52Z",
+      "body_excerpt": "HIP: improve the wmma mmq-few kernel and port it to CDNA mfma (#33411) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 li",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13805",
+      "project": "llama-cpp",
+      "version": "b13805",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
+      "published_at": "2026-12-29T16:46:01Z",
+      "body_excerpt": "jinja : add loop.changed (#36206) add tests add loop.changed address review cleanup Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13804",
+      "project": "llama-cpp",
+      "version": "b13804",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
+      "published_at": "2026-12-29T16:25:38Z",
+      "body_excerpt": "ci, tests, backends : fix recurring CI failures (HRX, Metal, OpenVINO, test-backend-ops) (#36186) tests : fix flaky POOL_2D sentinel NaN and ill-conditioned SOLVE_TRI in test-backend-ops ci : retry HuggingFace wget downloads on transient HTTP errors ci : disable GGML_NATIVE in build-cmake-pkg for portable ccache hrx : reject scaled MUL_MAT in supports_op metal : do not skip overlapping fusion patt",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13802",
+      "project": "llama-cpp",
+      "version": "b13802",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13802",
+      "published_at": "2026-12-29T15:48:59Z",
+      "body_excerpt": "cuda: avoid unnecessary loop overhead in small-K MMVQ (#36163) hip : limit GCN small-K MMVQ to one iteration when the block covers the row The host selects small K using the default configuration. If the small block covers at least as many quant blocks, each thread can contribute at most once to each of the up and gate projections. Assisted-by: ChatGPT cuda : generalize single-iteration small-K MM",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13801",
       "project": "llama-cpp",
@@ -2716,7 +2770,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 642b287d66f9861789d86814b449c7316f2ca049 Date: 2026-12-29T10:16:04Z Subject: fix(ui): wrap the text of the summary boxes instead of cutting it This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 0d9e3084981d8c8b0f853be3568be6422b441bf5 Date: 2026-12-29T18:29:41Z Subject: fix(studio): cap the slug of a new chat folder at 40 characters This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16019,123 +16073,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11306",
       "published_at": "2026-09-30T23:33:18Z",
       "body_excerpt": "test-llama-archs : toggle causal_attn to catch graph shape changes (#29724) After the device decode, flip causal_attn off, decode n_ubatch/2 then n_ubatch tokens. Both have the same node count, so a shape that depends on the flag makes the second reallocate at an unchanged graph size, which aborts under GGML_SCHED_NO_REALLOC. Skipped for the encode archs. Website: Attestations: macOS/iOS: macOS Ap",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11304",
-      "project": "llama-cpp",
-      "version": "b11304",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11304",
-      "published_at": "2026-09-30T23:05:27Z",
-      "body_excerpt": "llama: properly handle KV on training (#28520) llama: properly handle KV on training improve Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11303",
-      "project": "llama-cpp",
-      "version": "b11303",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11303",
-      "published_at": "2026-09-30T22:36:38Z",
-      "body_excerpt": "batch: migrate the rest of examples to llama_batch_ext (#29601) migrate the rest test-thread-safety rm common_batch_staged Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11302",
-      "project": "llama-cpp",
-      "version": "b11302",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11302",
-      "published_at": "2026-09-30T21:56:04Z",
-      "body_excerpt": "glm5-next: give dead indexer slots unique scatter rows (#29745) The sparse indexer mask is built with a set_rows scatter. Padded pools, absent sequences and missing tail cells all pointed to the same n_kv sentinel row, and invisible pools picked by top_k to fill the selection overlap the tail cells of the token, so several CPU threads wrote the same element (ThreadSanitizer data race in the saniti",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11301",
-      "project": "llama-cpp",
-      "version": "b11301",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11301",
-      "published_at": "2026-09-30T21:20:39Z",
-      "body_excerpt": "ggml/gguf : fix integer overflow (#29384) ggml: fix integer overflow guard for zero-element tensors ggml: validate number of elements in tensor to prevent integer overflow ggml: fix error print Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11299",
-      "project": "llama-cpp",
-      "version": "b11299",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11299",
-      "published_at": "2026-09-30T20:49:16Z",
-      "body_excerpt": "cli: exit on stdin EOF and drop the console wide Ctrl+C broadcast (#29722) cli: exit on stdin EOF and drop the console wide Ctrl+C broadcast On Windows the simple input reader sends CTRL_C_EVENT to every process attached to the console when stdin reaches EOF, killing unrelated processes such as a supervising agent. The CLI only stopped on EOF because of that self inflicted SIGINT; on POSIX, and wi",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11298",
-      "project": "llama-cpp",
-      "version": "b11298",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11298",
-      "published_at": "2026-09-30T20:20:09Z",
-      "body_excerpt": "mimo : support dflash (convert + feature extraction) (#29650) convert : update to support dflash cont : fix Co-authored-by: Sigbjørn Skjæret --------- Co-authored-by: Sigbjørn Skjæret Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11297",
-      "project": "llama-cpp",
-      "version": "b11297",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11297",
-      "published_at": "2026-09-30T19:36:56Z",
-      "body_excerpt": "jinja : support coerced array attributes (#29574) support coerced array attributes add tests Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x6",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11295",
-      "project": "llama-cpp",
-      "version": "b11295",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11295",
-      "published_at": "2026-09-30T18:50:02Z",
-      "body_excerpt": "ci : fix Models Backend Check by shortening the hrm_text fixture (#29744) The fixture recycles its two blocks over 8 cache slots, so the fp16 error builds up past the 1e-4 NMSE bound on the Vulkan T4 and WebGPU jobs of Models Backend. Two l-cycles keep every branch of the cycle loop and halve the error. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, Kleid",
-      "type": "tool"
-    },
-    {
-      "id": "hf-mistralai-Mistral-Large-4-1T-A52B",
-      "project": "mistralai",
-      "version": "Mistral-Large-4-1T-A52B",
-      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
-      "published_at": "2026-09-30T18:35:13Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11294",
-      "project": "llama-cpp",
-      "version": "b11294",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11294",
-      "published_at": "2026-09-30T18:14:41Z",
-      "body_excerpt": "llama: llama_prefetch_rows (#29599) llama: llama_prefetch_rows llama: support row prefetch on Windows Apply the Windows port contributed by @praneshgo unchanged. Source: avoid exposing llama-mmap in model code, route via llama-impl add windows check, only prefetch in lazy mode cont : clean-up cont : fix build cont : clarify padding token for gemma4 --------- Co-authored-by: Pranesh Gonegandla Co-a",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11293",
-      "project": "llama-cpp",
-      "version": "b11293",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11293",
-      "published_at": "2026-09-30T17:35:09Z",
-      "body_excerpt": "ggml : add BF16 unary, GLU, binary and scale ops (CPU, CUDA) (#29675) ggml : add BF16 unary, GLU, binary and scale ops (CPU, CUDA) ggml-cpu : use per-op _bf16 functions for BF16 unary and GLU ops Assisted-by: Claude Opus 5.5 CUDA: use ggml_cuda_cast in binbcast and unary kernels to fix the HIP bf16 build ggml-openvino : reject BF16 SCALE and mixed-type BF16 ADD/MUL/SUB Website: Attestations: macOS",
-      "type": "tool"
-    },
-    {
-      "id": "transformers-v5.18.0",
-      "project": "transformers",
-      "version": "v5.18.0",
-      "url": "https://github.com/huggingface/transformers/releases/tag/v5.18.0",
-      "published_at": "2026-09-30T16:46:27Z",
-      "body_excerpt": "New Model additions Nemotron 3 Diarization Nemotron 3 Diarization is an open-weight streaming speaker diarization model designed to determine \"who spoke when\" in real-world audio. It supports both streaming and offline inference, handles up to eight speakers, and orders speaker outputs by each speaker's first arrival in the input audio. The model uses the Arrival-Order Speaker Cache (AOSC) 1 and F",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11292",
-      "project": "llama-cpp",
-      "version": "b11292",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11292",
-      "published_at": "2026-09-30T16:18:25Z",
-      "body_excerpt": "cpu: accept BF16 in src1 of mul_mat (#28937) cpu: accept BF16 in src1 of mul_mat ggml_conv_1d_dw builds its im2col in F32 when the kernel is BF16, then calls ggml_mul_mat(im2col, kernel), which puts F32 in src0 and BF16 in src1. The CPU backend refused that combination, so it was reported as unsupported on every backend and never compared against anything. Widen BF16 into the F32 work buffer, next",
       "type": "tool"
     }
   ]
