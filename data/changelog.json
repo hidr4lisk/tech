@@ -1,13 +1,94 @@
 {
-  "updated_at": "2026-12-28T15:58:15Z",
+  "updated_at": "2026-12-29T01:37:38Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13792",
+      "project": "llama-cpp",
+      "version": "b13792",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13792",
+      "published_at": "2026-12-29T00:07:23Z",
+      "body_excerpt": "opencl : fix flash attention on Intel GPUs with a context of 2048 or more (#36129) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13791",
+      "project": "llama-cpp",
+      "version": "b13791",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13791",
+      "published_at": "2026-12-28T23:52:06Z",
+      "body_excerpt": "kv-cache : keep all SWA cells with --swa-full for slot save/restore (#34469) With --swa-full the SWA cache is full-size, but find_slot still recycles cells outside the window and state_write skips them, so a restored slot that diverges deeper than the window is fully re-processed. Add swa_keep_all, set by llama_kv_cache_iswa when swa_full is on, and check it in both recycling paths of find_slot an",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13789",
+      "project": "llama-cpp",
+      "version": "b13789",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13789",
+      "published_at": "2026-12-28T23:31:17Z",
+      "body_excerpt": "llama : do not re-apply the RoPE magnitude factor on K-shift (#36012) The cached K already carries attn_factor (and the YaRN mscale) from its first RoPE. build_rope_shift passed the same attn_factor/ext_factor again, so every shift scaled the kept keys once more (mscale^(N+1) after N shifts). Pass a factor that makes the shift a pure rotation instead. The --kv-shift test now also runs with YaRN an",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13774",
+      "project": "llama-cpp",
+      "version": "b13774",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13774",
+      "published_at": "2026-12-28T22:59:15Z",
+      "body_excerpt": "hexagon: support permuted src0/dst in binary ops (#35758) hexagon: support permuted src0/dst in binary ops opencl : use the general kernel for a non-contiguous src0 in mul/sub/div tests : derive the in-place op in test_bin_perm0 and add more permuted cases hex-kparams: fix dim2 contiguity check in binary op solver hex-fusion: reject permuted and mismatched-layout tensors in op fusion --------- Co-",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13773",
+      "project": "llama-cpp",
+      "version": "b13773",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13773",
+      "published_at": "2026-12-28T22:36:04Z",
+      "body_excerpt": "vulkan: run ARGMAX as TOP_K with k = 1 (#35992) vulkan: run ARGMAX as TOP_K with k = 1 when there are few rows The argmax shader uses one workgroup per row, so a few long rows leave most of the GPU idle. The TOP_K tournament spreads each row over many workgroups. Use it when there are at most as many rows as shader cores. test-backend-ops perf -o ARGMAX, us: | size | RTX 5090 | RTX 4070 | | 1024x1",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13762",
+      "project": "llama-cpp",
+      "version": "b13762",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13762",
+      "published_at": "2026-12-28T21:49:10Z",
+      "body_excerpt": "model: Support MiniCPM-o 5.5 (text and vision) (#35686) gguf-py : add MiniCPM-o 5.5 tensor names and projector type Signed-off-by: geo-ghost conversion : add MiniCPM-o 5.5 text and vision converters Signed-off-by: geo-ghost mtmd : add MiniCPM-o 5.5 vision support Signed-off-by: geo-ghost docs : add MiniCPM-o 5.5 multimodal guide Signed-off-by: geo-ghost conversion : register MiniCPM-o 5.5 as MiniC",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13760",
+      "project": "llama-cpp",
+      "version": "b13760",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13760",
+      "published_at": "2026-12-28T20:46:08Z",
+      "body_excerpt": "CUDA: pipeline quantized MoE MMQ (#34310) CUDA: pipeline quantized MoE MMQ Signed-off-by: ynankani Address review comments Signed-off-by: ynankani Move the tile layout to a separate PR Signed-off-by: ynankani Address review comments Signed-off-by: ynankani rebase Signed-off-by: ynankani --------- Signed-off-by: ynankani Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Sili",
+      "type": "tool"
+    },
+    {
+      "id": "hf-nvidia-NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+      "project": "nvidia",
+      "version": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF",
+      "published_at": "2026-12-28T18:57:24Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13759",
+      "project": "llama-cpp",
+      "version": "b13759",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13759",
+      "published_at": "2026-12-28T16:03:08Z",
+      "body_excerpt": "app: run llama serve without a model as the service (#35585) app: run llama serve without a model as the service llama serve without a model, with --models-preset or with -hf naming a preset repo ran a separate foreground router, which llama service and llama serve -hf could not see and which kept the port from them. It now runs the service in the foreground, like llama service run, so llama serve",
+      "type": "tool"
+    },
     {
       "id": "unsloth-v0.1.943-beta",
       "project": "unsloth",
       "version": "v0.1.943-beta",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.943-beta",
       "published_at": "2026-12-28T15:48:55Z",
-      "body_excerpt": "Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming! Highlights 1,000+ improvements and fixes across reliability, UI, speed, training and install",
+      "body_excerpt": "Images, Video and Audio are now one creative studio, with a new design and all your favorites in one place. Edit any picture in place, turn it into a video, or make podcasts, stories, songs and sound effects in the new Audio page. Unsloth is also faster on NVIDIA, AMD and Windows. There's lots more coming! Highlights Introducing new Unsloth Dynamic v3.5 Qwen4: the strongest GGUFs overall on Termin",
       "type": "tool"
     },
     {
@@ -2581,7 +2662,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: e557c8bb8b94a161d05725e58f7e0302b09450af Date: 2026-12-28T15:01:25Z Subject: feat(backends): record process crashes and keep backend logs on disk (#14305) This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 1b54971866cfa1ca58e9576ff651e84d3a89fe52 Date: 2026-12-28T23:20:27Z Subject: test(enginesettings): list the test variable of patch 0352 This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16119,150 +16200,6 @@
       "published_at": "2026-09-30T01:52:25Z",
       "body_excerpt": "",
       "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11269",
-      "project": "llama-cpp",
-      "version": "b11269",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11269",
-      "published_at": "2026-09-30T01:17:45Z",
-      "body_excerpt": "ci: add zdnn backend build but not test (#29541) ci: add zdnn backend build but not test Signed-off-by: Aaron Teo ci: attempt to run a ubuntu 26.04 container Signed-off-by: Aaron Teo ci: set shell to bash Signed-off-by: Aaron Teo ci: clean up comments Signed-off-by: Aaron Teo ggml-zdnn: fix compiler errors Signed-off-by: Aaron Teo vendor: attempt to ignore warnings from vendored files Signed-off-b",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11268",
-      "project": "llama-cpp",
-      "version": "b11268",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11268",
-      "published_at": "2026-09-30T00:46:25Z",
-      "body_excerpt": "opencl: fix get_tensor for q5_K adreno gemm_nonshuffle kernel (#29555) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11267",
-      "project": "llama-cpp",
-      "version": "b11267",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11267",
-      "published_at": "2026-09-30T00:17:20Z",
-      "body_excerpt": "vulkan: Tune GDN kernel, fix Intel performance (#29476) vulkan: tune GDN shader tune for Intel Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11266",
-      "project": "llama-cpp",
-      "version": "b11266",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11266",
-      "published_at": "2026-09-29T23:51:56Z",
-      "body_excerpt": "vulkan : Load F32 A matrix 2 at a time when its 2-aligned (#29254) It turns out Intel doesn't particularly like loading F32s one at a time and we already have the _2aliagned load logic in mul_mat_vec, so here we use it. While we do already check all the requirements to load elements 4 at a time across [B]F16 and F32, it turns out [B]F16 loading 4 at a time is sometimes slower on very specific shap",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11265",
-      "project": "llama-cpp",
-      "version": "b11265",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11265",
-      "published_at": "2026-09-29T23:24:35Z",
-      "body_excerpt": "vulkan: MOE aware mat_mul_id tile selection (#29182) mut_mul_id selected its matmul tile with total token count. For MoE dispatch grid the true N per workgroup is per-expert rows. At pp128 on Sarvam 30B that is 6, not 128, so the picker took the l-tile for ~6 live rows. Most workers in each group had nothing to do. This wasted time. The slow part was 55% of the whole job. Website: Attestations: ma",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11264",
-      "project": "llama-cpp",
-      "version": "b11264",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11264",
-      "published_at": "2026-09-29T22:57:14Z",
-      "body_excerpt": "ggml : fix c++ odr by properly using GGML_COMMON_DECL_CPP (#29504) fix c++ odr by properly using GGML_COMMON_DECL_CPP using actual field rather than macro Co-authored-by: Georgi Gerganov --------- Co-authored-by: XZiar Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramewor",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11263",
-      "project": "llama-cpp",
-      "version": "b11263",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11263",
-      "published_at": "2026-09-29T22:31:08Z",
-      "body_excerpt": "vocab : keep NORMAL in PLaMo-2 and PLaMo-3 (#29580) vocab : keep NORMAL in PLaMo-2 and PLaMo-3 The PLaMo-2 and PLaMo-3 vocabularies mark as NORMAL. Current EOG token heuristic matched it by text and added its attribute to CONTROL. Skip this heuristic for the PLAMO2 vocab type so stays NORMAL and is not treated as EOG. use for detection Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11262",
-      "project": "llama-cpp",
-      "version": "b11262",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11262",
-      "published_at": "2026-09-29T21:49:41Z",
-      "body_excerpt": "ggml : accumulate f16 dot products in f32 on AVX512-FP16 (#29545) Supersedes #29530 Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11261",
-      "project": "llama-cpp",
-      "version": "b11261",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11261",
-      "published_at": "2026-09-29T21:19:09Z",
-      "body_excerpt": "ggml : require input tensors to be GGML_OP_NONE (#29647) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ub",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.35.1-rc0",
-      "project": "ollama",
-      "version": "v0.35.1-rc0",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1-rc0",
-      "published_at": "2026-09-29T20:14:22Z",
-      "body_excerpt": "What's Changed feat: allow ten web searches per response by @ParthSareen in MLX: version bump by @dhiltgen in llama.cpp: version bump b11232 by @dhiltgen in create: support explicit model capabilities by @dhiltgen in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.35.1-rc2",
-      "project": "ollama",
-      "version": "v0.35.1-rc2",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1-rc2",
-      "published_at": "2026-09-29T20:14:22Z",
-      "body_excerpt": "What's Changed feat: allow ten web searches per response by @ParthSareen in MLX: version bump by @dhiltgen in llama.cpp: version bump b11232 by @dhiltgen in create: support explicit model capabilities by @dhiltgen in Full Changelog:",
-      "type": "tool"
-    },
-    {
-      "id": "ollama-v0.35.1",
-      "project": "ollama",
-      "version": "v0.35.1",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.35.1",
-      "published_at": "2026-09-29T20:14:22Z",
-      "body_excerpt": "Clef decision models Ollama now supports Clef and Clef Flash, Cloudflare's new open-source decision models, through . Clef (27B) and Clef Flash (9B) are multimodal: requests can now include images alongside the text state, shared by all questions and scored jointly with it. What's Changed Models using web search can now perform up to ten searches per response, up from three Modelfiles now support ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11260",
-      "project": "llama-cpp",
-      "version": "b11260",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11260",
-      "published_at": "2026-09-29T19:56:18Z",
-      "body_excerpt": "hexagon: add FP32 GELU_ERF and GEGLU_ERF support (#29631) hexagon: add FP32 GELU_ERF and GEGLU_ERF support hex-erf: reduce register pressure in kernels Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (V",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11259",
-      "project": "llama-cpp",
-      "version": "b11259",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11259",
-      "published_at": "2026-09-29T17:14:36Z",
-      "body_excerpt": "common : stop accepting draft tokens at EOG (#29638) common : stop accepting draft tokens at EOG cont : remove the test Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11258",
-      "project": "llama-cpp",
-      "version": "b11258",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11258",
-      "published_at": "2026-09-29T16:31:02Z",
-      "body_excerpt": "server : remove the built-in UI's service worker when the UI is not served (#29565) With --path or --no-ui, /sw.js returned 404, and a 404 does not remove a service worker, so browsers kept showing the cached built-in UI. Serve a worker that unregisters itself, clears its caches and reloads open tabs. A sw.js in the --path folder is still served first. Assisted-by: Claude Opus 5.5 Website: Attesta",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11257",
-      "project": "llama-cpp",
-      "version": "b11257",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11257",
-      "published_at": "2026-09-29T15:59:25Z",
-      "body_excerpt": "common : use fs::path for config dir (#29649) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CU",
-      "type": "tool"
     }
   ]
 }
