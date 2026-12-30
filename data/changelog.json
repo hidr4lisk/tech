@@ -1,13 +1,103 @@
 {
-  "updated_at": "2026-12-30T13:54:35Z",
+  "updated_at": "2026-12-30T23:26:00Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13843",
+      "project": "llama-cpp",
+      "version": "b13843",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13843",
+      "published_at": "2026-12-30T22:52:57Z",
+      "body_excerpt": "server : fix Anthropic /v1/messages streaming content block lifecycle (#35853) server : fix Anthropic /v1/messages streaming content block lifecycle server : cover gpt-oss text-before-thinking and held-back final flushes Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13842",
+      "project": "llama-cpp",
+      "version": "b13842",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
+      "published_at": "2026-12-30T20:01:57Z",
+      "body_excerpt": "server : wake the yield worker only when a task is queued (#36248) server : wake the yield worker only when a task is queued A speculative decoding round yields three times. Each yield woke the worker thread, and the end of each yield waited for the worker to wake up again and report idle, which blocked the main thread between two decodes. The worker now stays in its loop across yields and waits o",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13841",
+      "project": "llama-cpp",
+      "version": "b13841",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
+      "published_at": "2026-12-30T19:45:22Z",
+      "body_excerpt": "speculative : add native DFly2 drafting for HY4 Flash (#35929) speculative : add native DFly2 drafting for HY4 Flash Use the target's normalized state and sparse MLA rows to draft five tokens per block. Keep the temporary block outside the target cache and let the existing verifier handle rollback. Assisted-by: OpenAI Codex speculative : batch HY4 Flash DFly2 drafts across slots Track verification",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13840",
+      "project": "llama-cpp",
+      "version": "b13840",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
+      "published_at": "2026-12-30T19:08:17Z",
+      "body_excerpt": "jinja : handle negative width in indent filter (#36333) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CU",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13839",
+      "project": "llama-cpp",
+      "version": "b13839",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13839",
+      "published_at": "2026-12-30T18:49:19Z",
+      "body_excerpt": "tests : use the MUL_MAT error limit in test_mul_mat_vec_strided (#36324) The struct kept the default NMSE limit of 1e-7. The CUDA backend computes these F16 matmuls with cuBLAS in F16, whose rounding error is above that limit. Use 5e-4, like the other MUL_MAT tests. Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13838",
+      "project": "llama-cpp",
+      "version": "b13838",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13838",
+      "published_at": "2026-12-30T18:24:12Z",
+      "body_excerpt": "server : do not share the prompt between questions on non-causal decision models (#35597) Assisted-by: Claude Opus 5.6 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu ar",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13837",
+      "project": "llama-cpp",
+      "version": "b13837",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13837",
+      "published_at": "2026-12-30T16:53:48Z",
+      "body_excerpt": "CUDA: do not read misaligned MUL_MAT views in pairs (#36267) The float MUL_MAT kernels load two elements at a time. A view that starts at an odd element makes these loads misaligned, and the process aborts with \"CUDA error: misaligned address\". mm_small_m checked the row strides but not the data pointers MMVF checked src0 but not src1 MMF checked the src0 strides but no data pointer Check the poin",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13836",
+      "project": "llama-cpp",
+      "version": "b13836",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13836",
+      "published_at": "2026-12-30T16:02:41Z",
+      "body_excerpt": "CUDA: add fusion debug API for test-fusion (#36126) CUDA: add fusion debug API for test-fusion CUDA: set the fusion state before creating the context in test-fusion The fusion state changes the alloc deps and the convert scratch of graph_optimize, so a context created with the state of the previous run reserves compute buffers of the wrong size. The decode then reallocates them, which aborts in bu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13833",
+      "project": "llama-cpp",
+      "version": "b13833",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13833",
+      "published_at": "2026-12-30T14:48:33Z",
+      "body_excerpt": "[SYCL][Refactor] Merge fp32 & fp16 code path in one built package (#35351) fix conflict of fattn-tile/vec.hpp fix format errro rm matrix.build Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authored-by: Sigbjørn Skjæret Update .github/workflows/release.yml Co-authore",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13816",
+      "project": "llama-cpp",
+      "version": "b13816",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13816",
+      "published_at": "2026-12-30T14:21:13Z",
+      "body_excerpt": "HIP: classify gfx1011 as RDNA1 (#36072) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - ",
+      "type": "tool"
+    },
     {
       "id": "unsloth-v0.1.944-beta",
       "project": "unsloth",
       "version": "v0.1.944-beta",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
       "published_at": "2026-12-30T13:15:14Z",
-      "body_excerpt": "Images, Video and Audio creation are now in Unsloth's Creative Studio - a unified interface for image, video editing & generation, music, voice cloning, audio generation and much more! Highlights Creative Studio - unified interface to generate images, videos, audio. Blog MiniMax-H3 & Image, FLUX-3, Qwen-Image-2.1, LTX-2.5, Kokoro, Qwen TTS GGUF safety scanner - Scans chat templates before executin",
+      "body_excerpt": "Images, Video and Audio creation are now in Unsloth's Creative Studio - a unified interface for image, video editing & generation, music, voice cloning, audio generation and much more! Highlights Creative Studio - unified interface to generate images, videos, audio. Blog: MiniMax-H3 & Image, FLUX-3, Qwen-Image-2.1, LTX-2.5, Kokoro, Qwen TTS GGUF safety scanner - Scans chat templates before executi",
       "type": "tool"
     },
     {
@@ -513,6 +603,15 @@
       "published_at": "2026-12-27T14:31:58Z",
       "body_excerpt": "CUDA: add mul_mat kernels for skinny matrices at few columns (#36014) CUDA: add mul_mat kernels for skinny BF16/F16/F32 matrices at few columns MMVF reads 4 bytes per thread and step and uses one block per weight row, which leaves too few bytes in flight for matrices with few rows or short rows, and too few blocks for matrices with fewer rows than SMs. gemv16: one src1 column with BF16 weights, 16",
       "type": "tool"
+    },
+    {
+      "id": "hf-microsoft-MoGe-4D",
+      "project": "microsoft",
+      "version": "MoGe-4D",
+      "url": "https://huggingface.co/microsoft/MoGe-4D",
+      "published_at": "2026-12-27T14:21:15Z",
+      "body_excerpt": "",
+      "type": "model"
     },
     {
       "id": "llama-cpp-b13731",
@@ -2878,7 +2977,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 822d47cf00c68959ff70a78472ba345b1c1c9f38 Date: 2026-12-30T07:09:00Z Subject: docs(llama-cpp): record the GB10 check of the expert tiles kernel This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 5d23027016954209fec8cf1a6f34be2c14cf46eb Date: 2026-12-30T15:35:39Z Subject: fix(distributed): keep a model usable after a config edit (#14385) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15930,132 +16029,6 @@
       "published_at": "2026-10-02T00:19:33Z",
       "body_excerpt": "Qwen4Exp: add MTP (#29761) Qwen4Exp: add MTP remove has_state member, check via ctx_bufs being non-empty consistent naming + less verbose comments cont : clean-up recurrent memory cont : clean-up comments --------- Co-authored-by: Georgi Gerganov Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Li",
       "type": "tool"
-    },
-    {
-      "id": "hf-nvidia-PixelUMM",
-      "project": "nvidia",
-      "version": "PixelUMM",
-      "url": "https://huggingface.co/nvidia/PixelUMM",
-      "published_at": "2026-10-01T21:40:34Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-nvidia-PixelDiT2-ImageNet",
-      "project": "nvidia",
-      "version": "PixelDiT2-ImageNet",
-      "url": "https://huggingface.co/nvidia/PixelDiT2-ImageNet",
-      "published_at": "2026-10-01T21:26:49Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11327",
-      "project": "llama-cpp",
-      "version": "b11327",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11327",
-      "published_at": "2026-10-01T20:55:49Z",
-      "body_excerpt": "mtmd: cap max_image to ubatch for non_causal models (#29773) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 librarie",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11326",
-      "project": "llama-cpp",
-      "version": "b11326",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11326",
-      "published_at": "2026-10-01T20:30:14Z",
-      "body_excerpt": "meta: clear inactive AllReduce shards with FILL, not SCALE (#29793) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11325",
-      "project": "llama-cpp",
-      "version": "b11325",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11325",
-      "published_at": "2026-10-01T19:58:29Z",
-      "body_excerpt": "jinja : skip copying loop scope unless a loop filter needs it (#29776) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11324",
-      "project": "llama-cpp",
-      "version": "b11324",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11324",
-      "published_at": "2026-10-01T19:24:20Z",
-      "body_excerpt": "llama-mmap : avoid a second full-size copy of each tensor with direct-io (#29749) Assisted-by: Claude Co-authored-by: Pranesh Gonegandla Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11323",
-      "project": "llama-cpp",
-      "version": "b11323",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11323",
-      "published_at": "2026-10-01T18:45:50Z",
-      "body_excerpt": "HIP: avoid treating CDNA as dgx spark for gqa_ratio 20 in fattn_mma dqk 576 (#29572) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11322",
-      "project": "llama-cpp",
-      "version": "b11322",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11322",
-      "published_at": "2026-10-01T18:00:01Z",
-      "body_excerpt": "hex-workqueue: fix race condition in seqn getting out of sync with idx_read/write (#29785) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-microsoft-UserLM-2.0",
-      "project": "microsoft",
-      "version": "UserLM-2.0",
-      "url": "https://huggingface.co/microsoft/UserLM-2.0",
-      "published_at": "2026-10-01T17:14:05Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-ensemble-forecasting-with-ibm-granite-time-series",
-      "project": "ibm-granite",
-      "version": "ensemble-forecasting-with-ibm-granite-time-series",
-      "url": "https://huggingface.co/ibm-granite/ensemble-forecasting-with-ibm-granite-time-series",
-      "published_at": "2026-10-01T16:28:23Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11321",
-      "project": "llama-cpp",
-      "version": "b11321",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11321",
-      "published_at": "2026-10-01T14:09:49Z",
-      "body_excerpt": "BLAS : Document AOCL-BLAS build and label the device AOCL-BLAS (#29640) BLAS : Document AOCL-BLAS build and label the device AOCL-BLAS AOCL-Blas : Add an AOCL-BLAS Quick Start and drop the fixed version path AOCL-BLAS doc : Note on ZenDNN Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "unsloth-v0.1.902-beta",
-      "project": "unsloth",
-      "version": "v0.1.902-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.902-beta",
-      "published_at": "2026-10-01T14:06:23Z",
-      "body_excerpt": "This release brings faster navigation, shareable run settings, and clearer errors to Unsloth Desktop. It also 4x speeds up Laya decisions, expands hosted Decision API support, and keeps NVFP4, INT4, and MXFP4 checkpoints in 4-bit during LoRA training. Highlights Command palette on Cmd/Ctrl+P. Also, you can now share your GGUF model's run settings Laya decisions up to 4.1x faster, plus connections ",
-      "type": "tool"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.1-8b-llmon-preview",
-      "project": "ibm-granite",
-      "version": "granite-4.1-8b-llmon-preview",
-      "url": "https://huggingface.co/ibm-granite/granite-4.1-8b-llmon-preview",
-      "published_at": "2026-10-01T14:00:06Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "hf-ibm-granite-granite-4.1-3b-llmon-preview",
-      "project": "ibm-granite",
-      "version": "granite-4.1-3b-llmon-preview",
-      "url": "https://huggingface.co/ibm-granite/granite-4.1-3b-llmon-preview",
-      "published_at": "2026-10-01T13:59:05Z",
-      "body_excerpt": "",
-      "type": "model"
     }
   ]
 }
