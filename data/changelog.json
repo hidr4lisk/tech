@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-29T23:17:14Z",
+  "updated_at": "2026-12-30T05:41:55Z",
   "releases": [
+    {
+      "id": "unsloth-Windows-signed-files",
+      "project": "unsloth",
+      "version": "Windows-signed-files",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/Windows-signed-files",
+      "published_at": "2026-12-30T04:35:08Z",
+      "body_excerpt": "Signed copies of the Windows libraries that Unsloth installs. This is not a version of Unsloth, there is nothing to install from here. Windows with Smart App Control can refuse a library without a signature, and most Python packages ship theirs unsigned. Versions of Unsloth after v0.1.943-beta take the same file with the Unsloth certificate from this page. A copy is used only when it is byte for b",
+      "type": "tool"
+    },
+    {
+      "id": "hf-EleutherAI-tiny-random-gpt2",
+      "project": "EleutherAI",
+      "version": "tiny-random-gpt2",
+      "url": "https://huggingface.co/EleutherAI/tiny-random-gpt2",
+      "published_at": "2026-12-30T04:02:26Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-EleutherAI-tiny-random-Lfm2ForCausalLM",
+      "project": "EleutherAI",
+      "version": "tiny-random-Lfm2ForCausalLM",
+      "url": "https://huggingface.co/EleutherAI/tiny-random-Lfm2ForCausalLM",
+      "published_at": "2026-12-30T04:02:09Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-EleutherAI-tiny-LlamaForCausalLM-3.2",
+      "project": "EleutherAI",
+      "version": "tiny-LlamaForCausalLM-3.2",
+      "url": "https://huggingface.co/EleutherAI/tiny-LlamaForCausalLM-3.2",
+      "published_at": "2026-12-30T04:02:04Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-EleutherAI-tiny-GptOssForCausalLM",
+      "project": "EleutherAI",
+      "version": "tiny-GptOssForCausalLM",
+      "url": "https://huggingface.co/EleutherAI/tiny-GptOssForCausalLM",
+      "published_at": "2026-12-30T04:01:58Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-EleutherAI-tiny-Phi3ForCausalLM-3",
+      "project": "EleutherAI",
+      "version": "tiny-Phi3ForCausalLM-3",
+      "url": "https://huggingface.co/EleutherAI/tiny-Phi3ForCausalLM-3",
+      "published_at": "2026-12-30T04:01:46Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13810",
+      "project": "llama-cpp",
+      "version": "b13810",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+      "published_at": "2026-12-29T23:46:57Z",
+      "body_excerpt": "mtmd : use direct depthwise conv in mobilenetv5 (#36115) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13809",
+      "project": "llama-cpp",
+      "version": "b13809",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+      "published_at": "2026-12-29T23:27:56Z",
+      "body_excerpt": "server : use the /completion media marker in /apply-template prompts (#36133) Assisted-by: Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x6",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13808",
       "project": "llama-cpp",
@@ -2770,7 +2842,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 0d9e3084981d8c8b0f853be3568be6422b441bf5 Date: 2026-12-29T18:29:41Z Subject: fix(studio): cap the slug of a new chat folder at 40 characters This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 926b4285053d9930ec61cab8becbad65ab55ae39 Date: 2026-12-30T02:01:27Z Subject: fix(addons): keep restarting an add-on after a host stall This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16010,69 +16082,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11313",
       "published_at": "2026-10-01T08:05:32Z",
       "body_excerpt": "model : re-enable -sm tensor for qwen4exp (#28569) #27941 disabled -sm tensor for qwen4exp because test-llama-archs asserted on the Meta device once the fixture carried a PLE layer: GGML_ASSERT(ggml_backend_buffer_is_meta(tensor->buffer)) at ggml-backend-meta.cpp:476. With host-resident embeddings the PLE gather is a CPU node and hc_init (the REPEAT that fans the embedding out to the hc streams) w",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11312",
-      "project": "llama-cpp",
-      "version": "b11312",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11312",
-      "published_at": "2026-10-01T03:09:01Z",
-      "body_excerpt": "webgpu: fix SSM_SCAN binding aliasing (#29750) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11311",
-      "project": "llama-cpp",
-      "version": "b11311",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11311",
-      "published_at": "2026-10-01T02:43:25Z",
-      "body_excerpt": "ggml-opencl : replace alloca() with std::vector (#29765) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11310",
-      "project": "llama-cpp",
-      "version": "b11310",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11310",
-      "published_at": "2026-10-01T02:05:56Z",
-      "body_excerpt": "cuda: guard the iq4_nl dequantize row kernel against short rows (#29683) dequantize_block_iq4_nl writes QK_K values per block, but a row can be shorter than that (an IQ4_NL row is only guaranteed to be a multiple of QK4_NL). Threads whose 32-value sub-block starts at or past k currently read and write past the end of the row. Skip those sub-blocks; for rows that are a multiple of QK_K the check ne",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11309",
-      "project": "llama-cpp",
-      "version": "b11309",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11309",
-      "published_at": "2026-10-01T01:34:15Z",
-      "body_excerpt": "Hexagon: optimize ALLREDUCE with support for safe scatter mode (#29757) hex-allreduce: add support for safe scatter mode hex-allreduce: pare down excessive comments hex-allreduce: re-write to remove register spills --------- Co-authored-by: Max Krasnyansky Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11308",
-      "project": "llama-cpp",
-      "version": "b11308",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11308",
-      "published_at": "2026-10-01T01:05:36Z",
-      "body_excerpt": "args: fix cli download mmproj arg (#28977) tests: add tests for cli download arg parsing args: fix cli download mmproj arg Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) -",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11307",
-      "project": "llama-cpp",
-      "version": "b11307",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11307",
-      "published_at": "2026-10-01T00:34:06Z",
-      "body_excerpt": "llama : preserve original batch order for speculative decoding layer inputs (#29019) llama: preserve original batch order for layer inputs Assisted-by: Codex tests: cover layer-input order across KV layouts Assisted-by: Codex tests: exercise layer-input ordering on CUDA devices Assisted-by: Codex llama: make layer input reordering compatible with tensor split Copy each microbatch tensor from offse",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11306",
-      "project": "llama-cpp",
-      "version": "b11306",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11306",
-      "published_at": "2026-09-30T23:33:18Z",
-      "body_excerpt": "test-llama-archs : toggle causal_attn to catch graph shape changes (#29724) After the device decode, flip causal_attn off, decode n_ubatch/2 then n_ubatch tokens. Both have the same node count, so a shape that depends on the flag makes the second reallocate at an unchanged graph size, which aborts under GGML_SCHED_NO_REALLOC. Skipped for the encode archs. Website: Attestations: macOS/iOS: macOS Ap",
       "type": "tool"
     }
   ]
