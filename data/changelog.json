@@ -1,6 +1,42 @@
 {
-  "updated_at": "2026-12-30T05:41:55Z",
+  "updated_at": "2026-12-30T13:54:35Z",
   "releases": [
+    {
+      "id": "unsloth-v0.1.944-beta",
+      "project": "unsloth",
+      "version": "v0.1.944-beta",
+      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta",
+      "published_at": "2026-12-30T13:15:14Z",
+      "body_excerpt": "Images, Video and Audio creation are now in Unsloth's Creative Studio - a unified interface for image, video editing & generation, music, voice cloning, audio generation and much more! Highlights Creative Studio - unified interface to generate images, videos, audio. Blog MiniMax-H3 & Image, FLUX-3, Qwen-Image-2.1, LTX-2.5, Kokoro, Qwen TTS GGUF safety scanner - Scans chat templates before executin",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13815",
+      "project": "llama-cpp",
+      "version": "b13815",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13815",
+      "published_at": "2026-12-30T10:31:19Z",
+      "body_excerpt": "vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa (#35836) vulkan : use 2 rows for multi-column K-quant MMVQ on Intel Xe2 Mesa Assisted-by: Gemini vulkan : use 2 rows for Q6_K MMVQ on Xe2 Mesa only from 4 columns Assisted-by: Claude Opus 5.6 --------- Co-authored-by: errikozz Co-authored-by: Ruben Ortlam Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Si",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13813",
+      "project": "llama-cpp",
+      "version": "b13813",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13813",
+      "published_at": "2026-12-30T09:35:58Z",
+      "body_excerpt": "dflash : slice output rows in draft graphs to fix reserve buffer bloat (#33537) Assisted-by: Antigravity Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) U",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13812",
+      "project": "llama-cpp",
+      "version": "b13812",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13812",
+      "published_at": "2026-12-30T09:03:20Z",
+      "body_excerpt": "openvino: fixes, perf improvements, speculative decoding fixes, CPU offload, NPU vision input (#36281) ggml-openvino : skip the compile lock on NPU cache hits With GGML_OPENVINO_RELEASE_WEIGHTS enabled, ov_graph_compute_static() used to take the shared compilation mutex after every inference to release the host weights. Even a cached decode that had already finished on the NPU could not return its",
+      "type": "tool"
+    },
     {
       "id": "unsloth-Windows-signed-files",
       "project": "unsloth",
@@ -2842,7 +2878,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 926b4285053d9930ec61cab8becbad65ab55ae39 Date: 2026-12-30T02:01:27Z Subject: fix(addons): keep restarting an add-on after a host stall This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 822d47cf00c68959ff70a78472ba345b1c1c9f38 Date: 2026-12-30T07:09:00Z Subject: docs(llama-cpp): record the GB10 check of the expert tiles kernel This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16020,69 +16056,6 @@
       "published_at": "2026-10-01T13:59:05Z",
       "body_excerpt": "",
       "type": "model"
-    },
-    {
-      "id": "unsloth-v0.1.901-beta",
-      "project": "unsloth",
-      "version": "v0.1.901-beta",
-      "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.901-beta",
-      "published_at": "2026-10-01T12:46:41Z",
-      "body_excerpt": "This release brings faster navigation, shareable run settings, and clearer errors to Unsloth Desktop. It also 4x speeds up Laya decisions, expands hosted Decision API support, and keeps NVFP4, INT4, and MXFP4 checkpoints in 4-bit during LoRA training. Highlights Command palette on Cmd/Ctrl+P. Also, you can now share your GGUF model's run settings Laya decisions up to 4.1x faster, plus connections ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11320",
-      "project": "llama-cpp",
-      "version": "b11320",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11320",
-      "published_at": "2026-10-01T11:20:29Z",
-      "body_excerpt": "common : add LLM-jp-4.1 Harmony dialect handler (#29681) LLM-jp-4.1 uses the GPT-OSS format, but its tokenizer decodes a space after every special token and parallel tool calls are separated by . The GPT-OSS handler rejects this output, so add a dedicated handler, selected by the chat_format=llm-jp-harmony-v1 declaration in the chat template. Assisted-by: Claude Fable 5.1 Website: Attestations: ma",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11319",
-      "project": "llama-cpp",
-      "version": "b11319",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11319",
-      "published_at": "2026-10-01T10:44:58Z",
-      "body_excerpt": "opencl: mark vec subgroup bcast as supproted for Adreno E17 compiler (#29698) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - C",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11318",
-      "project": "llama-cpp",
-      "version": "b11318",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11318",
-      "published_at": "2026-10-01T10:16:41Z",
-      "body_excerpt": "vocab : honor BOS/EOS settings for PLaMo-2 and PLaMo-3 (#29734) vocab : honor BOS/EOS settings for PLaMo-2 and PLaMo-3 The original tokenizer configs for PLaMo-2 and PLaMo-3 have and , but _set_vocab_plamo() did not write the BOS/EOS metadata. The PLAMO2 tokenizer path also ignored add_bos/add_eos during tokenization. Write the settings from tokenizer_config.json and honor them in the PLAMO2 token",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11317",
-      "project": "llama-cpp",
-      "version": "b11317",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11317",
-      "published_at": "2026-10-01T09:32:20Z",
-      "body_excerpt": "llama-bench : fix verbosity filter to show GGML_LOG_ERROR (#28229) bench : fix verbosity filter to show GGML_LOG_ERROR (#28107) bench: remove dead variables Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11316",
-      "project": "llama-cpp",
-      "version": "b11316",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11316",
-      "published_at": "2026-10-01T08:58:32Z",
-      "body_excerpt": "metal : use bf16 math for mxfp4 mul-mat (#29770) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11313",
-      "project": "llama-cpp",
-      "version": "b11313",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11313",
-      "published_at": "2026-10-01T08:05:32Z",
-      "body_excerpt": "model : re-enable -sm tensor for qwen4exp (#28569) #27941 disabled -sm tensor for qwen4exp because test-llama-archs asserted on the Meta device once the fixture carried a PLE layer: GGML_ASSERT(ggml_backend_buffer_is_meta(tensor->buffer)) at ggml-backend-meta.cpp:476. With host-resident embeddings the PLE gather is a CPU node and hc_init (the REPEAT that fans the embedding out to the hc streams) w",
-      "type": "tool"
     }
   ]
 }
