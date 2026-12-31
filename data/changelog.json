@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-31T14:08:13Z",
+  "updated_at": "2026-12-31T23:18:17Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13876",
+      "project": "llama-cpp",
+      "version": "b13876",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13876",
+      "published_at": "2026-12-31T18:47:34Z",
+      "body_excerpt": "sycl: stop the DPAS FA kernel at the end of each grouped K/V row list (#36074) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13875",
+      "project": "llama-cpp",
+      "version": "b13875",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13875",
+      "published_at": "2026-12-31T18:26:55Z",
+      "body_excerpt": "jinja : support the le test and comparison aliases in filters (#36435) Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x6",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13874",
+      "project": "llama-cpp",
+      "version": "b13874",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13874",
+      "published_at": "2026-12-31T18:10:31Z",
+      "body_excerpt": "vulkan : fix Xe2 architecture constant in the int8 coopmat matmul shader (#36405) Assisted-by: Claude Opus 5.6 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vul",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13871",
+      "project": "llama-cpp",
+      "version": "b13871",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13871",
+      "published_at": "2026-12-31T17:36:03Z",
+      "body_excerpt": "mtmd : bound decoded image dimensions in helper (#35120) mtmd : bound decoded image dimensions in helper Assisted-by: Antigravity mtmd : simplify image dimension limit --------- Co-authored-by: liaopinghua Co-authored-by: Xuan Son Nguyen Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubunt",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13870",
+      "project": "llama-cpp",
+      "version": "b13870",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13870",
+      "published_at": "2026-12-31T17:13:22Z",
+      "body_excerpt": "vulkan : add the lookup, fill and book ops of the MoE cache (#34984) vulkan : add the internal ops of the MoE cache ggml_internal_cache_assign, ggml_internal_cache_fill and ggml_internal_cache_book as compute shaders, in ggml-vulkan-internal-ops.cpp. They read and write their tensors through buffer device addresses, so they need 64-bit integers and buffer device addresses in shaders. A copy is not",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13869",
+      "project": "llama-cpp",
+      "version": "b13869",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13869",
+      "published_at": "2026-12-31T16:32:31Z",
+      "body_excerpt": "jinja : accept integer indices in selectattr and rejectattr (#36426) Assisted-by: OpenAI Codex Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13868",
+      "project": "llama-cpp",
+      "version": "b13868",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13868",
+      "published_at": "2026-12-31T16:11:13Z",
+      "body_excerpt": "jinja : ignore none attribute in array filters (#36424) jinja : ignore none attribute in array filters Treat attribute=none as unset in sort, min, max, unique, sum, join, and map, matching Jinja2 defaults. Reject unknown keyword arguments in those filters and require attribute= in map() when no positional filter is passed. Assisted-by: Gemini Hydrogen jinja : clarify attribute=none handling in val",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13866",
+      "project": "llama-cpp",
+      "version": "b13866",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13866",
+      "published_at": "2026-12-31T14:46:49Z",
+      "body_excerpt": "speculative: allow DFly2 with a quantized KV cache and an mmproj (#36345) speculative: allow DFly2 with a quantized KV cache and an mmproj The sparse layers of HY4 Flash write their MLA keys to the cache without the Hadamard rotation, and the draft reads the selected rows with ggml_get_rows, so a quantized cache needs no special case. The draft only proposes text tokens, the target can carry an mm",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13865",
+      "project": "llama-cpp",
+      "version": "b13865",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13865",
+      "published_at": "2026-12-31T14:33:22Z",
+      "body_excerpt": "jinja : fix negative step stop bound and none handling in slice (#36382) jinja : fix negative step stop bound and none handling in slice Assisted-by: Gemini Hydrogen jinja : address slice review feedback Assisted-by: Gemini Hydrogen Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-v1.3.0",
+      "project": "llama-cpp",
+      "version": "v1.3.0",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0",
+      "published_at": "2026-12-31T14:33:09Z",
+      "body_excerpt": "Overview llama.cpp v1.3.0 adds Aion Instruct, Quark, Mistral NemoChonk Nano/Flash, GLM-5.4, MiniCPM-o 5.5, Granite Docling V2, Glimmer 1.5 and HY4 Flash DFly2 support, expands MoE caching with a disk-backed host tier, warmup and automatic fitting, and adds BF16 activations, sparse-KV offload and persistent server prompt caching. It also introduces service-backed , shared-prefix/preemption scheduli",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13863",
       "project": "llama-cpp",
@@ -34,7 +124,7 @@
       "version": "v0.1.945-beta",
       "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.945-beta",
       "published_at": "2026-12-31T13:18:42Z",
-      "body_excerpt": "This is a follow-up to Unsloth Creative Studio with 350+ improvements and fixes. Models start faster the first time, your work on the Images, Video and Audio pages is kept, and Qwen4 is faster on more GPUs. Highlights 350+ improvements, bug fixes across images, video, audio, chat, training, inference Faster first load - Models no longer wait for a full file check before they start Faster Qwen4 - P",
+      "body_excerpt": "This is a follow-up to Unsloth Creative Studio with 350+ improvements and fixes. Models start faster the first time, your work on the Images, Video and Audio pages is kept, and Qwen4 is faster on more GPUs. Highlights 350+ improvements, bug fixes across images, video, audio, chat, training, inference Faster first load - Models no longer wait for a full file check before they start API Usage - Loca",
       "type": "tool"
     },
     {
@@ -3130,7 +3220,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: f5cfe4a85c3730f0aba35a28e9b0156479cbd444 Date: 2026-12-31T12:30:53Z Subject: perf(llama-cpp): draft at every step with one DFlash stream This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 30a9daf9fb7ae46bfd1c76cbc8cc48821dec0367 Date: 2026-12-31T18:18:22Z Subject: fix(llama-cpp): do not name a variable near in the prompt lane header This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16001,60 +16091,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11361",
       "published_at": "2026-10-02T23:53:18Z",
       "body_excerpt": "llama, server: add /v1/systemone API (models: laya, julia-1, lev, openjev, kev) (#29818) init conversion convert: ok model loaded add server code improve conversion script support shared prompt prefix add docs, imorove UX a bit add vision support add openjev tiny model for testing add dev docs support lev & kev clean up fix lev noul fix py lint nits docs clarify about not supporting date_facts Web",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11355",
-      "project": "llama-cpp",
-      "version": "b11355",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11355",
-      "published_at": "2026-10-02T23:15:38Z",
-      "body_excerpt": "vulkan: disable large matmul tile on Samsung GPUs with 32KB shared memory (#28531) Assisted-by: Claude Opus Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libr",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11352",
-      "project": "llama-cpp",
-      "version": "b11352",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11352",
-      "published_at": "2026-10-02T22:20:16Z",
-      "body_excerpt": "qwen4exp : optimize mask constructions (#29824) qwen4exp : optimize mask constructions cont : apply the same change for GLM5-next Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUD",
-      "type": "tool"
-    },
-    {
-      "id": "localai-v4.11.0",
-      "project": "localai",
-      "version": "v4.11.0",
-      "url": "https://github.com/mudler/LocalAI/releases/tag/v4.11.0",
-      "published_at": "2026-10-02T21:56:09Z",
-      "body_excerpt": "🎉 LocalAI 4.11.0 Release! 🚀 LocalAI 4.11.0 is out! This release makes LocalAI more useful for audio understanding, resilient model serving, structured decisions, and day-to-day operation. Audio scenes can now combine transcription, diarization, sound detection, and remembered speaker names. Ordered failover chains keep a public model available across local and remote targets, while new Studio and ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11351",
-      "project": "llama-cpp",
-      "version": "b11351",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11351",
-      "published_at": "2026-10-02T18:50:44Z",
-      "body_excerpt": "ggml : add to buffer type interface (#23671) ggml : add to buffer type interface Add alloc_buffer_n method to ggml_backend_buffer_type_i interface, with a public API ggml_backend_buft_alloc_buffer_n. Default implementation in ggml-backend.cpp handles multi-buffer splitting and tensor allocation via ggml_tallocr Meta buffer type provides custom implementation that creates per-device sub-contexts an",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11349",
-      "project": "llama-cpp",
-      "version": "b11349",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11349",
-      "published_at": "2026-10-02T15:41:03Z",
-      "body_excerpt": "vulkan: add logging to pipeline compile issues (#29794) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubu",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11347",
-      "project": "llama-cpp",
-      "version": "b11347",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11347",
-      "published_at": "2026-10-02T14:23:59Z",
-      "body_excerpt": "hexagon: install rebuilt HTP skels (#29828) hexagon: install rebuilt HTP skels Assisted-by: OpenCode hexagon: fix HTP skel catalog dependencies Assisted-by: OpenCode Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) U",
       "type": "tool"
     }
   ]
