@@ -1,6 +1,78 @@
 {
-  "updated_at": "2027-01-01T06:03:00Z",
+  "updated_at": "2027-01-01T19:38:01Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13893",
+      "project": "llama-cpp",
+      "version": "b13893",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+      "published_at": "2027-01-01T18:57:03Z",
+      "body_excerpt": "jinja : unify string default filter with default_value (#36493) Replace the duplicate string default handler with default_value so keyword arguments and undefined fallbacks work on strings too, and validate kwargs. Assisted-by: Gemini Hydrogen Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU)",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13888",
+      "project": "llama-cpp",
+      "version": "b13888",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+      "published_at": "2027-01-01T18:38:31Z",
+      "body_excerpt": "jinja : count characters instead of bytes in string length, index, slice and loops (#36396) jinja : count characters instead of bytes in string length, index, slice and loops Assisted-by: Claude Opus 5.6 jinja : simplify UTF-8 character helpers Assisted-by: Claude Opus 5.6 jinja : move the comment on UTF-8 characters to the functions it describes Assisted-by: Claude Opus 5.6 Website: Attestations:",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13887",
+      "project": "llama-cpp",
+      "version": "b13887",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13887",
+      "published_at": "2027-01-01T18:00:36Z",
+      "body_excerpt": "HIP/CUDA: get_rows with one thread per value for rows of up to 32 values (#36253) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - C",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13886",
+      "project": "llama-cpp",
+      "version": "b13886",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13886",
+      "published_at": "2027-01-01T17:40:41Z",
+      "body_excerpt": "CUDA: add an MMQ kernel for Q4_K and Q5_K MoE experts (#36297) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries ",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13885",
+      "project": "llama-cpp",
+      "version": "b13885",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13885",
+      "published_at": "2027-01-01T14:56:25Z",
+      "body_excerpt": "mtmd : limit audio duration in helper decode (#36168) mtmd : limit audio duration in helper decode Reject audio longer than audio_max_seconds (default 600) before allocating the PCM buffer. Assisted-by: deepseek-v4.1-flash mtmd : raise default audio duration limit Assisted-by: GPT-6.3 Astra mtmd : keep audio duration limit internal --------- Co-authored-by: Xuan Son Nguyen Website: Attestations: m",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13884",
+      "project": "llama-cpp",
+      "version": "b13884",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13884",
+      "published_at": "2027-01-01T14:40:56Z",
+      "body_excerpt": "vulkan: remove hand fusion logic for rms_norm (#35720) vulkan: remove the rms_norm hand fusions Codegen now covers the hand-written fusions of RMS_NORM with MUL, ADD, ROPE and SET_ROWS, so their shader variants, pipelines, matchers and graph_optimize rules are gone. ADD + RMS_NORM with partial sums stays, and codegen fuses what follows it. RMS_NORM no longer uses the push constants of the binary o",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13883",
+      "project": "llama-cpp",
+      "version": "b13883",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13883",
+      "published_at": "2027-01-01T14:24:47Z",
+      "body_excerpt": "vulkan : use more matmul split-k on Intel (#36411) Assisted-by: Claude Opus 5.6 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUD",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13882",
+      "project": "llama-cpp",
+      "version": "b13882",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13882",
+      "published_at": "2027-01-01T14:06:00Z",
+      "body_excerpt": "CUDA: multiply the Q8_1 tile scales in FP32 without MMA (#36369) Since #35431, Q4_K and Q5_K use the Q8_1 tile layout on devices without MMA too. That kernel multiplied the block scales of src0 and src1 in F16. For K-quants the product is often below the F16 normal range, so most of its precision is lost. The K-quant kernels before #35431 and the MMA kernels multiply in FP32. Multiply in FP32 here",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13880",
       "project": "llama-cpp",
@@ -3247,7 +3319,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 844dc33597c7cbe41920a4f149e48d9f950b8c1e Date: 2027-01-01T04:21:19Z Subject: docs(llama-cpp): say that drafting can change a few tokens This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 938b0615dd0892566d5a45b21ca0449ffaf7911c Date: 2027-01-01T15:30:43Z Subject: perf(llama-cpp): add a 2-bit sketch of the output head for greedy steps This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15992,87 +16064,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11380",
       "published_at": "2026-10-03T21:06:09Z",
       "body_excerpt": "vendor : update cpp-httplib to 0.59.0 (#29886) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11379",
-      "project": "llama-cpp",
-      "version": "b11379",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11379",
-      "published_at": "2026-10-03T15:51:13Z",
-      "body_excerpt": "server : fix laya abort by limiting n_batch to n_ubatch (#29903) server : fix laya abort by limiting n_batch to n_ubatch Fixes #29902 Assisted-by: Claude fix(review) : rm tests, embeddings cond Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11378",
-      "project": "llama-cpp",
-      "version": "b11378",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11378",
-      "published_at": "2026-10-03T15:00:14Z",
-      "body_excerpt": "common : add common_is_tty() helper and fix deprecated warnings on Windows (#29860) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11377",
-      "project": "llama-cpp",
-      "version": "b11377",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11377",
-      "published_at": "2026-10-03T14:23:56Z",
-      "body_excerpt": "chat : honor json_schema in Ling 3.0 parser (#29813) chat : honor json_schema in Ling 3.0 parser Ling 3.0 only built a grammar for tool calls and did not handle inputs.json_schema, so response_format requests were left unconstrained. Add an eager response-format grammar path with precedence over tools, following the existing parser patterns. Require before JSON when thinking is enabled and do not ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11376",
-      "project": "llama-cpp",
-      "version": "b11376",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11376",
-      "published_at": "2026-10-03T13:25:08Z",
-      "body_excerpt": "ci: fix flaky ADD_ADD f16 by using the fused ADD tolerance (#29904) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 l",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11375",
-      "project": "llama-cpp",
-      "version": "b11375",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11375",
-      "published_at": "2026-10-03T12:36:16Z",
-      "body_excerpt": "graph: gather the recurrent states once so the reserve covers every split (#29856) build_rs gathered the extra states (n_rs - n_seqs rows) with their own get_rows. The worst-case reserve has n_rs == n_seqs, so that node was sized at zero rows, and any ubatch whose cells are not contiguous forced a graph reallocation at an unchanged node count, which aborts under GGML_SCHED_NO_REALLOC. A single get",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11374",
-      "project": "llama-cpp",
-      "version": "b11374",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11374",
-      "published_at": "2026-10-03T11:51:21Z",
-      "body_excerpt": "ggml-openvino: update to 2026.4.1, optimize performance, expand ops, improve device listing. (#29852) ggml-openvino : Qwen3.5 MoE perf (#312) Squash of ravi9/llama.cpp#312: ggml-openvino: add detailed inference profiling (Yu, Zijun) ggml-openvino: use remote output tensors by default (Yu, Zijun) ggml-openvino: optimize single-sequence recurrent state (Yu, Zijun) opt1: remove recurrent reset for si",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11372",
-      "project": "llama-cpp",
-      "version": "b11372",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11372",
-      "published_at": "2026-10-03T11:24:04Z",
-      "body_excerpt": "qwen4exp : halve the indexer score memory (#29825) qwen4exp : halve the indexer score memory The indexer scored all heads in one product and rectified a copy of it, so two [n_pool, n_idx_h, n_tokens] f32 tensors were live at once, the largest buffers of the graph at long context. Each head now gets its own product, rectified and summed in place into one [n_pool, n_tokens] score. qwen4exp: let the ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11371",
-      "project": "llama-cpp",
-      "version": "b11371",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11371",
-      "published_at": "2026-10-03T08:34:10Z",
-      "body_excerpt": "model: add support for clef decision model (text-only) (#29831) init support for clef (text only) more static graph clean up nits nits 2 Update gguf-py/gguf/constants.py Co-authored-by: Sigbjørn Skjæret --------- Co-authored-by: Sigbjørn Skjæret Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Lin",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11370",
-      "project": "llama-cpp",
-      "version": "b11370",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11370",
-      "published_at": "2026-10-03T06:24:16Z",
-      "body_excerpt": "CUDA: fuse shared experts into MMVQ (#29184) CUDA: fuse shared experts into MMVQ check if buffer is null move stride_col_dst to fusion args Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
       "type": "tool"
     }
   ]
