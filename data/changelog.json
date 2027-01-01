@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-31T23:18:17Z",
+  "updated_at": "2027-01-01T06:03:00Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13880",
+      "project": "llama-cpp",
+      "version": "b13880",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+      "published_at": "2027-01-01T04:15:01Z",
+      "body_excerpt": "opencl: bug fix for Adreno A6x, write the q4_0 noshuffle GEMM output through the parent buffer (#36357) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ub",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13879",
+      "project": "llama-cpp",
+      "version": "b13879",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
+      "published_at": "2027-01-01T03:09:24Z",
+      "body_excerpt": "llama : graph arenas per topology, with schedulers that share the compute buffers (#31156) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUD",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13877",
+      "project": "llama-cpp",
+      "version": "b13877",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
+      "published_at": "2027-01-01T02:49:45Z",
+      "body_excerpt": "opencl : speed up flash attention decode for GQA 2 at head size 128 (#36408) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubuntu 26.04 s390x (CPU) Ubuntu 26.04 s390x (zDNN) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 1",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13876",
       "project": "llama-cpp",
@@ -3220,7 +3247,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 30a9daf9fb7ae46bfd1c76cbc8cc48821dec0367 Date: 2026-12-31T18:18:22Z Subject: fix(llama-cpp): do not name a variable near in the prompt lane header This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: 844dc33597c7cbe41920a4f149e48d9f950b8c1e Date: 2027-01-01T04:21:19Z Subject: docs(llama-cpp): say that drafting can change a few tokens This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -5011,6 +5038,15 @@
       "version": "asenavln-4b",
       "url": "https://huggingface.co/nvidia/asenavln-4b",
       "published_at": "2026-12-02T18:48:45Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "hf-nvidia-ASTER",
+      "project": "nvidia",
+      "version": "ASTER",
+      "url": "https://huggingface.co/nvidia/ASTER",
+      "published_at": "2026-12-02T18:48:00Z",
       "body_excerpt": "",
       "type": "model"
     },
@@ -16037,60 +16073,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11370",
       "published_at": "2026-10-03T06:24:16Z",
       "body_excerpt": "CUDA: fuse shared experts into MMVQ (#29184) CUDA: fuse shared experts into MMVQ check if buffer is null move stride_col_dst to fusion args Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubunt",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11368",
-      "project": "llama-cpp",
-      "version": "b11368",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11368",
-      "published_at": "2026-10-03T02:35:41Z",
-      "body_excerpt": "spec : add probabilistic sampling for simple draft and MTP (#27694) Make the drafter probabilistic and the target verify by rejection sampling Drop stale spec_draft_q before drafting Fallback to argmax sampling for grammar-constrained requests and adding flag for enabling probabilistic draft sampling. Default flag value is greedy. Support grammar-constrained requests in rejection sampling Fix - re",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11366",
-      "project": "llama-cpp",
-      "version": "b11366",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11366",
-      "published_at": "2026-10-03T01:55:51Z",
-      "body_excerpt": "ggml-quants : avoid invalid rounding in qkx3 scale search (#29817) ggml-quants : avoid invalid rounding in qkx3 scale search The imatrix scale search can produce an infinite, NaN, or otherwise out-of-range value when the fitted minimum collapses to the maximum or makes the range extremely small. That value is then passed to nearest_int and can trip its assertion in Debug builds. Clamp the quantiza",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11365",
-      "project": "llama-cpp",
-      "version": "b11365",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11365",
-      "published_at": "2026-10-03T01:29:15Z",
-      "body_excerpt": "ggml-cpu : fix soft_max_back wrong output when dst aliases src1 (#27096) ggml-cpu : fix soft_max_back wrong output when dst aliases src1 GGML_OP_SOFT_MAX_BACK is listed in ggml_op_can_inplace, so the graph allocator may assign dst to alias either src0 (dy) or src1 (y). The result was built in several steps: ggml_vec_cpy_f32 (nc, dx, dy); ggml_vec_acc1_f32 (nc, dx, -dot_y_dy); ggml_vec_mul_f32 (nc,",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11364",
-      "project": "llama-cpp",
-      "version": "b11364",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11364",
-      "published_at": "2026-10-03T01:03:47Z",
-      "body_excerpt": "model: support nimble decision model (#29844) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 ",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11362",
-      "project": "llama-cpp",
-      "version": "b11362",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11362",
-      "published_at": "2026-10-03T00:26:08Z",
-      "body_excerpt": "metal : add tensor API flash attention kernel for F16 KV (#29570) metal : add tensor API flash attention kernel for F16 KV cont : add tensor FA kernels for DK=DV=512 and DK=576, DV=512 cont : support attention sinks, ALiBi and logit softcap in the tensor FA kernel cont : add tensor FA kernel for DK=192, DV=128 Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11361",
-      "project": "llama-cpp",
-      "version": "b11361",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11361",
-      "published_at": "2026-10-02T23:53:18Z",
-      "body_excerpt": "llama, server: add /v1/systemone API (models: laya, julia-1, lev, openjev, kev) (#29818) init conversion convert: ok model loaded add server code improve conversion script support shared prompt prefix add docs, imorove UX a bit add vision support add openjev tiny model for testing add dev docs support lev & kev clean up fix lev noul fix py lint nits docs clarify about not supporting date_facts Web",
       "type": "tool"
     }
   ]
