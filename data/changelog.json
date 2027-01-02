@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-01T19:38:01Z",
+  "updated_at": "2027-01-02T05:32:58Z",
   "releases": [
+    {
+      "id": "hf-nvidia-gr00t2-robodojo",
+      "project": "nvidia",
+      "version": "gr00t2-robodojo",
+      "url": "https://huggingface.co/nvidia/gr00t2-robodojo",
+      "published_at": "2027-01-02T04:00:19Z",
+      "body_excerpt": "",
+      "type": "model"
+    },
+    {
+      "id": "llama-cpp-b13895",
+      "project": "llama-cpp",
+      "version": "b13895",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+      "published_at": "2027-01-01T21:49:14Z",
+      "body_excerpt": "chat : pass add_generation_prompt to Jinja when false (#36520) chat : pass add_generation_prompt to Jinja when false Assisted-by: OpenAI Codex tests : remove --------- Co-authored-by: Alde Rojas Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (CPU) Ubun",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13894",
+      "project": "llama-cpp",
+      "version": "b13894",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+      "published_at": "2027-01-01T21:24:26Z",
+      "body_excerpt": "CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172) CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ Assisted-by: Gemini 4 Neon cuda : keep AMD MXFP4 MMVQ configs at vdr=2 Per review: restore AMD/HIP MMVQ configs for MXFP4 back to vdr=2 add in-bounds comment in ggml_cuda_load_mxfp4_block use __ldg for the five aligned 32-bit weight loads Assisted-by: Gemini 4 Neon cuda : rest",
+      "type": "tool"
+    },
     {
       "id": "llama-cpp-b13893",
       "project": "llama-cpp",
@@ -3319,7 +3346,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: 938b0615dd0892566d5a45b21ca0449ffaf7911c Date: 2027-01-01T15:30:43Z Subject: perf(llama-cpp): add a 2-bit sketch of the output head for greedy steps This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: d64944f118273eeffe7843abe461cfa5a8aaa704 Date: 2027-01-02T03:09:36Z Subject: test(addons): record the theme types in the SDK API surface This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -16037,33 +16064,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11384",
       "published_at": "2026-10-04T08:03:06Z",
       "body_excerpt": "ci : pushing tag needs deploy key (#29937) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11382",
-      "project": "llama-cpp",
-      "version": "b11382",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11382",
-      "published_at": "2026-10-04T00:34:51Z",
-      "body_excerpt": "webgpu: add f16 support to fill/set_rows (#29897) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu ar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11381",
-      "project": "llama-cpp",
-      "version": "b11381",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11381",
-      "published_at": "2026-10-03T21:32:47Z",
-      "body_excerpt": "mtmd : fix deprecated strdup warning on Windows (#29863) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CU",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11380",
-      "project": "llama-cpp",
-      "version": "b11380",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11380",
-      "published_at": "2026-10-03T21:06:09Z",
-      "body_excerpt": "vendor : update cpp-httplib to 0.59.0 (#29886) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64",
       "type": "tool"
     }
   ]
