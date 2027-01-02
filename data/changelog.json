@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-02T05:32:58Z",
+  "updated_at": "2027-01-02T13:18:18Z",
   "releases": [
+    {
+      "id": "llama-cpp-b13909",
+      "project": "llama-cpp",
+      "version": "b13909",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13909",
+      "published_at": "2027-01-02T12:43:21Z",
+      "body_excerpt": "ggml-alloc : don't reuse a broadcast src in place (#35455) ggml-alloc : don't reuse a broadcast src in place gallocr keeps the previous allocation for a graph with the same number of nodes when every tensor still fits. If an ADD (or SUB, MUL, DIV, ADD_ID) was put in place over its src1 because src1 had the same shape as the result, a later graph can broadcast that src1, and the ADD then overwrites",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13908",
+      "project": "llama-cpp",
+      "version": "b13908",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13908",
+      "published_at": "2027-01-02T12:25:26Z",
+      "body_excerpt": "vulkan: rewrite graph_optimize with fusion groups and a wave scheduler (#35644) graph_optimize now reorders the graph in two steps. First, it puts the nodes that graph_compute can fuse into groups, using one table of fusion patterns, so that each group stays together. Then it schedules the groups in waves. A wave takes the groups among the next 16 unscheduled nodes that don't depend on unscheduled",
+      "type": "tool"
+    },
+    {
+      "id": "llama-cpp-b13898",
+      "project": "llama-cpp",
+      "version": "b13898",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13898",
+      "published_at": "2027-01-02T12:09:49Z",
+      "body_excerpt": "cuda : support non-contiguous I64 in ggml_cuda_cpy (#35454) cuda : support non-contiguous I64 in ggml_cuda_cpy vulkan : add 64-bit copy shaders (cpy_64 / contig_cpy_64) --------- Co-authored-by: fokinfs Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu 24.04 s390x (C",
+      "type": "tool"
+    },
     {
       "id": "hf-nvidia-gr00t2-robodojo",
       "project": "nvidia",
@@ -3346,7 +3373,7 @@
       "version": "dev-master",
       "url": "https://github.com/mudler/LocalAI/releases/tag/dev-master",
       "published_at": "2026-12-15T21:35:57Z",
-      "body_excerpt": "Commit: d64944f118273eeffe7843abe461cfa5a8aaa704 Date: 2027-01-02T03:09:36Z Subject: test(addons): record the theme types in the SDK API surface This is an unsupported development build of the master branch. Use a release for anything that matters.",
+      "body_excerpt": "Commit: f1b097bd74dee93433e618c0e494d5ef65d2f309 Date: 2027-01-02T09:56:30Z Subject: chore: :arrow_up: Update leejet/stable-diffusion.cpp to (#14122) This is an unsupported development build of the master branch. Use a release for anything that matters.",
       "type": "tool"
     },
     {
@@ -15992,78 +16019,6 @@
       "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11391",
       "published_at": "2026-10-04T14:09:48Z",
       "body_excerpt": "cuda : move blocks_per_col to where it is used (#29939) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUD",
-      "type": "tool"
-    },
-    {
-      "id": "hf-google-DiarizationLM-Gemma-4-E4B-v1",
-      "project": "google",
-      "version": "DiarizationLM-Gemma-4-E4B-v1",
-      "url": "https://huggingface.co/google/DiarizationLM-Gemma-4-E4B-v1",
-      "published_at": "2026-10-04T13:06:04Z",
-      "body_excerpt": "",
-      "type": "model"
-    },
-    {
-      "id": "llama-cpp-b11390",
-      "project": "llama-cpp",
-      "version": "b11390",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11390",
-      "published_at": "2026-10-04T12:52:49Z",
-      "body_excerpt": "CUDA: fix MMQ memory fault if n_expert >> n_ubatch (#29941) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11389",
-      "project": "llama-cpp",
-      "version": "b11389",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11389",
-      "published_at": "2026-10-04T12:32:00Z",
-      "body_excerpt": "vulkan: fix rdna4 mat_vec tuning (#29934) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CUD",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11388",
-      "project": "llama-cpp",
-      "version": "b11388",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11388",
-      "published_at": "2026-10-04T10:38:48Z",
-      "body_excerpt": "imatrix: calculate activation-based statistics for new format (GGUF) imatrices (#14891) Use activations to calculate the stats Determine calculation mode Compute entropy for activations Compute cosine similarity based on activations Compute l2 norm Add compute_layer_statistics() function Update aggregated statistic report layout Fix printing l2 norm when calc_mode = 1 Refactor variable name Comput",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11387",
-      "project": "llama-cpp",
-      "version": "b11387",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11387",
-      "published_at": "2026-10-04T10:19:16Z",
-      "body_excerpt": "spec : fix n-gram drafts rejected at temp > 0 after truncation (#29924) Co-authored-by: Pranesh Gonegandla Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libra",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11386",
-      "project": "llama-cpp",
-      "version": "b11386",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11386",
-      "published_at": "2026-10-04T10:00:00Z",
-      "body_excerpt": "common : prepare load_from_models_dir() for path conversion (#29674) This is part of the fs::path modernization series. That was also the opportunity to remove fs_list(). Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubun",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11385",
-      "project": "llama-cpp",
-      "version": "b11385",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11385",
-      "published_at": "2026-10-04T09:35:07Z",
-      "body_excerpt": "server : fix dead LLAMA_ARG_HF_REPO_FILE key in preset allow-list (#29938) Signed-off-by: Adrien Gallouët Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 librar",
-      "type": "tool"
-    },
-    {
-      "id": "llama-cpp-b11384",
-      "project": "llama-cpp",
-      "version": "b11384",
-      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b11384",
-      "published_at": "2026-10-04T08:03:06Z",
-      "body_excerpt": "ci : pushing tag needs deploy key (#29937) Website: Attestations: macOS/iOS: macOS Apple Silicon (arm64) macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED macOS Intel (x64) iOS XCFramework Linux: Ubuntu x64 (CPU) Ubuntu arm64 (CPU) Ubuntu s390x (CPU) Ubuntu x64 (Vulkan) Ubuntu arm64 (Vulkan) Ubuntu x64 (CUDA 12) - CUDA 12.8 libraries Ubuntu x64 (CUDA 13) - CUDA 13.4 libraries Ubuntu arm64 (CU",
       "type": "tool"
     }
   ]
